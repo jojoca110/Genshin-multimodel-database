@@ -9,7 +9,7 @@ A comprehensive database project exploring three different data management parad
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Project Overview](#project-overview)
 - [Part 1: Relational Database (SQLite)](#part-1-relational-database-sqlite)
@@ -24,7 +24,7 @@ A comprehensive database project exploring three different data management parad
 
 ---
 
-## 🎮 Project Overview
+## Project Overview
 
 This project models a comprehensive data management system for **Genshin Impact**, an open-world RPG that features:
 - **Character collection and progression** with unique abilities and elemental affinities
@@ -37,7 +37,7 @@ The project explores how the same domain can be modeled using three different da
 
 ---
 
-## 🗃️ Part 1: Relational Database (SQLite)
+## Part 1: Relational Database (SQLite)
 
 ### Overview
 Implements a normalized relational database design focusing on data integrity, efficient querying, and referential constraints.
@@ -50,11 +50,11 @@ Implements a normalized relational database design focusing on data integrity, e
 - **Special Features:** HISTORIAL_MODIFICACIONES for audit tracking
 
 #### Database Features
-- ✅ **Normalized schema** (3NF) preventing data redundancy
-- ✅ **Referential integrity** with foreign key constraints
-- ✅ **Automated triggers** for equipment management and validation
-- ✅ **Complex views** joining multiple tables for character builds
-- ✅ **Advanced SQL queries** including:
+- **Normalized schema** (3NF) preventing data redundancy
+- **Referential integrity** with foreign key constraints
+- **Automated triggers** for equipment management and validation
+- **Complex views** joining multiple tables for character builds
+- **Advanced SQL queries** including:
   - Simple filters and conditions
   - Multi-table JOINs and LEFT JOINs
   - GROUP BY aggregations
@@ -78,7 +78,7 @@ Implements a normalized relational database design focusing on data integrity, e
 
 ---
 
-## 📄 Part 2: XML Data Management
+## Part 2: XML Data Management
 
 ### Overview
 Transforms the relational model into XML documents with hierarchical structures, demonstrating semi-structured data management with validation schemas and querying capabilities.
@@ -126,7 +126,7 @@ Python scripts for generating XML data from structured datasets:
 
 ---
 
-## 🍃 Part 3: NoSQL Database (MongoDB)
+## Part 3: NoSQL Database (MongoDB)
 
 ### Overview
 Implements a document-oriented database optimized for query patterns and performance, following MongoDB best practices and design patterns.
@@ -266,14 +266,14 @@ Python script `xml_to_mongodb.py` converts XML documents to MongoDB collections:
 - Outputs JSON files ready for `mongoimport`
 
 ### Design Patterns Applied
-- ✅ **Extended Reference Pattern** - Players collection with summary counts
-- ✅ **Embedded Documents Pattern** - Complete character builds, combat records
-- ✅ **Computed Pattern** - Pre-calculated player statistics
-- ✅ **Polymorphic Pattern** - Unified game_data collection
+- **Extended Reference Pattern** - Players collection with summary counts
+- **Embedded Documents Pattern** - Complete character builds, combat records
+- **Computed Pattern** - Pre-calculated player statistics
+- **Polymorphic Pattern** - Unified game_data collection
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Genshin-multimodel-database/
@@ -326,7 +326,7 @@ Genshin-multimodel-database/
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - **SQLite 3** - Relational database engine
 - **XML** - Semi-structured data representation
@@ -343,7 +343,7 @@ Genshin-multimodel-database/
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 ### Cross-Paradigm Data Modeling
 - Same domain modeled in three different paradigms
@@ -376,7 +376,7 @@ Genshin-multimodel-database/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 ```bash
@@ -452,7 +452,7 @@ db.player_characters.createIndex({ "level": 1, "constellations": 1 })
 
 ---
 
-## 🔄 Database Schema Evolution
+## Database Schema Evolution
 
 ### From Relational to XML
 **Simplifications:**
@@ -479,7 +479,7 @@ db.player_characters.createIndex({ "level": 1, "constellations": 1 })
 
 ---
 
-## 📊 Performance Comparisons
+## Performance Comparisons
 
 | Operation | SQL (Part 1) | XQuery (Part 2) | MongoDB (Part 3) |
 |-----------|-------------|----------------|------------------|
@@ -492,7 +492,7 @@ db.player_characters.createIndex({ "level": 1, "constellations": 1 })
 
 ---
 
-## 📖 Documentation
+## Documentation
 
 Each part includes a comprehensive PDF report (in Spanish) covering:
 - **Part 1:** ER modeling, SQL schema design, trigger implementation
@@ -501,19 +501,19 @@ Each part includes a comprehensive PDF report (in Spanish) covering:
 
 ---
 
-## 🎓 Learning Outcomes
+## Learning Outcomes
 
 This project demonstrates:
-- ✅ **Data modeling** across multiple paradigms
-- ✅ **Query optimization** techniques
-- ✅ **Schema design** trade-offs and decisions
-- ✅ **Data transformation** and migration strategies
-- ✅ **Performance tuning** with indexes and aggregations
-- ✅ **Real-world application** of database concepts to gaming systems
+- **Data modeling** across multiple paradigms
+- **Query optimization** techniques
+- **Schema design** trade-offs and decisions
+- **Data transformation** and migration strategies
+- **Performance tuning** with indexes and aggregations
+- **Real-world application** of database concepts to gaming systems
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 This is an academic project, but suggestions and improvements are welcome! Feel free to:
 - Open issues for bugs or unclear documentation
@@ -522,13 +522,13 @@ This is an academic project, but suggestions and improvements are welcome! Feel 
 
 ---
 
-## 📝 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - **Genshin Impact** by miHoYo/HoYoverse for game mechanics inspiration
 - **Universidad Rey Juan Carlos** for academic guidance
@@ -536,12 +536,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 📞 Contact
+*Built for understanding multi-model data management*
 
-**Joaquín Joya Cacín**
-Universidad Rey Juan Carlos
-Grado en Diseño y Desarrollo de Videojuegos
-
----
-
-*Built with ❤️ for understanding multi-model data management*
