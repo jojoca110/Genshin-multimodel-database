@@ -1,0 +1,1124 @@
+<?xml version="1.0" ?>
+<personajes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:noNamespaceSchemaLocation="personajes.xsd">
+  <personaje id="1">
+    <nombre>Albedo</nombre>
+    <elemento>Geo</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Mandoble</tipo_arma>
+    <region>Mondstadt</region>
+    <habilidades>
+      <normal>Tecnica de espada de Favonius- Abor</normal>
+      <elemental>Abiogénesis: Isotoma solar</elemental>
+      <definitiva>Creacion: Marea tectonica</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="2">
+    <nombre>Alhacen</nombre>
+    <elemento>Dendro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Espada</tipo_arma>
+    <region>Sumeru</region>
+    <habilidades>
+      <normal>Metodo abductivo</normal>
+      <elemental>Universalidad: Emulacion teoretica</elemental>
+      <definitiva>Enajenacion: Contriccion fenomenologica</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="3">
+    <nombre>Amber</nombre>
+    <elemento>Pyro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Arco</tipo_arma>
+    <region>Mondstadt</region>
+    <habilidades>
+      <normal>As de la arqueria</normal>
+      <elemental>Marioneta explosiva</elemental>
+      <definitiva>Lluvia ardiente</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="4">
+    <nombre>Arataki Itto</nombre>
+    <elemento>Geo</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Mandoble</tipo_arma>
+    <region>Inazuma</region>
+    <habilidades>
+      <normal>Heroe del combate</normal>
+      <elemental>Exterminio del mal: ¡Embestida taurina!</elemental>
+      <definitiva>Rey oni maligno: ¡Itto contra todos!</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="5">
+    <nombre>Arlecchino</nombre>
+    <elemento>Pyro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Lanza</tipo_arma>
+    <region>Snezhnaya</region>
+    <habilidades>
+      <normal>Invitacion a una decapitacion</normal>
+      <elemental>Que todo sea cenizas</elemental>
+      <definitiva>Ascenso lunaciago</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="6">
+    <nombre>Baizhu</nombre>
+    <elemento>Dendro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Liyue</region>
+    <habilidades>
+      <normal>Acupuntura clasica</normal>
+      <elemental>Diagnostico universal</elemental>
+      <definitiva>Sanacion holisitca</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="7">
+    <nombre>Beidou</nombre>
+    <elemento>Electro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Mandoble</tipo_arma>
+    <region>Liyue</region>
+    <habilidades>
+      <normal>Conquista del oceano</normal>
+      <elemental>Invocadora de mareas</elemental>
+      <definitiva>Quebrantatormentas</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="8">
+    <nombre>Bennet</nombre>
+    <elemento>Pyro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Espada</tipo_arma>
+    <region>Mondstadt</region>
+    <habilidades/>
+  </personaje>
+  <personaje id="9">
+    <nombre>Barbara</nombre>
+    <elemento>Hydro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Mondstadt</region>
+    <habilidades>
+      <normal>Murmullo del agua</normal>
+      <elemental>Que empiece el concierto</elemental>
+      <definitiva>Milagro brillante</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="10">
+    <nombre>Candace</nombre>
+    <elemento>Hydro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Lanza</tipo_arma>
+    <region>Sumeru</region>
+    <habilidades>
+      <normal>Lanza radiante- En guardia</normal>
+      <elemental>Rito sagrado: Garza guardiana</elemental>
+      <definitiva>Rito sagrado: marea de aguzanieves</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="11">
+    <nombre>Charlotte</nombre>
+    <elemento>Cryo</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Fontaine</region>
+    <habilidades>
+      <normal>Criografia</normal>
+      <elemental>Enfoque: Composicion gelida</elemental>
+      <definitiva>Encuadre: Corroboracion integral</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="12">
+    <nombre>Chasca</nombre>
+    <elemento>Anemo</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Arco</tipo_arma>
+    <region>Natlan</region>
+    <habilidades>
+      <normal>Corriente plumifera</normal>
+      <elemental>Riendas persiguesombras</elemental>
+      <definitiva>Asalto espectral</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="13">
+    <nombre>Chevreuse</nombre>
+    <elemento>Pyro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Lanza</tipo_arma>
+    <region>Fontaine</region>
+    <habilidades>
+      <normal>Bayoneta de vanguardia (modificada)</normal>
+      <elemental>Fuego rapido de proximidad e intercepcion</elemental>
+      <definitiva>Bombardeo radial</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="14">
+    <nombre>Chiori</nombre>
+    <elemento>Geo</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Espada</tipo_arma>
+    <region>Inazuma</region>
+    <habilidades>
+      <normal>Tecnica tejecorazones</normal>
+      <elemental>Caricia de mangas</elemental>
+      <definitiva>Filos gemelos: Desenvaine aligero</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="15">
+    <nombre>Chongyun</nombre>
+    <elemento>Cryo</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Mandoble</tipo_arma>
+    <region>Liyue</region>
+    <habilidades>
+      <normal>Desgracia de los demonios</normal>
+      <elemental>Filo espiritual: Estratos de escarcha Chonghua</elemental>
+      <definitiva>Filo espiritual: Estrella cortanubes</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="16">
+    <nombre>Citlali</nombre>
+    <elemento>Cryo</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Natlan</region>
+    <habilidades>
+      <normal>Espiritismo atrapasombras</normal>
+      <elemental>Estrella negra albaescarcha</elemental>
+      <definitiva>Edicto multiastral</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="17">
+    <nombre>Clorinde</nombre>
+    <elemento>Electro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Espada</tipo_arma>
+    <region>Fontaine</region>
+    <habilidades>
+      <normal>Credo fantasmal</normal>
+      <elemental>Caza noctambula</elemental>
+      <definitiva>Destello final</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="18">
+    <nombre>Collei</nombre>
+    <elemento>Dendro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Arco</tipo_arma>
+    <region>Sumeru</region>
+    <habilidades>
+      <normal>Elogio de la arqueria</normal>
+      <elemental>Caricia de las flores</elemental>
+      <definitiva>Secreto miauravilloso</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="19">
+    <nombre>Cyno</nombre>
+    <elemento>Electro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Lanza</tipo_arma>
+    <region>Sumeru</region>
+    <habilidades>
+      <normal>Lanza de la invocacion</normal>
+      <elemental>Rito secreto: Guia de las almas abismales</elemental>
+      <definitiva>Rito sagrado: Celeridad lupina</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="20">
+    <nombre>Dehya</nombre>
+    <elemento>Pyro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Mandoble</tipo_arma>
+    <region>Sumeru</region>
+    <habilidades>
+      <normal>Sacudida aurea</normal>
+      <elemental>Fundicion infernal</elemental>
+      <definitiva>Dentellada ignivoma de la Leona</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="21">
+    <nombre>Diluc</nombre>
+    <elemento>Pyro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Mandoble</tipo_arma>
+    <region>Mondstadt</region>
+    <habilidades>
+      <normal>Espada templada</normal>
+      <elemental>Filo ardiente</elemental>
+      <definitiva>Amanecer</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="22">
+    <nombre>Diona</nombre>
+    <elemento>Cryo</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Arco</tipo_arma>
+    <region>Mondstadt</region>
+    <habilidades>
+      <normal>Punteria de cazador</normal>
+      <elemental>zarpazo helado</elemental>
+      <definitiva>Coctel asesino</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="23">
+    <nombre>Dori</nombre>
+    <elemento>Electro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Mandoble</tipo_arma>
+    <region>Sumeru</region>
+    <habilidades>
+      <normal>Danza de espadas fantasticas (modificada)</normal>
+      <elemental>Lampara magica: Cañonazo apaciguador</elemental>
+      <definitiva>Meticulosidad de Alcazarzaray</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="24">
+    <nombre>Emilie</nombre>
+    <elemento>Dendro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Lanza</tipo_arma>
+    <region>Fontaine</region>
+    <habilidades>
+      <normal>Lanza fantasmal (modificada)</normal>
+      <elemental>Coleccion de fragancias</elemental>
+      <definitiva>Representacion perfumada</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="25">
+    <nombre>Eula</nombre>
+    <elemento>Cryo</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Mandoble</tipo_arma>
+    <region>Mondstadt</region>
+    <habilidades>
+      <normal>Tecnica de espada de Favonius- Nobleza</normal>
+      <elemental>Vortice helado</elemental>
+      <definitiva>Fulgor glacial</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="26">
+    <nombre>Faruzan</nombre>
+    <elemento>Anemo</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Arco</tipo_arma>
+    <region>Sumeru</region>
+    <habilidades>
+      <normal>Disparo parto</normal>
+      <elemental>Cielo ventosao del Nasamjñin</elemental>
+      <definitiva>Camino del ascenso</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="27">
+    <nombre>Fishl</nombre>
+    <elemento>Electro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Arco</tipo_arma>
+    <region>Mondstadt</region>
+    <habilidades>
+      <normal>Flechas del juicio</normal>
+      <elemental>Vigia de la noche</elemental>
+      <definitiva>Ilusion nocturna</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="28">
+    <nombre>Freminet</nombre>
+    <elemento>Cryo</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Mandoble</tipo_arma>
+    <region>Fontaine</region>
+    <habilidades>
+      <normal>Espada vortiginosa</normal>
+      <elemental>Criopresurizacion</elemental>
+      <definitiva>Emboscada cazasombras</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="29">
+    <nombre>Furina</nombre>
+    <elemento>Hydro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Espada</tipo_arma>
+    <region>Fontaine</region>
+    <habilidades>
+      <normal>Convite de la solista</normal>
+      <elemental>Salon Solitaire</elemental>
+      <definitiva>¡Que el mundo entero festeje!</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="30">
+    <nombre>Gaming</nombre>
+    <elemento>Pyro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Mandoble</tipo_arma>
+    <region>Liyue</region>
+    <habilidades>
+      <normal>Zarpazo estelar</normal>
+      <elemental>Ascension bestial</elemental>
+      <definitiva>Pirodanza del suanni</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="31">
+    <nombre>Ganyu</nombre>
+    <elemento>Cryo</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Arco</tipo_arma>
+    <region>Liyue</region>
+    <habilidades>
+      <normal>Tecnica del tiro Liutian</normal>
+      <elemental>Senda de Chilin</elemental>
+      <definitiva>Diluvio celestial</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="32">
+    <nombre>Gorou</nombre>
+    <elemento>Geo</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Arco</tipo_arma>
+    <region>Inazuma</region>
+    <habilidades>
+      <normal>Flecha resquebrajadora</normal>
+      <elemental>Defensa integral canina</elemental>
+      <definitiva>Colmillo de la victoria</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="33">
+    <nombre>Hu Tao</nombre>
+    <elemento>Pyro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Lanza</tipo_arma>
+    <region>Liyue</region>
+    <habilidades>
+      <normal>Tecnica de lanza de El Camino</normal>
+      <elemental>Guia hacia el mas alla</elemental>
+      <definitiva>Calma de los espiritus</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="34">
+    <nombre>Iansan</nombre>
+    <elemento>Electro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Lanza</tipo_arma>
+    <region>Natlan</region>
+    <habilidades>
+      <normal>Punzada pesada</normal>
+      <elemental>Aceleron relampago</elemental>
+      <definitiva>Los tres principios de la fuerza</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="35">
+    <nombre>Jean</nombre>
+    <elemento>Anemo</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Espada</tipo_arma>
+    <region>Mondstadt</region>
+    <habilidades>
+      <normal>Tecnica de espada de Favonius</normal>
+      <elemental>Filo de ventisca</elemental>
+      <definitiva>Brisa de Dandelion</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="36">
+    <nombre>Kachina</nombre>
+    <elemento>Geo</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Lanza</tipo_arma>
+    <region>Natlan</region>
+    <habilidades>
+      <normal>Riscomordisco</normal>
+      <elemental>¡Adelante, turbogirador!</elemental>
+      <definitiva>¡Ahora voy en serio!</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="37">
+    <nombre>Kaedehara Kazuha</nombre>
+    <elemento>Anemo</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Espada</tipo_arma>
+    <region>Inazuma</region>
+    <habilidades>
+      <normal>Tecnica de espado Garyu</normal>
+      <elemental>Vehemencia estremecedora</elemental>
+      <definitiva>Filo de las diez mil hojas</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="38">
+    <nombre>Kaeya</nombre>
+    <elemento>Cryo</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Espada</tipo_arma>
+    <region>Mondstadt</region>
+    <habilidades>
+      <normal>Tecnica de espada ceremonial</normal>
+      <elemental>Golpe de escarcha</elemental>
+      <definitiva>Vals gelido</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="39">
+    <nombre>Kamisato Ayaka</nombre>
+    <elemento>Hydro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Espada</tipo_arma>
+    <region>Inazuma</region>
+    <habilidades>
+      <normal>Estilo Kamisato- Elegancia</normal>
+      <elemental>Estilo Kamisato: Flor de hielo</elemental>
+      <definitiva>Estilo Kamisato: Senda de escarcha</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="40">
+    <nombre>Kamisato Ayato</nombre>
+    <elemento>Hydro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Espada</tipo_arma>
+    <region>Inazuma</region>
+    <habilidades>
+      <normal>Estilo Kamisato- Marobashi</normal>
+      <elemental>Estilo Kamisato: Belleza reflejada</elemental>
+      <definitiva>Estilo Kamisato: Jardin acueo</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="41">
+    <nombre>Kaveh</nombre>
+    <elemento>Dendro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Mandoble</tipo_arma>
+    <region>Sumeru</region>
+    <habilidades>
+      <normal>Boceto esquematico</normal>
+      <elemental>Genio de la arquitectura</elemental>
+      <definitiva>Boveda policromada</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="42">
+    <nombre>Keching</nombre>
+    <elemento>Electro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Espada</tipo_arma>
+    <region>Liyue</region>
+    <habilidades>
+      <normal>Estilo Yunlai</normal>
+      <elemental>Retorno estelar</elemental>
+      <definitiva>Paseo celestial</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="43">
+    <nombre>Kinich</nombre>
+    <elemento>Dendro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Mandoble</tipo_arma>
+    <region>Natlan</region>
+    <habilidades>
+      <normal>Tecnica del sol nocturno</normal>
+      <elemental>Caza en suspension: Persecucion aerea</elemental>
+      <definitiva>Alabado sea el todopoderoso Señor de los Dragones</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="44">
+    <nombre>Kirara</nombre>
+    <elemento>Dendro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Espada</tipo_arma>
+    <region>Inazuma</region>
+    <habilidades>
+      <normal>Kirigami</normal>
+      <elemental>Nekopatada voladora</elemental>
+      <definitiva>Tecnica secreta: Entrega sorpresa</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="45">
+    <nombre>Klee</nombre>
+    <elemento>Pyro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Mondstadt</region>
+    <habilidades>
+      <normal>¡Buuum!</normal>
+      <elemental>Bomba saltarina</elemental>
+      <definitiva>Chispas explosivas</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="46">
+    <nombre>Kujou Sara</nombre>
+    <elemento>Electro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Arco</tipo_arma>
+    <region>Inazuma</region>
+    <habilidades>
+      <normal>Tecnica de arco Tengu</normal>
+      <elemental>Electroinvocacion Tengu</elemental>
+      <definitiva>Aplacamiento: Camino de la luz</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="47">
+    <nombre>Kuki Shinobi</nombre>
+    <elemento>Electro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Espada</tipo_arma>
+    <region>Inazuma</region>
+    <habilidades/>
+  </personaje>
+  <personaje id="48">
+    <nombre>Laila</nombre>
+    <elemento>Cryo</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Espada</tipo_arma>
+    <region>Sumeru</region>
+    <habilidades>
+      <normal>Senda radiante</normal>
+      <elemental>Noche solemne</elemental>
+      <definitiva>Sueño acunaestrellas</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="49">
+    <nombre>Lan Yan</nombre>
+    <elemento>Anemo</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Liyue</region>
+    <habilidades>
+      <normal>Faisan de agua</normal>
+      <elemental>Danza briznafenix</elemental>
+      <definitiva>Aurora lunar</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="50">
+    <nombre>Lisa</nombre>
+    <elemento>Electro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Mondstadt</region>
+    <habilidades>
+      <normal>Toque de relampago</normal>
+      <elemental>Arco violeta</elemental>
+      <definitiva>Rayo de la rosa</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="51">
+    <nombre>Lynette</nombre>
+    <elemento>Anemo</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Espada</tipo_arma>
+    <region>Fontaine</region>
+    <habilidades>
+      <normal>Estocada veloz</normal>
+      <elemental>Ahora me ves...</elemental>
+      <definitiva>Truco: Desvio de atencion</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="52">
+    <nombre>Lyney</nombre>
+    <elemento>Pyro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Arco</tipo_arma>
+    <region>Fontaine</region>
+    <habilidades>
+      <normal>Adivina la carta</normal>
+      <elemental>Luces del desconcierto</elemental>
+      <definitiva>Numero final: Desfile prodigioso</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="53">
+    <nombre>Mavuika</nombre>
+    <elemento>Pyro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Mandoble</tipo_arma>
+    <region>Natlan</region>
+    <habilidades>
+      <normal>Fuego tejedestinos</normal>
+      <elemental>Denominacion</elemental>
+      <definitiva>Infierno celestial</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="54">
+    <nombre>Mika</nombre>
+    <elemento>Cryo</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Lanza</tipo_arma>
+    <region>Mondstadt</region>
+    <habilidades>
+      <normal>Lanza de Favonius- Punta afilada</normal>
+      <elemental>Vortice hieloastral</elemental>
+      <definitiva>Himno plumiceleste</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="55">
+    <nombre>Mona</nombre>
+    <elemento>Hydro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Mondstadt</region>
+    <habilidades>
+      <normal>Destino revelado</normal>
+      <elemental>Espejismo del agua</elemental>
+      <definitiva>Orbita divina</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="56">
+    <nombre>Mualani</nombre>
+    <elemento>Hydro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Natlan</region>
+    <habilidades>
+      <normal>Refrescamiento</normal>
+      <elemental>Escualosurf rompeolas</elemental>
+      <definitiva>Misil acuaexplosivo</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="57">
+    <nombre>Nahida</nombre>
+    <elemento>Dendro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Sumeru</region>
+    <habilidades>
+      <normal>Akara</normal>
+      <elemental>Omnisciencia</elemental>
+      <definitiva>Corazon ilusorio</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="58">
+    <nombre>Navia</nombre>
+    <elemento>Geo</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Mandoble</tipo_arma>
+    <region>Fontaine</region>
+    <habilidades>
+      <normal>Declinacion directa</normal>
+      <elemental>Etiqueta vidriopirica</elemental>
+      <definitiva>Aluvion artillero</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="59">
+    <nombre>Neuvillette</nombre>
+    <elemento>Hydro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Fontaine</region>
+    <habilidades>
+      <normal>Remanso acuatico</normal>
+      <elemental>Plañido del resarcimiento</elemental>
+      <definitiva>Retorno mareal</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="60">
+    <nombre>Nilou</nombre>
+    <elemento>Hydro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Espada</tipo_arma>
+    <region>Sumeru</region>
+    <habilidades>
+      <normal>Danza de la media luna</normal>
+      <elemental>Danza de los siete reinos</elemental>
+      <definitiva>Danza del loto: Manantial onirico</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="61">
+    <nombre>Ninguang</nombre>
+    <elemento>Geo</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Liyue</region>
+    <habilidades>
+      <normal>Lanzamiento centelleante</normal>
+      <elemental>Pantalla de jade</elemental>
+      <definitiva>Devastaestrellas</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="62">
+    <nombre>Noelle</nombre>
+    <elemento>Geo</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Mandoble</tipo_arma>
+    <region>Mondstadt</region>
+    <habilidades>
+      <normal>Tecnica de espada de Favonius- Criada</normal>
+      <elemental>Guardianes del corazon</elemental>
+      <definitiva>Hora de limpiar</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="63">
+    <nombre>Ororon</nombre>
+    <elemento>Electro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Arco</tipo_arma>
+    <region>Natlan</region>
+    <habilidades>
+      <normal>Flecha albergaespiritus</normal>
+      <elemental>Amaparo de la noche</elemental>
+      <definitiva>Eco de la oscuridad</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="64">
+    <nombre>Qiqi</nombre>
+    <elemento>Cryo</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Espada</tipo_arma>
+    <region>Liyue</region>
+    <habilidades>
+      <normal>Tecnica de espada antigua</normal>
+      <elemental>magia Adeptus: Heraldo de la escarcha</elemental>
+      <definitiva>Magia Adeptus: Preservadora de la fortuna</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="65">
+    <nombre>Razor</nombre>
+    <elemento>Electro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Mandoble</tipo_arma>
+    <region>Mondstadt</region>
+    <habilidades>
+      <normal>Colmillo de acero</normal>
+      <elemental>Garra y trueno</elemental>
+      <definitiva>Colmillo relampago</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="66">
+    <nombre>Rosaria</nombre>
+    <elemento>Cryo</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Lanza</tipo_arma>
+    <region>Mondstadt</region>
+    <habilidades>
+      <normal>lanza eclesiastica</normal>
+      <elemental>Confesion improninciable</elemental>
+      <definitiva>Extremauncion</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="67">
+    <nombre>Sacarosa</nombre>
+    <elemento>Anemo</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Mondstadt</region>
+    <habilidades>
+      <normal>Creacion del Espiritu del Viento</normal>
+      <elemental>Creacion del espiritu del viento: Experimento 6308</elemental>
+      <definitiva>Creacion del espiritu del viento prohibida: Isomorfo 75 tipo II</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="68">
+    <nombre>Sangonomiya Kokomi</nombre>
+    <elemento>Hydro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Inazuma</region>
+    <habilidades>
+      <normal>La forma del agua</normal>
+      <elemental>Juramento de la medusa</elemental>
+      <definitiva>Encarnacion de las nereidas</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="69">
+    <nombre>Sayu</nombre>
+    <elemento>Anemo</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Mandoble</tipo_arma>
+    <region>Inazuma</region>
+    <habilidades>
+      <normal>Sable ninja de Los Ocelos</normal>
+      <elemental>Tecnica '¡Yujuuu!': Colision de viento</elemental>
+      <definitiva>Tecnica '¡Yujuuu!': Frenesi tejon</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="70">
+    <nombre>Sethos</nombre>
+    <elemento>Electro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Arco</tipo_arma>
+    <region>Sumeru</region>
+    <habilidades>
+      <normal>Arqueria de carrizo regia</normal>
+      <elemental>Rito ancestral: Rugido atronarena</elemental>
+      <definitiva>Rito secreto: Luz perforasombras</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="71">
+    <nombre>Shenhe</nombre>
+    <elemento>Cryo</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Lanza</tipo_arma>
+    <region>Liyue</region>
+    <habilidades>
+      <normal>Perforaestrellas</normal>
+      <elemental>Espiritu exorcizador</elemental>
+      <definitiva>Encantamiento de la damisela divina</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="72">
+    <nombre>Shikanoin Heizou</nombre>
+    <elemento>Anemo</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Inazuma</region>
+    <habilidades>
+      <normal>Artes marciales Fudou</normal>
+      <elemental>Pueñetazo cardiaco</elemental>
+      <definitiva>Parada huracanada</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="73">
+    <nombre>Shogun Raiden</nombre>
+    <elemento>Electro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Lanza</tipo_arma>
+    <region>Inazuma</region>
+    <habilidades>
+      <normal>Estilo Genryuu</normal>
+      <elemental>trascendencia: Presagio maligno</elemental>
+      <definitiva>tecnica secreta: Verdad onirica</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="74">
+    <nombre>Sigewinne</nombre>
+    <elemento>Hydro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Arco</tipo_arma>
+    <region>Fontaine</region>
+    <habilidades>
+      <normal>Terapia dirigida</normal>
+      <elemental>Hidroterapia de rebote</elemental>
+      <definitiva>Inyeccion de bondad sobresaturada</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="75">
+    <nombre>Tartaglia</nombre>
+    <elemento>Hydro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Arco</tipo_arma>
+    <region>Snezhnaya</region>
+    <habilidades>
+      <normal>Torrente cortante</normal>
+      <elemental>Legado del mal: Olas furiosas</elemental>
+      <definitiva>Caos: Obliteracion</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="76">
+    <nombre>Thoma</nombre>
+    <elemento>Pyro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Lanza</tipo_arma>
+    <region>Mondstadt</region>
+    <habilidades>
+      <normal>Lanza devastadora</normal>
+      <elemental>Bendicion incandescente</elemental>
+      <definitiva>Armadura calcinante</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="77">
+    <nombre>Tignari</nombre>
+    <elemento>Dendro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Arco</tipo_arma>
+    <region>Sumeru</region>
+    <habilidades>
+      <normal>Khanda rompebarreras</normal>
+      <elemental>Frutos del vijñana</elemental>
+      <definitiva>Flecha enredadora artificial</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="78">
+    <nombre>Trotamundos</nombre>
+    <elemento>Anemo</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Inazuma</region>
+    <habilidades>
+      <normal>Ondeo de estandartes</normal>
+      <elemental>Ilustracion emplumada: Balada del viento</elemental>
+      <definitiva>Kyougen: Cinco actos</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="79">
+    <nombre>Varesa</nombre>
+    <elemento>Electro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Natlan</region>
+    <habilidades>
+      <normal>¡Usa la cabeza!</normal>
+      <elemental>Salto del arcoiris nocturno</elemental>
+      <definitiva>¡Descenso fulgurante!</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="80">
+    <nombre>Venti</nombre>
+    <elemento>Anemo</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Arco</tipo_arma>
+    <region>Mondstadt</region>
+    <habilidades>
+      <normal>Punteria divina</normal>
+      <elemental>Sonata celestial</elemental>
+      <definitiva>Gran Oda del Viento</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="81">
+    <nombre>Wriothesley</nombre>
+    <elemento>Cryo</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Fontaine</region>
+    <habilidades>
+      <normal>Combo glaciodemoledor</normal>
+      <elemental>Envite ateridor</elemental>
+      <definitiva>Devoracion aureosombria</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="82">
+    <nombre>Xiangling</nombre>
+    <elemento>Pyro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Lanza</tipo_arma>
+    <region>Liyue</region>
+    <habilidades/>
+  </personaje>
+  <personaje id="83">
+    <nombre>Xianyun</nombre>
+    <elemento>Anemo</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Liyue</region>
+    <habilidades>
+      <normal>Palabra vientofloral</normal>
+      <elemental>Grulla del celaje</elemental>
+      <definitiva>Estrellas del crepusculo</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="84">
+    <nombre>Xiao</nombre>
+    <elemento>Anemo</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Lanza</tipo_arma>
+    <region>Liyue</region>
+    <habilidades>
+      <normal>Impulso de torbellino</normal>
+      <elemental>Ciclon de viento lemniscatico</elemental>
+      <definitiva>Azote de todos los males</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="85">
+    <nombre>Xilonen</nombre>
+    <elemento>Geo</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Espada</tipo_arma>
+    <region>Natlan</region>
+    <habilidades>
+      <normal>Caceria de Ehecatl</normal>
+      <elemental>Mezcla de la yohual</elemental>
+      <definitiva>¡Al ritmo del ocelote!</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="86">
+    <nombre>Xinqiu</nombre>
+    <elemento>Hydro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Espada</tipo_arma>
+    <region>Liyue</region>
+    <habilidades/>
+  </personaje>
+  <personaje id="87">
+    <nombre>Xinyian</nombre>
+    <elemento>Pyro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Mandoble</tipo_arma>
+    <region>Liyue</region>
+    <habilidades/>
+  </personaje>
+  <personaje id="88">
+    <nombre>Yae Miko</nombre>
+    <elemento>Electro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Inazuma</region>
+    <habilidades>
+      <normal>kitsune devorapecados</normal>
+      <elemental>Maleficio yako: Cerezo kitsune aniquilador</elemental>
+      <definitiva>Tecnica secreta suprema: Encarnacion de Kitsune Celestial</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="89">
+    <nombre>Yanfei</nombre>
+    <elemento>Pyro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Liyue</region>
+    <habilidades>
+      <normal>Sello igneo</normal>
+      <elemental>Trato cerrado</elemental>
+      <definitiva>Contrato vinculante</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="90">
+    <nombre>Yaoyao</nombre>
+    <elemento>Dendro</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Lanza</tipo_arma>
+    <region>Liyue</region>
+    <habilidades>
+      <normal>Giralanza</normal>
+      <elemental>Rabanal de las nubes</elemental>
+      <definitiva>Jadestello fugaz</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="91">
+    <nombre>Yelan</nombre>
+    <elemento>Hydro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Arco</tipo_arma>
+    <region>Liyue</region>
+    <habilidades>
+      <normal>Flecha subrepticia</normal>
+      <elemental>Atadura salvavidas</elemental>
+      <definitiva>Dado clarividente</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="92">
+    <nombre>Yoimiya</nombre>
+    <elemento>Pyro</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Arco</tipo_arma>
+    <region>Inazuma</region>
+    <habilidades>
+      <normal>Pirotecnia</normal>
+      <elemental>Danza de la polvora</elemental>
+      <definitiva>Saxifraaga de oro</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="93">
+    <nombre>Yumemizuki Mizuki</nombre>
+    <elemento>Anemo</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Catalizador</tipo_arma>
+    <region>Inazuma</region>
+    <habilidades>
+      <normal>Corazon puro, sueños puros</normal>
+      <elemental>Peregrinaje de Aisa Utamakura</elemental>
+      <definitiva>Terapia del manantial de Anraku</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="94">
+    <nombre>Yun Jin</nombre>
+    <elemento>Geo</elemento>
+    <rareza>4</rareza>
+    <tipo_arma>Lanza</tipo_arma>
+    <region>Liyue</region>
+    <habilidades>
+      <normal>Caricia de las nubes</normal>
+      <elemental>Disipadora de nimbos</elemental>
+      <definitiva>Estandarte romperrocas</definitiva>
+    </habilidades>
+  </personaje>
+  <personaje id="95">
+    <nombre>Zhongli</nombre>
+    <elemento>Geo</elemento>
+    <rareza>5</rareza>
+    <tipo_arma>Lanza</tipo_arma>
+    <region>Liyue</region>
+    <habilidades>
+      <normal>Lluvia petrea</normal>
+      <elemental>Dominus lapidis</elemental>
+      <definitiva>Lluvia estelar</definitiva>
+    </habilidades>
+  </personaje>
+</personajes>

@@ -1,0 +1,480 @@
+<?xml version="1.0" ?>
+<!DOCTYPE inventario_armas SYSTEM "inventario_armas.dtd">
+<inventario_armas>
+  <jugador id="1" nombre="TravelerMain">
+    <arma id="1">
+      <id_arma>30</id_arma>
+      <nombre>Primordial Jade Cutter</nombre>
+      <tipo>Espada</tipo>
+      <rareza>5</rareza>
+      <nivel>58</nivel>
+      <ataque_base>362.9</ataque_base>
+      <stat_secundario tipo="CRIT Rate%">31.7</stat_secundario>
+      <refinamiento>3</refinamiento>
+    </arma>
+    <arma id="2">
+      <id_arma>5</id_arma>
+      <nombre>Aqua Simiulacra</nombre>
+      <tipo>Arco</tipo>
+      <rareza>5</rareza>
+      <nivel>75</nivel>
+      <ataque_base>458.1</ataque_base>
+      <stat_secundario tipo="CRIT DMG%">76.6</stat_secundario>
+      <refinamiento>5</refinamiento>
+    </arma>
+    <arma id="3">
+      <id_arma>5</id_arma>
+      <nombre>Aqua Simiulacra</nombre>
+      <tipo>Arco</tipo>
+      <rareza>5</rareza>
+      <nivel>90</nivel>
+      <ataque_base>542.0</ataque_base>
+      <stat_secundario tipo="CRIT DMG%">88.2</stat_secundario>
+      <refinamiento>3</refinamiento>
+    </arma>
+    <arma id="4">
+      <id_arma>18</id_arma>
+      <nombre>Haran Geppaku Futsu</nombre>
+      <tipo>Espada</tipo>
+      <rareza>5</rareza>
+      <nivel>58</nivel>
+      <ataque_base>405.9</ataque_base>
+      <stat_secundario tipo="CRIT Rate%">23.8</stat_secundario>
+      <refinamiento>4</refinamiento>
+    </arma>
+    <arma id="5">
+      <id_arma>26</id_arma>
+      <nombre>Memory of Dust</nombre>
+      <tipo>Catalizador</tipo>
+      <rareza>5</rareza>
+      <nivel>90</nivel>
+      <ataque_base>608.0</ataque_base>
+      <stat_secundario tipo="ATQ%">49.6</stat_secundario>
+      <refinamiento>5</refinamiento>
+    </arma>
+    <arma id="6">
+      <id_arma>46</id_arma>
+      <nombre>Surf's Up</nombre>
+      <tipo>Catalizador</tipo>
+      <rareza>5</rareza>
+      <nivel>43</nivel>
+      <ataque_base>279.0</ataque_base>
+      <stat_secundario tipo="CRIT DMG%">51.8</stat_secundario>
+      <refinamiento>2</refinamiento>
+    </arma>
+    <arma id="7">
+      <id_arma>15</id_arma>
+      <nombre>Everlasting Moonglow</nombre>
+      <tipo>Catalizador</tipo>
+      <rareza>5</rareza>
+      <nivel>57</nivel>
+      <ataque_base>399.6</ataque_base>
+      <stat_secundario tipo="HP%">35.2</stat_secundario>
+      <refinamiento>4</refinamiento>
+    </arma>
+    <arma id="8">
+      <id_arma>12</id_arma>
+      <nombre>Crimson Moon's Semblance</nombre>
+      <tipo>Lanza</tipo>
+      <rareza>5</rareza>
+      <nivel>2</nivel>
+      <ataque_base>55.0</ataque_base>
+      <stat_secundario tipo="CRIT Rate%">5.0</stat_secundario>
+      <refinamiento>5</refinamiento>
+    </arma>
+    <arma id="9">
+      <id_arma>14</id_arma>
+      <nombre>Engulfing Lightning</nombre>
+      <tipo>Lanza</tipo>
+      <rareza>5</rareza>
+      <nivel>76</nivel>
+      <ataque_base>519.6</ataque_base>
+      <stat_secundario tipo="ER%">48.3</stat_secundario>
+      <refinamiento>5</refinamiento>
+    </arma>
+    <arma id="10">
+      <id_arma>12</id_arma>
+      <nombre>Crimson Moon's Semblance</nombre>
+      <tipo>Lanza</tipo>
+      <rareza>5</rareza>
+      <nivel>55</nivel>
+      <ataque_base>427.8</ataque_base>
+      <stat_secundario tipo="CRIT Rate%">15.3</stat_secundario>
+      <refinamiento>1</refinamiento>
+    </arma>
+  </jugador>
+  <jugador id="2" nombre="PaimonLover">
+    <arma id="1">
+      <id_arma>28</id_arma>
+      <nombre>Peak Patrol Song</nombre>
+      <tipo>Espada</tipo>
+      <rareza>5</rareza>
+      <nivel>37</nivel>
+      <ataque_base>245.4</ataque_base>
+      <stat_secundario tipo="DEF%">43.0</stat_secundario>
+      <refinamiento>3</refinamiento>
+    </arma>
+    <arma id="2">
+      <id_arma>28</id_arma>
+      <nombre>Peak Patrol Song</nombre>
+      <tipo>Espada</tipo>
+      <rareza>5</rareza>
+      <nivel>45</nivel>
+      <ataque_base>290.2</ataque_base>
+      <stat_secundario tipo="DEF%">49.0</stat_secundario>
+      <refinamiento>5</refinamiento>
+    </arma>
+    <arma id="3">
+      <id_arma>40</id_arma>
+      <nombre>Splendor of Tranquil Waters</nombre>
+      <tipo>Espada</tipo>
+      <rareza>5</rareza>
+      <nivel>90</nivel>
+      <ataque_base>542.0</ataque_base>
+      <stat_secundario tipo="CRIT DMG%">88.2</stat_secundario>
+      <refinamiento>1</refinamiento>
+    </arma>
+    <arma id="4">
+      <id_arma>43</id_arma>
+      <nombre>Starcaller's Watch</nombre>
+      <tipo>Catalizador</tipo>
+      <rareza>5</rareza>
+      <nivel>17</nivel>
+      <ataque_base>133.5</ataque_base>
+      <stat_secundario tipo="EM">95.2</stat_secundario>
+      <refinamiento>3</refinamiento>
+    </arma>
+    <arma id="5">
+      <id_arma>25</id_arma>
+      <nombre>Lumidouce Elegy</nombre>
+      <tipo>Lanza</tipo>
+      <rareza>5</rareza>
+      <nivel>79</nivel>
+      <ataque_base>538.5</ataque_base>
+      <stat_secundario tipo="CRIT Rate%">29.9</stat_secundario>
+      <refinamiento>5</refinamiento>
+    </arma>
+    <arma id="6">
+      <id_arma>47</id_arma>
+      <nombre>The First Great Magic</nombre>
+      <tipo>Arco</tipo>
+      <rareza>5</rareza>
+      <nivel>55</nivel>
+      <ataque_base>387.0</ataque_base>
+      <stat_secundario tipo="CRIT DMG%">45.8</stat_secundario>
+      <refinamiento>2</refinamiento>
+    </arma>
+    <arma id="7">
+      <id_arma>36</id_arma>
+      <nombre>Skyward Harp</nombre>
+      <tipo>Arco</tipo>
+      <rareza>5</rareza>
+      <nivel>83</nivel>
+      <ataque_base>624.8</ataque_base>
+      <stat_secundario tipo="CRIT Rate%">20.7</stat_secundario>
+      <refinamiento>5</refinamiento>
+    </arma>
+    <arma id="8">
+      <id_arma>53</id_arma>
+      <nombre>Veredict</nombre>
+      <tipo>Mandoble</tipo>
+      <rareza>5</rareza>
+      <nivel>45</nivel>
+      <ataque_base>357.5</ataque_base>
+      <stat_secundario tipo="CRIT Rate%">13.4</stat_secundario>
+      <refinamiento>4</refinamiento>
+    </arma>
+    <arma id="9">
+      <id_arma>11</id_arma>
+      <nombre>Crane's Echoing Call</nombre>
+      <tipo>Catalizador</tipo>
+      <rareza>5</rareza>
+      <nivel>47</nivel>
+      <ataque_base>406.7</ataque_base>
+      <stat_secundario tipo="ATQ%">10.3</stat_secundario>
+      <refinamiento>3</refinamiento>
+    </arma>
+    <arma id="10">
+      <id_arma>46</id_arma>
+      <nombre>Surf's Up</nombre>
+      <tipo>Catalizador</tipo>
+      <rareza>5</rareza>
+      <nivel>87</nivel>
+      <ataque_base>525.2</ataque_base>
+      <stat_secundario tipo="CRIT DMG%">85.9</stat_secundario>
+      <refinamiento>2</refinamiento>
+    </arma>
+    <arma id="11">
+      <id_arma>42</id_arma>
+      <nombre>Staff of the Scarlet Sands</nombre>
+      <tipo>Lanza</tipo>
+      <rareza>5</rareza>
+      <nivel>51</nivel>
+      <ataque_base>323.8</ataque_base>
+      <stat_secundario tipo="CRIT Rate%">29.0</stat_secundario>
+      <refinamiento>2</refinamiento>
+    </arma>
+    <arma id="12">
+      <id_arma>18</id_arma>
+      <nombre>Haran Geppaku Futsu</nombre>
+      <tipo>Espada</tipo>
+      <rareza>5</rareza>
+      <nivel>47</nivel>
+      <ataque_base>336.5</ataque_base>
+      <stat_secundario tipo="CRIT Rate%">20.6</stat_secundario>
+      <refinamiento>5</refinamiento>
+    </arma>
+    <arma id="13">
+      <id_arma>21</id_arma>
+      <nombre>Kagura's Verity</nombre>
+      <tipo>Catalizador</tipo>
+      <rareza>5</rareza>
+      <nivel>1</nivel>
+      <ataque_base>46.0</ataque_base>
+      <stat_secundario tipo="CRIT DMG%">14.4</stat_secundario>
+      <refinamiento>2</refinamiento>
+    </arma>
+    <arma id="14">
+      <id_arma>14</id_arma>
+      <nombre>Engulfing Lightning</nombre>
+      <tipo>Lanza</tipo>
+      <rareza>5</rareza>
+      <nivel>85</nivel>
+      <ataque_base>576.4</ataque_base>
+      <stat_secundario tipo="ER%">52.7</stat_secundario>
+      <refinamiento>4</refinamiento>
+    </arma>
+    <arma id="15">
+      <id_arma>34</id_arma>
+      <nombre>Skyward Atlas</nombre>
+      <tipo>Catalizador</tipo>
+      <rareza>5</rareza>
+      <nivel>20</nivel>
+      <ataque_base>181.6</ataque_base>
+      <stat_secundario tipo="ATQ%">12.7</stat_secundario>
+      <refinamiento>5</refinamiento>
+    </arma>
+    <arma id="16">
+      <id_arma>2</id_arma>
+      <nombre>A Thousand Floating Dreams</nombre>
+      <tipo>Catalizador</tipo>
+      <rareza>5</rareza>
+      <nivel>57</nivel>
+      <ataque_base>183.1</ataque_base>
+      <stat_secundario tipo="EM">188.2</stat_secundario>
+      <refinamiento>3</refinamiento>
+    </arma>
+    <arma id="17">
+      <id_arma>20</id_arma>
+      <nombre>jadefall's Splendor</nombre>
+      <tipo>Catalizador</tipo>
+      <rareza>5</rareza>
+      <nivel>83</nivel>
+      <ataque_base>563.8</ataque_base>
+      <stat_secundario tipo="HP%">46.5</stat_secundario>
+      <refinamiento>2</refinamiento>
+    </arma>
+  </jugador>
+  <jugador id="3" nombre="RexLapis">
+    <arma id="1">
+      <id_arma>10</id_arma>
+      <nombre>Cashflow Supervision</nombre>
+      <tipo>Catalizador</tipo>
+      <rareza>5</rareza>
+      <nivel>58</nivel>
+      <ataque_base>448.9</ataque_base>
+      <stat_secundario tipo="CRIT Rate%">15.9</stat_secundario>
+      <refinamiento>2</refinamiento>
+    </arma>
+    <arma id="2">
+      <id_arma>43</id_arma>
+      <nombre>Starcaller's Watch</nombre>
+      <tipo>Catalizador</tipo>
+      <rareza>5</rareza>
+      <nivel>48</nivel>
+      <ataque_base>307.0</ataque_base>
+      <stat_secundario tipo="EM">167.3</stat_secundario>
+      <refinamiento>4</refinamiento>
+    </arma>
+    <arma id="3">
+      <id_arma>1</id_arma>
+      <nombre>A Thousand Blazing Suns</nombre>
+      <tipo>Mandoble</tipo>
+      <rareza>5</rareza>
+      <nivel>73</nivel>
+      <ataque_base>608.8</ataque_base>
+      <stat_secundario tipo="CRIT Rate%">9.4</stat_secundario>
+      <refinamiento>1</refinamiento>
+    </arma>
+    <arma id="4">
+      <id_arma>36</id_arma>
+      <nombre>Skyward Harp</nombre>
+      <tipo>Arco</tipo>
+      <rareza>5</rareza>
+      <nivel>17</nivel>
+      <ataque_base>160.5</ataque_base>
+      <stat_secundario tipo="CRIT Rate%">7.9</stat_secundario>
+      <refinamiento>2</refinamiento>
+    </arma>
+    <arma id="5">
+      <id_arma>45</id_arma>
+      <nombre>Sunny Morning Sleep-In</nombre>
+      <tipo>Catalizador</tipo>
+      <rareza>5</rareza>
+      <nivel>2</nivel>
+      <ataque_base>49.6</ataque_base>
+      <stat_secundario tipo="EM">60.3</stat_secundario>
+      <refinamiento>3</refinamiento>
+    </arma>
+    <arma id="6">
+      <id_arma>49</id_arma>
+      <nombre>Thrundering Pulse</nombre>
+      <tipo>Arco</tipo>
+      <rareza>5</rareza>
+      <nivel>24</nivel>
+      <ataque_base>191.2</ataque_base>
+      <stat_secundario tipo="CRIT DMG%">27.8</stat_secundario>
+      <refinamiento>4</refinamiento>
+    </arma>
+    <arma id="7">
+      <id_arma>33</id_arma>
+      <nombre>Silvershower Heartstrings</nombre>
+      <tipo>Arco</tipo>
+      <rareza>5</rareza>
+      <nivel>54</nivel>
+      <ataque_base>340.6</ataque_base>
+      <stat_secundario tipo="HP%">45.2</stat_secundario>
+      <refinamiento>4</refinamiento>
+    </arma>
+    <arma id="8">
+      <id_arma>15</id_arma>
+      <nombre>Everlasting Moonglow</nombre>
+      <tipo>Catalizador</tipo>
+      <rareza>5</rareza>
+      <nivel>90</nivel>
+      <ataque_base>608.0</ataque_base>
+      <stat_secundario tipo="HP%">49.6</stat_secundario>
+      <refinamiento>4</refinamiento>
+    </arma>
+    <arma id="9">
+      <id_arma>56</id_arma>
+      <nombre>Wolf's Gravestone</nombre>
+      <tipo>Mandoble</tipo>
+      <rareza>5</rareza>
+      <nivel>90</nivel>
+      <ataque_base>608.0</ataque_base>
+      <stat_secundario tipo="ATQ%">49.6</stat_secundario>
+      <refinamiento>5</refinamiento>
+    </arma>
+    <arma id="10">
+      <id_arma>38</id_arma>
+      <nombre>Skyward Spine</nombre>
+      <tipo>Lanza</tipo>
+      <rareza>5</rareza>
+      <nivel>2</nivel>
+      <ataque_base>55.0</ataque_base>
+      <stat_secundario tipo="ER%">8.3</stat_secundario>
+      <refinamiento>2</refinamiento>
+    </arma>
+    <arma id="11">
+      <id_arma>51</id_arma>
+      <nombre>Tulaytullah's Rememberance</nombre>
+      <tipo>Catalizador</tipo>
+      <rareza>5</rareza>
+      <nivel>18</nivel>
+      <ataque_base>167.6</ataque_base>
+      <stat_secundario tipo="CRIT DMG%">16.2</stat_secundario>
+      <refinamiento>1</refinamiento>
+    </arma>
+    <arma id="12">
+      <id_arma>24</id_arma>
+      <nombre>Lost Prayer to the Sacred Winds</nombre>
+      <tipo>Catalizador</tipo>
+      <rareza>5</rareza>
+      <nivel>90</nivel>
+      <ataque_base>608.0</ataque_base>
+      <stat_secundario tipo="CRIT Rate%">33.1</stat_secundario>
+      <refinamiento>1</refinamiento>
+    </arma>
+    <arma id="13">
+      <id_arma>32</id_arma>
+      <nombre>Redhorn Stonethresher</nombre>
+      <tipo>Mandoble</tipo>
+      <rareza>5</rareza>
+      <nivel>80</nivel>
+      <ataque_base>486.0</ataque_base>
+      <stat_secundario tipo="CRIT DMG%">80.4</stat_secundario>
+      <refinamiento>5</refinamiento>
+    </arma>
+    <arma id="14">
+      <id_arma>44</id_arma>
+      <nombre>Summit Shaper</nombre>
+      <tipo>Espada</tipo>
+      <rareza>5</rareza>
+      <nivel>57</nivel>
+      <ataque_base>399.6</ataque_base>
+      <stat_secundario tipo="ATQ%">35.2</stat_secundario>
+      <refinamiento>4</refinamiento>
+    </arma>
+    <arma id="15">
+      <id_arma>42</id_arma>
+      <nombre>Staff of the Scarlet Sands</nombre>
+      <tipo>Lanza</tipo>
+      <rareza>5</rareza>
+      <nivel>90</nivel>
+      <ataque_base>542.0</ataque_base>
+      <stat_secundario tipo="CRIT Rate%">44.1</stat_secundario>
+      <refinamiento>5</refinamiento>
+    </arma>
+    <arma id="16">
+      <id_arma>23</id_arma>
+      <nombre>Light of Foliar Incision</nombre>
+      <tipo>Espada</tipo>
+      <rareza>5</rareza>
+      <nivel>55</nivel>
+      <ataque_base>346.2</ataque_base>
+      <stat_secundario tipo="CRIT DMG%">61.1</stat_secundario>
+      <refinamiento>4</refinamiento>
+    </arma>
+    <arma id="17">
+      <id_arma>20</id_arma>
+      <nombre>jadefall's Splendor</nombre>
+      <tipo>Catalizador</tipo>
+      <rareza>5</rareza>
+      <nivel>5</nivel>
+      <ataque_base>71.3</ataque_base>
+      <stat_secundario tipo="HP%">12.5</stat_secundario>
+      <refinamiento>3</refinamiento>
+    </arma>
+    <arma id="18">
+      <id_arma>28</id_arma>
+      <nombre>Peak Patrol Song</nombre>
+      <tipo>Espada</tipo>
+      <rareza>5</rareza>
+      <nivel>15</nivel>
+      <ataque_base>122.3</ataque_base>
+      <stat_secundario tipo="DEF%">26.5</stat_secundario>
+      <refinamiento>3</refinamiento>
+    </arma>
+    <arma id="19">
+      <id_arma>6</id_arma>
+      <nombre>Aquila Favonia</nombre>
+      <tipo>Espada</tipo>
+      <rareza>5</rareza>
+      <nivel>64</nivel>
+      <ataque_base>491.1</ataque_base>
+      <stat_secundario tipo="Daño Físico%">31.9</stat_secundario>
+      <refinamiento>2</refinamiento>
+    </arma>
+    <arma id="20">
+      <id_arma>11</id_arma>
+      <nombre>Crane's Echoing Call</nombre>
+      <tipo>Catalizador</tipo>
+      <rareza>5</rareza>
+      <nivel>6</nivel>
+      <ataque_base>87.9</ataque_base>
+      <stat_secundario tipo="ATQ%">4.3</stat_secundario>
+      <refinamiento>4</refinamiento>
+    </arma>
+  </jugador>
+</inventario_armas>

@@ -1,0 +1,3244 @@
+<?xml version="1.0" ?>
+<!DOCTYPE combates SYSTEM "combates.dtd">
+<combates>
+  <combate id="1">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-24</fecha>
+    <dominio>Urbe de las Cascadas</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Dendro">Collei</personaje>
+      <personaje elemento="Electro">Clorinde</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+    </equipo>
+    <tiempo>137</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="1_1" rareza="5" tipo="Flor" set="Son de Antaño" nombre="Flor de Son de Antaño" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK%">4.7</stat>
+          <stat tipo="CRIT DMG%">7.0</stat>
+          <stat tipo="ER%">5.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2409</mora>
+    </recompensas>
+  </combate>
+  <combate id="2">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-09</fecha>
+    <dominio>Corte de la Hibernación</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Pyro">Xiangling</personaje>
+      <personaje elemento="Dendro">Collei</personaje>
+      <personaje elemento="Electro">Clorinde</personaje>
+      <personaje elemento="Cryo">Qiqi</personaje>
+    </equipo>
+    <tiempo>98</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="2_1" rareza="5" tipo="Flor" set="Perla Oceánica" nombre="Flor de Perla Oceánica" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK%">4.7</stat>
+          <stat tipo="DEF%">7.3</stat>
+          <stat tipo="CRIT DMG%">7.0</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2431</mora>
+    </recompensas>
+  </combate>
+  <combate id="3">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-23</fecha>
+    <dominio>Fortaleza Hierrofundido</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Dendro">Kaveh</personaje>
+      <personaje elemento="Electro">Sethos</personaje>
+      <personaje elemento="Cryo">Charlotte</personaje>
+      <personaje elemento="Electro">Cyno</personaje>
+    </equipo>
+    <tiempo>133</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="3_1" rareza="5" tipo="Corona" set="Sueño de la Ninfa" nombre="Corona de Sueño de la Ninfa" nivel="0">
+        <stat_principal tipo="CRIT Rate%">CRIT Rate%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">4.1</stat>
+          <stat tipo="HP">239.0</stat>
+          <stat tipo="CRIT DMG%">7.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="3_2" rareza="5" tipo="Flor" set="Sueño de la Ninfa" nombre="Flor de Sueño de la Ninfa" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK%">4.1</stat>
+          <stat tipo="ATK">19.4</stat>
+          <stat tipo="CRIT Rate%">2.7</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4108</mora>
+    </recompensas>
+  </combate>
+  <combate id="4">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-04-01</fecha>
+    <dominio>Corte de la Hibernación</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Cryo">Kaeya</personaje>
+      <personaje elemento="Electro">Clorinde</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+    </equipo>
+    <tiempo>154</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="4_1" rareza="5" tipo="Flor" set="Perla Oceánica" nombre="Flor de Perla Oceánica" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT DMG%">7.8</stat>
+          <stat tipo="EM">23.3</stat>
+          <stat tipo="CRIT Rate%">3.5</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2295</mora>
+    </recompensas>
+  </combate>
+  <combate id="5">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-07</fecha>
+    <dominio>Estanque Claro y Caverna de la Montaña</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Hydro">Xinqiu</personaje>
+      <personaje elemento="Anemo">Sacarosa</personaje>
+      <personaje elemento="Dendro">Kaveh</personaje>
+      <personaje elemento="Cryo">Charlotte</personaje>
+    </equipo>
+    <tiempo>278</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="5_1" rareza="5" tipo="Flor" set="Ritual Antiguo de la Nobleza" nombre="Flor de Ritual Antiguo de la Nobleza" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">5.2</stat>
+          <stat tipo="CRIT DMG%">7.0</stat>
+          <stat tipo="ATK">17.5</stat>
+          <stat tipo="ER%">5.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="5_2" rareza="5" tipo="Pluma" set="Ritual Antiguo de la Nobleza" nombre="Pluma de Ritual Antiguo de la Nobleza" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT DMG%">7.8</stat>
+          <stat tipo="CRIT Rate%">3.5</stat>
+          <stat tipo="DEF%">5.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2455</mora>
+    </recompensas>
+  </combate>
+  <combate id="6">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-04-02</fecha>
+    <dominio>Muelle de Mampostería Abandonado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Electro">Clorinde</personaje>
+      <personaje elemento="Dendro">Collei</personaje>
+    </equipo>
+    <tiempo>90</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="6_1" rareza="5" tipo="Pluma" set="Réquiem del Corredor" nombre="Pluma de Réquiem del Corredor" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">18.5</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+          <stat tipo="DEF%">5.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2432</mora>
+    </recompensas>
+  </combate>
+  <combate id="7">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-12</fecha>
+    <dominio>Valle entre Montañas</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Electro">Clorinde</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Cryo">Qiqi</personaje>
+      <personaje elemento="Pyro">Xiangling</personaje>
+    </equipo>
+    <tiempo>200</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="7_1" rareza="5" tipo="Cáliz" set="Deceso del Cinabrio" nombre="Cáliz de Deceso del Cinabrio" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">5.2</stat>
+          <stat tipo="HP">268.9</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="7_2" rareza="5" tipo="Reloj" set="Eco del Sacrificio" nombre="Reloj de Eco del Sacrificio" nivel="0">
+        <stat_principal tipo="ER%">ER%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">7.3</stat>
+          <stat tipo="CRIT Rate%">2.7</stat>
+          <stat tipo="ATK%">5.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4974</mora>
+    </recompensas>
+  </combate>
+  <combate id="8">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-28</fecha>
+    <dominio>Palacio Oculto de la Fórmula de Zhou</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Cryo">Charlotte</personaje>
+      <personaje elemento="Anemo">Sacarosa</personaje>
+      <personaje elemento="Electro">Sethos</personaje>
+      <personaje elemento="Dendro">Kaveh</personaje>
+    </equipo>
+    <tiempo>99</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="8_1" rareza="5" tipo="Pluma" set="Bruja Carmesí en Llamas" nombre="Pluma de Bruja Carmesí en Llamas" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP">209.1</stat>
+          <stat tipo="EM">23.3</stat>
+          <stat tipo="ER%">4.5</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2064</mora>
+    </recompensas>
+  </combate>
+  <combate id="9">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-23</fecha>
+    <dominio>Guardia de la Montaña</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Cryo">Qiqi</personaje>
+      <personaje elemento="Pyro">Xiangling</personaje>
+    </equipo>
+    <tiempo>149</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="9_1" rareza="5" tipo="Corona" set="Llamas Albinas" nombre="Corona de Llamas Albinas" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ER%">6.5</stat>
+          <stat tipo="EM">18.6</stat>
+          <stat tipo="ATK">19.4</stat>
+          <stat tipo="HP%">4.7</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="9_2" rareza="5" tipo="Reloj" set="Llamas Albinas" nombre="Reloj de Llamas Albinas" nivel="0">
+        <stat_principal tipo="ER%">ER%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT Rate%">3.1</stat>
+          <stat tipo="DEF">18.5</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4336</mora>
+    </recompensas>
+  </combate>
+  <combate id="10">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-21</fecha>
+    <dominio>Dominio de Guyun</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Electro">Sethos</personaje>
+      <personaje elemento="Electro">Cyno</personaje>
+      <personaje elemento="Cryo">Charlotte</personaje>
+      <personaje elemento="Anemo">Sacarosa</personaje>
+    </equipo>
+    <tiempo>290</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="10_1" rareza="5" tipo="Corona" set="Retroceso del Meteorito" nombre="Corona de Retroceso del Meteorito" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT DMG%">5.4</stat>
+          <stat tipo="ATK">19.4</stat>
+          <stat tipo="DEF%">5.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="10_2" rareza="5" tipo="Corona" set="Retroceso del Meteorito" nombre="Corona de Retroceso del Meteorito" nivel="0">
+        <stat_principal tipo="HP%">HP%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP">298.8</stat>
+          <stat tipo="CRIT Rate%">3.9</stat>
+          <stat tipo="ER%">5.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4854</mora>
+    </recompensas>
+  </combate>
+  <combate id="11">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-04</fecha>
+    <dominio>Pico de Vindagnyr</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Electro">Clorinde</personaje>
+      <personaje elemento="Cryo">Kaeya</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+    </equipo>
+    <tiempo>135</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="11_1" rareza="5" tipo="Cáliz" set="Nómada del Invierno" nombre="Cáliz de Nómada del Invierno" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">5.2</stat>
+          <stat tipo="ER%">5.8</stat>
+          <stat tipo="HP">268.9</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="11_2" rareza="5" tipo="Cáliz" set="Nómada del Invierno" nombre="Cáliz de Nómada del Invierno" nivel="0">
+        <stat_principal tipo="Físico DMG%">Físico DMG%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="EM">18.6</stat>
+          <stat tipo="ATK">15.6</stat>
+          <stat tipo="DEF">20.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4998</mora>
+    </recompensas>
+  </combate>
+  <combate id="12">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-29</fecha>
+    <dominio>Fortaleza Hierrofundido</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Cryo">Charlotte</personaje>
+      <personaje elemento="Dendro">Kaveh</personaje>
+      <personaje elemento="Electro">Sethos</personaje>
+      <personaje elemento="Hydro">Xinqiu</personaje>
+    </equipo>
+    <tiempo>84</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="12_1" rareza="5" tipo="Pluma" set="Sueño de la Ninfa" nombre="Pluma de Sueño de la Ninfa" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ER%">5.8</stat>
+          <stat tipo="HP">298.8</stat>
+          <stat tipo="HP%">4.7</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="12_2" rareza="5" tipo="Flor" set="Sueño de la Ninfa" nombre="Flor de Sueño de la Ninfa" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">4.1</stat>
+          <stat tipo="ATK%">5.2</stat>
+          <stat tipo="DEF%">5.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4184</mora>
+    </recompensas>
+  </combate>
+  <combate id="13">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-06</fecha>
+    <dominio>Valle entre Montañas</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Pyro">Xiangling</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+    </equipo>
+    <tiempo>168</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="13_1" rareza="5" tipo="Corona" set="Eco del Sacrificio" nombre="Corona de Eco del Sacrificio" nivel="0">
+        <stat_principal tipo="CRIT Rate%">CRIT Rate%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT DMG%">7.8</stat>
+          <stat tipo="EM">21.0</stat>
+          <stat tipo="ATK%">5.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2020</mora>
+    </recompensas>
+  </combate>
+  <combate id="14">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-26</fecha>
+    <dominio>Dominio de Guyun</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Cryo">Qiqi</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+    </equipo>
+    <tiempo>166</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="14_1" rareza="5" tipo="Flor" set="Petra Arcaica" nombre="Flor de Petra Arcaica" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK">13.6</stat>
+          <stat tipo="ER%">6.5</stat>
+          <stat tipo="CRIT Rate%">2.7</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="14_2" rareza="5" tipo="Flor" set="Retroceso del Meteorito" nombre="Flor de Retroceso del Meteorito" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">5.8</stat>
+          <stat tipo="ER%">4.5</stat>
+          <stat tipo="ATK%">5.8</stat>
+          <stat tipo="EM">23.3</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="14_3" rareza="5" tipo="Reloj" set="Petra Arcaica" nombre="Reloj de Petra Arcaica" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ER%">5.2</stat>
+          <stat tipo="ATK">15.6</stat>
+          <stat tipo="HP">298.8</stat>
+          <stat tipo="HP%">4.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4898</mora>
+    </recompensas>
+  </combate>
+  <combate id="15">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-29</fecha>
+    <dominio>Aureópoli</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Electro">Sethos</personaje>
+      <personaje elemento="Cryo">Charlotte</personaje>
+      <personaje elemento="Anemo">Sacarosa</personaje>
+      <personaje elemento="Hydro">Xinqiu</personaje>
+    </equipo>
+    <tiempo>62</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="15_1" rareza="5" tipo="Flor" set="Épica del Pabellón del Desierto" nombre="Flor de Épica del Pabellón del Desierto" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="EM">23.3</stat>
+          <stat tipo="CRIT DMG%">7.0</stat>
+          <stat tipo="ATK">15.6</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2468</mora>
+    </recompensas>
+  </combate>
+  <combate id="16">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-22</fecha>
+    <dominio>Estanque Claro y Caverna de la Montaña</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Electro">Fishl</personaje>
+      <personaje elemento="Electro">Ororon</personaje>
+      <personaje elemento="Electro">Iansan</personaje>
+      <personaje elemento="Pyro">Lyney</personaje>
+    </equipo>
+    <tiempo>253</tiempo>
+    <resultado>Derrota</resultado>
+  </combate>
+  <combate id="17">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-09</fecha>
+    <dominio>Dominio de Guyun</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Geo">Xilonen</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+    </equipo>
+    <tiempo>235</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="17_1" rareza="5" tipo="Pluma" set="Retroceso del Meteorito" nombre="Pluma de Retroceso del Meteorito" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">20.8</stat>
+          <stat tipo="DEF%">7.3</stat>
+          <stat tipo="CRIT Rate%">3.9</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2116</mora>
+    </recompensas>
+  </combate>
+  <combate id="18">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-24</fecha>
+    <dominio>Corte de la Hibernación</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Pyro">Lyney</personaje>
+      <personaje elemento="Hydro">Barbara</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Electro">Fishl</personaje>
+    </equipo>
+    <tiempo>127</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="18_1" rareza="5" tipo="Reloj" set="Cáscara de Sueños Opulentos" nombre="Reloj de Cáscara de Sueños Opulentos" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">20.8</stat>
+          <stat tipo="CRIT DMG%">6.2</stat>
+          <stat tipo="EM">23.3</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2256</mora>
+    </recompensas>
+  </combate>
+  <combate id="19">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-07</fecha>
+    <dominio>Valle de los Recuerdos</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Geo">Xilonen</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Electro">Iansan</personaje>
+      <personaje elemento="Electro">Fishl</personaje>
+    </equipo>
+    <tiempo>108</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="19_1" rareza="5" tipo="Reloj" set="Sombra Verde Esmeralda" nombre="Reloj de Sombra Verde Esmeralda" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">6.6</stat>
+          <stat tipo="HP">209.1</stat>
+          <stat tipo="CRIT DMG%">6.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2342</mora>
+    </recompensas>
+  </combate>
+  <combate id="20">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-19</fecha>
+    <dominio>Jardín de otoño</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Pyro">Lyney</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Hydro">Barbara</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+    </equipo>
+    <tiempo>209</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="20_1" rareza="5" tipo="Reloj" set="Reminiscencia de la Purificación" nombre="Reloj de Reminiscencia de la Purificación" nivel="0">
+        <stat_principal tipo="EM">EM</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">18.5</stat>
+          <stat tipo="ATK%">4.7</stat>
+          <stat tipo="CRIT Rate%">3.5</stat>
+          <stat tipo="ATK">15.6</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2223</mora>
+    </recompensas>
+  </combate>
+  <combate id="21">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-26</fecha>
+    <dominio>Fortaleza Hierrofundido</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Electro">Fishl</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Hydro">Barbara</personaje>
+      <personaje elemento="Geo">Xilonen</personaje>
+    </equipo>
+    <tiempo>300</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="21_1" rareza="5" tipo="Cáliz" set="Fulgor de Vorukasha" nombre="Cáliz de Fulgor de Vorukasha" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">4.7</stat>
+          <stat tipo="DEF">16.2</stat>
+          <stat tipo="ATK">19.4</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="21_2" rareza="5" tipo="Pluma" set="Fulgor de Vorukasha" nombre="Pluma de Fulgor de Vorukasha" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">4.1</stat>
+          <stat tipo="HP">268.9</stat>
+          <stat tipo="CRIT Rate%">3.5</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4708</mora>
+    </recompensas>
+  </combate>
+  <combate id="22">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-05</fecha>
+    <dominio>Corte de la Hibernación</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Electro">Fishl</personaje>
+      <personaje elemento="Geo">Xilonen</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Pyro">Lyney</personaje>
+    </equipo>
+    <tiempo>167</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="22_1" rareza="5" tipo="Pluma" set="Cáscara de Sueños Opulentos" nombre="Pluma de Cáscara de Sueños Opulentos" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK%">5.2</stat>
+          <stat tipo="CRIT Rate%">2.7</stat>
+          <stat tipo="ER%">5.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="22_2" rareza="5" tipo="Pluma" set="Perla Oceánica" nombre="Pluma de Perla Oceánica" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK%">5.2</stat>
+          <stat tipo="CRIT Rate%">3.9</stat>
+          <stat tipo="EM">16.3</stat>
+          <stat tipo="HP">268.9</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4232</mora>
+    </recompensas>
+  </combate>
+  <combate id="23">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-04-02</fecha>
+    <dominio>Valle entre Montañas</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Electro">Dori</personaje>
+      <personaje elemento="Pyro">Chevreuse</personaje>
+      <personaje elemento="Dendro">Kirara</personaje>
+      <personaje elemento="Hydro">Furina</personaje>
+    </equipo>
+    <tiempo>299</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="23_1" rareza="5" tipo="Cáliz" set="Eco del Sacrificio" nombre="Cáliz de Eco del Sacrificio" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">18.5</stat>
+          <stat tipo="EM">18.6</stat>
+          <stat tipo="ATK%">4.7</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="23_2" rareza="5" tipo="Pluma" set="Deceso del Cinabrio" nombre="Pluma de Deceso del Cinabrio" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK%">4.1</stat>
+          <stat tipo="HP">268.9</stat>
+          <stat tipo="ER%">4.5</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4630</mora>
+    </recompensas>
+  </combate>
+  <combate id="24">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-20</fecha>
+    <dominio>Jardín Estival</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Cryo">Rosaria</personaje>
+      <personaje elemento="Pyro">Chevreuse</personaje>
+      <personaje elemento="Hydro">Furina</personaje>
+      <personaje elemento="Dendro">Kirara</personaje>
+    </equipo>
+    <tiempo>256</tiempo>
+    <resultado>Derrota</resultado>
+  </combate>
+  <combate id="25">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-03</fecha>
+    <dominio>Santuario de los Espíritus Iridiscentes</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Hydro">Candace</personaje>
+      <personaje elemento="Hydro">Xinqiu</personaje>
+      <personaje elemento="Electro">Fishl</personaje>
+      <personaje elemento="Anemo">Lan Yan</personaje>
+    </equipo>
+    <tiempo>106</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="25_1" rareza="5" tipo="Flor" set="Códice de Obsidiana" nombre="Flor de Códice de Obsidiana" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK">13.6</stat>
+          <stat tipo="CRIT DMG%">6.2</stat>
+          <stat tipo="ATK%">4.7</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="25_2" rareza="5" tipo="Flor" set="Códice de Obsidiana" nombre="Flor de Códice de Obsidiana" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ER%">6.5</stat>
+          <stat tipo="CRIT DMG%">7.0</stat>
+          <stat tipo="DEF%">5.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4876</mora>
+    </recompensas>
+  </combate>
+  <combate id="26">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-28</fecha>
+    <dominio>Fortaleza Hierrofundido</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Dendro">Yaoyao</personaje>
+      <personaje elemento="Hydro">Furina</personaje>
+      <personaje elemento="Pyro">Chevreuse</personaje>
+      <personaje elemento="Cryo">Rosaria</personaje>
+    </equipo>
+    <tiempo>76</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="26_1" rareza="5" tipo="Flor" set="Fulgor de Vorukasha" nombre="Flor de Fulgor de Vorukasha" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">7.3</stat>
+          <stat tipo="DEF">16.2</stat>
+          <stat tipo="ATK">17.5</stat>
+          <stat tipo="HP%">4.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="26_2" rareza="5" tipo="Cáliz" set="Sueño de la Ninfa" nombre="Cáliz de Sueño de la Ninfa" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT DMG%">7.8</stat>
+          <stat tipo="DEF">20.8</stat>
+          <stat tipo="EM">21.0</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4670</mora>
+    </recompensas>
+  </combate>
+  <combate id="27">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-31</fecha>
+    <dominio>Pico de Vindagnyr</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Hydro">Furina</personaje>
+      <personaje elemento="Pyro">Xinyian</personaje>
+      <personaje elemento="Dendro">Kirara</personaje>
+      <personaje elemento="Cryo">Rosaria</personaje>
+    </equipo>
+    <tiempo>170</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="27_1" rareza="5" tipo="Corona" set="Corazón de las Profundidades" nombre="Corona de Corazón de las Profundidades" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT DMG%">6.2</stat>
+          <stat tipo="HP">209.1</stat>
+          <stat tipo="CRIT Rate%">3.9</stat>
+          <stat tipo="ATK">13.6</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="27_2" rareza="5" tipo="Pluma" set="Corazón de las Profundidades" nombre="Pluma de Corazón de las Profundidades" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP">268.9</stat>
+          <stat tipo="DEF%">5.8</stat>
+          <stat tipo="EM">21.0</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2354</mora>
+    </recompensas>
+  </combate>
+  <combate id="28">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-08</fecha>
+    <dominio>Guardia de la Montaña</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Dendro">Collei</personaje>
+      <personaje elemento="Pyro">Xiangling</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+    </equipo>
+    <tiempo>144</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="28_1" rareza="5" tipo="Corona" set="Llamas Albinas" nombre="Corona de Llamas Albinas" nivel="0">
+        <stat_principal tipo="EM">EM</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">20.8</stat>
+          <stat tipo="CRIT DMG%">6.2</stat>
+          <stat tipo="ATK%">5.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2067</mora>
+    </recompensas>
+  </combate>
+  <combate id="29">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-30</fecha>
+    <dominio>Muelle de Mampostería Abandonado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Electro">Sethos</personaje>
+      <personaje elemento="Electro">Cyno</personaje>
+      <personaje elemento="Cryo">Charlotte</personaje>
+      <personaje elemento="Anemo">Sacarosa</personaje>
+    </equipo>
+    <tiempo>166</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="29_1" rareza="5" tipo="Pluma" set="Juramento de la Noche" nombre="Pluma de Juramento de la Noche" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP">239.0</stat>
+          <stat tipo="ATK%">5.8</stat>
+          <stat tipo="DEF">20.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="29_2" rareza="5" tipo="Flor" set="Juramento de la Noche" nombre="Flor de Juramento de la Noche" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">5.8</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+          <stat tipo="ER%">6.5</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4442</mora>
+    </recompensas>
+  </combate>
+  <combate id="30">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-23</fecha>
+    <dominio>Valle entre Montañas</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Cryo">Qiqi</personaje>
+      <personaje elemento="Dendro">Collei</personaje>
+      <personaje elemento="Pyro">Xiangling</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+    </equipo>
+    <tiempo>214</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="30_1" rareza="5" tipo="Reloj" set="Eco del Sacrificio" nombre="Reloj de Eco del Sacrificio" nivel="0">
+        <stat_principal tipo="HP%">HP%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">18.5</stat>
+          <stat tipo="ATK%">4.7</stat>
+          <stat tipo="DEF%">6.6</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="30_2" rareza="5" tipo="Cáliz" set="Eco del Sacrificio" nombre="Cáliz de Eco del Sacrificio" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT Rate%">3.5</stat>
+          <stat tipo="ATK">13.6</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+          <stat tipo="EM">21.0</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2332</mora>
+    </recompensas>
+  </combate>
+  <combate id="31">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-22</fecha>
+    <dominio>Palacio Oculto de la Fórmula de Zhou</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Cryo">Qiqi</personaje>
+      <personaje elemento="Pyro">Xiangling</personaje>
+      <personaje elemento="Cryo">Kaeya</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+    </equipo>
+    <tiempo>201</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="31_1" rareza="5" tipo="Corona" set="Virtuoso Corredor de Lava" nombre="Corona de Virtuoso Corredor de Lava" nivel="0">
+        <stat_principal tipo="HP%">HP%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT Rate%">3.9</stat>
+          <stat tipo="CRIT DMG%">7.8</stat>
+          <stat tipo="ER%">5.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="31_2" rareza="5" tipo="Reloj" set="Bruja Carmesí en Llamas" nombre="Reloj de Bruja Carmesí en Llamas" nivel="0">
+        <stat_principal tipo="ER%">ER%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">7.3</stat>
+          <stat tipo="ATK">13.6</stat>
+          <stat tipo="EM">21.0</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="31_3" rareza="5" tipo="Pluma" set="Bruja Carmesí en Llamas" nombre="Pluma de Bruja Carmesí en Llamas" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT Rate%">3.5</stat>
+          <stat tipo="HP">298.8</stat>
+          <stat tipo="ER%">5.2</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4394</mora>
+    </recompensas>
+  </combate>
+  <combate id="32">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-09</fecha>
+    <dominio>Valle de los Recuerdos</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Cryo">Qiqi</personaje>
+      <personaje elemento="Electro">Clorinde</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+    </equipo>
+    <tiempo>99</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="32_1" rareza="5" tipo="Pluma" set="Sombra Verde Esmeralda" nombre="Pluma de Sombra Verde Esmeralda" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK%">5.8</stat>
+          <stat tipo="CRIT DMG%">7.8</stat>
+          <stat tipo="HP%">5.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="32_2" rareza="5" tipo="Reloj" set="Doncella Amada" nombre="Reloj de Doncella Amada" nivel="0">
+        <stat_principal tipo="HP%">HP%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">16.2</stat>
+          <stat tipo="ATK%">4.1</stat>
+          <stat tipo="CRIT Rate%">2.7</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4260</mora>
+    </recompensas>
+  </combate>
+  <combate id="33">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-15</fecha>
+    <dominio>Estanque Claro y Caverna de la Montaña</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Electro">Clorinde</personaje>
+    </equipo>
+    <tiempo>293</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="33_1" rareza="5" tipo="Flor" set="Caballería Sanguinaria" nombre="Flor de Caballería Sanguinaria" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ER%">6.5</stat>
+          <stat tipo="DEF%">6.6</stat>
+          <stat tipo="EM">21.0</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="33_2" rareza="5" tipo="Flor" set="Caballería Sanguinaria" nombre="Flor de Caballería Sanguinaria" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">6.6</stat>
+          <stat tipo="HP%">5.8</stat>
+          <stat tipo="CRIT DMG%">7.8</stat>
+          <stat tipo="CRIT Rate%">2.7</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2415</mora>
+    </recompensas>
+  </combate>
+  <combate id="34">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-07</fecha>
+    <dominio>Teatro Apagado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Cryo">Qiqi</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Electro">Clorinde</personaje>
+    </equipo>
+    <tiempo>298</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="34_1" rareza="5" tipo="Corona" set="Ensoñación Inacabada" nombre="Corona de Ensoñación Inacabada" nivel="0">
+        <stat_principal tipo="HP%">HP%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT Rate%">3.1</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+          <stat tipo="ATK%">5.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="34_2" rareza="5" tipo="Reloj" set="Ensoñación Inacabada" nombre="Reloj de Ensoñación Inacabada" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT DMG%">7.8</stat>
+          <stat tipo="CRIT Rate%">3.9</stat>
+          <stat tipo="HP%">4.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4110</mora>
+    </recompensas>
+  </combate>
+  <combate id="35">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-18</fecha>
+    <dominio>Valle de los Recuerdos</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Cryo">Qiqi</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Dendro">Collei</personaje>
+      <personaje elemento="Pyro">Xiangling</personaje>
+    </equipo>
+    <tiempo>188</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="35_1" rareza="5" tipo="Reloj" set="Sombra Verde Esmeralda" nombre="Reloj de Sombra Verde Esmeralda" nivel="0">
+        <stat_principal tipo="HP%">HP%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT DMG%">7.8</stat>
+          <stat tipo="DEF">16.2</stat>
+          <stat tipo="ATK%">5.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="35_2" rareza="5" tipo="Cáliz" set="Doncella Amada" nombre="Cáliz de Doncella Amada" nivel="0">
+        <stat_principal tipo="HP%">HP%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP">209.1</stat>
+          <stat tipo="CRIT DMG%">6.2</stat>
+          <stat tipo="CRIT Rate%">2.7</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4432</mora>
+    </recompensas>
+  </combate>
+  <combate id="36">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-18</fecha>
+    <dominio>Teatro Apagado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Pyro">Xiangling</personaje>
+      <personaje elemento="Electro">Clorinde</personaje>
+      <personaje elemento="Cryo">Kaeya</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+    </equipo>
+    <tiempo>100</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="36_1" rareza="5" tipo="Flor" set="Fragmento de la Armonía Fantasiosa" nombre="Flor de Fragmento de la Armonía Fantasiosa" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">16.2</stat>
+          <stat tipo="ER%">6.5</stat>
+          <stat tipo="EM">23.3</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2479</mora>
+    </recompensas>
+  </combate>
+  <combate id="37">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-19</fecha>
+    <dominio>Fortaleza Hierrofundido</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Pyro">Lyney</personaje>
+      <personaje elemento="Geo">Xilonen</personaje>
+      <personaje elemento="Electro">Iansan</personaje>
+      <personaje elemento="Hydro">Barbara</personaje>
+    </equipo>
+    <tiempo>77</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="37_1" rareza="5" tipo="Flor" set="Fulgor de Vorukasha" nombre="Flor de Fulgor de Vorukasha" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">18.5</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+          <stat tipo="DEF%">5.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="37_2" rareza="5" tipo="Flor" set="Fulgor de Vorukasha" nombre="Flor de Fulgor de Vorukasha" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ER%">4.5</stat>
+          <stat tipo="ATK%">4.7</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4486</mora>
+    </recompensas>
+  </combate>
+  <combate id="38">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-13</fecha>
+    <dominio>Estupa Pratyekabuddha</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Geo">Xilonen</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Pyro">Lyney</personaje>
+      <personaje elemento="Hydro">Barbara</personaje>
+    </equipo>
+    <tiempo>295</tiempo>
+    <resultado>Derrota</resultado>
+  </combate>
+  <combate id="39">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-13</fecha>
+    <dominio>Aureópoli</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Electro">Iansan</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Geo">Xilonen</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+    </equipo>
+    <tiempo>155</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="39_1" rareza="5" tipo="Flor" set="Épica del Pabellón del Desierto" nombre="Flor de Épica del Pabellón del Desierto" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="EM">21.0</stat>
+          <stat tipo="HP%">5.2</stat>
+          <stat tipo="ATK%">5.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="39_2" rareza="5" tipo="Flor" set="Flor Olvidada del Paraíso" nombre="Flor de Flor Olvidada del Paraíso" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ER%">4.5</stat>
+          <stat tipo="DEF%">6.6</stat>
+          <stat tipo="DEF">16.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4274</mora>
+    </recompensas>
+  </combate>
+  <combate id="40">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-09</fecha>
+    <dominio>Jardín Estival</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Geo">Xilonen</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Electro">Fishl</personaje>
+      <personaje elemento="Hydro">Barbara</personaje>
+    </equipo>
+    <tiempo>76</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="40_1" rareza="5" tipo="Flor" set="Domador de Truenos" nombre="Flor de Domador de Truenos" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">4.1</stat>
+          <stat tipo="ER%">6.5</stat>
+          <stat tipo="DEF%">7.3</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="40_2" rareza="5" tipo="Reloj" set="Furia del Trueno" nombre="Reloj de Furia del Trueno" nivel="0">
+        <stat_principal tipo="ER%">ER%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK">17.5</stat>
+          <stat tipo="ATK%">4.7</stat>
+          <stat tipo="HP">209.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="40_3" rareza="5" tipo="Reloj" set="Domador de Truenos" nombre="Reloj de Domador de Truenos" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT Rate%">2.7</stat>
+          <stat tipo="DEF%">7.3</stat>
+          <stat tipo="HP%">5.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4702</mora>
+    </recompensas>
+  </combate>
+  <combate id="41">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-19</fecha>
+    <dominio>Valle de los Recuerdos</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Electro">Iansan</personaje>
+      <personaje elemento="Hydro">Barbara</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+    </equipo>
+    <tiempo>176</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="41_1" rareza="5" tipo="Flor" set="Sombra Verde Esmeralda" nombre="Flor de Sombra Verde Esmeralda" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT Rate%">3.5</stat>
+          <stat tipo="EM">23.3</stat>
+          <stat tipo="DEF">16.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="41_2" rareza="5" tipo="Cáliz" set="Doncella Amada" nombre="Cáliz de Doncella Amada" nivel="0">
+        <stat_principal tipo="Cryo DMG%">Cryo DMG%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK%">4.7</stat>
+          <stat tipo="CRIT DMG%">7.8</stat>
+          <stat tipo="CRIT Rate%">3.9</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="41_3" rareza="5" tipo="Corona" set="Sombra Verde Esmeralda" nombre="Corona de Sombra Verde Esmeralda" nivel="0">
+        <stat_principal tipo="CRIT DMG%">CRIT DMG%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK">15.6</stat>
+          <stat tipo="EM">16.3</stat>
+          <stat tipo="ATK%">5.8</stat>
+          <stat tipo="DEF">20.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4840</mora>
+    </recompensas>
+  </combate>
+  <combate id="42">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-24</fecha>
+    <dominio>Teatro Apagado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Anemo">Sayu</personaje>
+      <personaje elemento="Pyro">Chevreuse</personaje>
+      <personaje elemento="Hydro">Furina</personaje>
+      <personaje elemento="Dendro">Kirara</personaje>
+    </equipo>
+    <tiempo>152</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="42_1" rareza="5" tipo="Flor" set="Ensoñación Inacabada" nombre="Flor de Ensoñación Inacabada" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">5.2</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+          <stat tipo="EM">18.6</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="42_2" rareza="5" tipo="Pluma" set="Fragmento de la Armonía Fantasiosa" nombre="Pluma de Fragmento de la Armonía Fantasiosa" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="EM">18.6</stat>
+          <stat tipo="HP%">4.7</stat>
+          <stat tipo="ER%">5.2</stat>
+          <stat tipo="DEF%">5.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4230</mora>
+    </recompensas>
+  </combate>
+  <combate id="43">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-04-02</fecha>
+    <dominio>Fortaleza Hierrofundido</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Dendro">Yaoyao</personaje>
+      <personaje elemento="Electro">Dori</personaje>
+      <personaje elemento="Pyro">Xinyian</personaje>
+      <personaje elemento="Hydro">Furina</personaje>
+    </equipo>
+    <tiempo>124</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="43_1" rareza="5" tipo="Pluma" set="Fulgor de Vorukasha" nombre="Pluma de Fulgor de Vorukasha" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP">209.1</stat>
+          <stat tipo="ATK%">5.2</stat>
+          <stat tipo="DEF%">5.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="43_2" rareza="5" tipo="Cáliz" set="Sueño de la Ninfa" nombre="Cáliz de Sueño de la Ninfa" nivel="0">
+        <stat_principal tipo="Electro DMG%">Electro DMG%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="EM">23.3</stat>
+          <stat tipo="ATK%">5.2</stat>
+          <stat tipo="CRIT Rate%">2.7</stat>
+          <stat tipo="ATK">19.4</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4948</mora>
+    </recompensas>
+  </combate>
+  <combate id="44">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-20</fecha>
+    <dominio>Pico de Vindagnyr</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Pyro">Xinyian</personaje>
+      <personaje elemento="Dendro">Kirara</personaje>
+      <personaje elemento="Dendro">Yaoyao</personaje>
+      <personaje elemento="Cryo">Rosaria</personaje>
+    </equipo>
+    <tiempo>118</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="44_1" rareza="5" tipo="Reloj" set="Corazón de las Profundidades" nombre="Reloj de Corazón de las Profundidades" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">16.2</stat>
+          <stat tipo="DEF%">6.6</stat>
+          <stat tipo="HP%">4.1</stat>
+          <stat tipo="ER%">6.5</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2351</mora>
+    </recompensas>
+  </combate>
+  <combate id="45">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-14</fecha>
+    <dominio>Teatro Apagado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Hydro">Candace</personaje>
+      <personaje elemento="Cryo">Kaeya</personaje>
+      <personaje elemento="Anemo">Lan Yan</personaje>
+      <personaje elemento="Hydro">Xinqiu</personaje>
+    </equipo>
+    <tiempo>64</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="45_1" rareza="5" tipo="Cáliz" set="Fragmento de la Armonía Fantasiosa" nombre="Cáliz de Fragmento de la Armonía Fantasiosa" nivel="0">
+        <stat_principal tipo="Dendro DMG%">Dendro DMG%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ER%">5.8</stat>
+          <stat tipo="EM">16.3</stat>
+          <stat tipo="CRIT DMG%">7.0</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2260</mora>
+    </recompensas>
+  </combate>
+  <combate id="46">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-08</fecha>
+    <dominio>Jardín de otoño</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Dendro">Collei</personaje>
+      <personaje elemento="Electro">Fishl</personaje>
+      <personaje elemento="Cryo">Kaeya</personaje>
+      <personaje elemento="Electro">Razor</personaje>
+    </equipo>
+    <tiempo>109</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="46_1" rareza="5" tipo="Flor" set="Reminiscencia de la Purificación" nombre="Flor de Reminiscencia de la Purificación" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ER%">5.2</stat>
+          <stat tipo="CRIT Rate%">3.5</stat>
+          <stat tipo="DEF%">5.1</stat>
+          <stat tipo="EM">23.3</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="46_2" rareza="5" tipo="Corona" set="Reminiscencia de la Purificación" nombre="Corona de Reminiscencia de la Purificación" nivel="0">
+        <stat_principal tipo="HP%">HP%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="EM">23.3</stat>
+          <stat tipo="HP">298.8</stat>
+          <stat tipo="DEF%">5.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2450</mora>
+    </recompensas>
+  </combate>
+  <combate id="47">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-09</fecha>
+    <dominio>Pico de Vindagnyr</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Pyro">Gaming</personaje>
+      <personaje elemento="Anemo">Lan Yan</personaje>
+      <personaje elemento="Cryo">Kaeya</personaje>
+      <personaje elemento="Cryo">Mika</personaje>
+    </equipo>
+    <tiempo>85</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="47_1" rareza="5" tipo="Pluma" set="Nómada del Invierno" nombre="Pluma de Nómada del Invierno" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">16.2</stat>
+          <stat tipo="EM">16.3</stat>
+          <stat tipo="HP">209.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="47_2" rareza="5" tipo="Flor" set="Nómada del Invierno" nombre="Flor de Nómada del Invierno" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK">13.6</stat>
+          <stat tipo="CRIT DMG%">7.8</stat>
+          <stat tipo="DEF">20.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4990</mora>
+    </recompensas>
+  </combate>
+  <combate id="48">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-26</fecha>
+    <dominio>Santuario de los Espíritus Iridiscentes</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Electro">Clorinde</personaje>
+      <personaje elemento="Pyro">Xiangling</personaje>
+      <personaje elemento="Cryo">Qiqi</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+    </equipo>
+    <tiempo>142</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="48_1" rareza="5" tipo="Reloj" set="Pergamino del Héroe de la Ciudad de las Cenizas" nombre="Reloj de Pergamino del Héroe de la Ciudad de las Cenizas" nivel="0">
+        <stat_principal tipo="HP%">HP%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">5.8</stat>
+          <stat tipo="EM">21.0</stat>
+          <stat tipo="ATK">13.6</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="48_2" rareza="5" tipo="Pluma" set="Códice de Obsidiana" nombre="Pluma de Códice de Obsidiana" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">6.6</stat>
+          <stat tipo="CRIT DMG%">6.2</stat>
+          <stat tipo="CRIT Rate%">3.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="48_3" rareza="5" tipo="Pluma" set="Códice de Obsidiana" nombre="Pluma de Códice de Obsidiana" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT DMG%">7.8</stat>
+          <stat tipo="HP%">5.8</stat>
+          <stat tipo="EM">21.0</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="48_4" rareza="5" tipo="Corona" set="Códice de Obsidiana" nombre="Corona de Códice de Obsidiana" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">5.8</stat>
+          <stat tipo="CRIT DMG%">7.0</stat>
+          <stat tipo="ATK">19.4</stat>
+          <stat tipo="DEF%">7.3</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4102</mora>
+    </recompensas>
+  </combate>
+  <combate id="49">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-04</fecha>
+    <dominio>Teatro Apagado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Dendro">Collei</personaje>
+      <personaje elemento="Electro">Clorinde</personaje>
+      <personaje elemento="Cryo">Kaeya</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+    </equipo>
+    <tiempo>131</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="49_1" rareza="5" tipo="Corona" set="Fragmento de la Armonía Fantasiosa" nombre="Corona de Fragmento de la Armonía Fantasiosa" nivel="0">
+        <stat_principal tipo="HP%">HP%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">5.1</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+          <stat tipo="EM">16.3</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2213</mora>
+    </recompensas>
+  </combate>
+  <combate id="50">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-29</fecha>
+    <dominio>Jardín de otoño</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Cryo">Qiqi</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Electro">Clorinde</personaje>
+      <personaje elemento="Pyro">Xiangling</personaje>
+    </equipo>
+    <tiempo>169</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="50_1" rareza="5" tipo="Flor" set="Emblema del Destino" nombre="Flor de Emblema del Destino" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">5.1</stat>
+          <stat tipo="ER%">4.5</stat>
+          <stat tipo="CRIT Rate%">3.9</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="50_2" rareza="5" tipo="Corona" set="Emblema del Destino" nombre="Corona de Emblema del Destino" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK">13.6</stat>
+          <stat tipo="CRIT DMG%">7.0</stat>
+          <stat tipo="HP">209.1</stat>
+          <stat tipo="HP%">4.7</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="50_3" rareza="5" tipo="Reloj" set="Emblema del Destino" nombre="Reloj de Emblema del Destino" nivel="0">
+        <stat_principal tipo="HP%">HP%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP">239.0</stat>
+          <stat tipo="EM">21.0</stat>
+          <stat tipo="ATK">19.4</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="50_4" rareza="5" tipo="Reloj" set="Reminiscencia de la Purificación" nombre="Reloj de Reminiscencia de la Purificación" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK">19.4</stat>
+          <stat tipo="ATK%">4.1</stat>
+          <stat tipo="DEF">18.5</stat>
+          <stat tipo="ER%">5.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4404</mora>
+    </recompensas>
+  </combate>
+  <combate id="51">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-24</fecha>
+    <dominio>Corte de la Hibernación</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Dendro">Collei</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Pyro">Xiangling</personaje>
+    </equipo>
+    <tiempo>259</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="51_1" rareza="5" tipo="Pluma" set="Cáscara de Sueños Opulentos" nombre="Pluma de Cáscara de Sueños Opulentos" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">5.8</stat>
+          <stat tipo="CRIT Rate%">2.7</stat>
+          <stat tipo="HP%">5.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="51_2" rareza="5" tipo="Pluma" set="Perla Oceánica" nombre="Pluma de Perla Oceánica" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">4.7</stat>
+          <stat tipo="DEF">20.8</stat>
+          <stat tipo="HP">239.0</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="51_3" rareza="5" tipo="Pluma" set="Cáscara de Sueños Opulentos" nombre="Pluma de Cáscara de Sueños Opulentos" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">16.2</stat>
+          <stat tipo="HP%">5.2</stat>
+          <stat tipo="CRIT DMG%">6.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4782</mora>
+    </recompensas>
+  </combate>
+  <combate id="52">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-24</fecha>
+    <dominio>Muelle de Mampostería Abandonado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Cryo">Kaeya</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+    </equipo>
+    <tiempo>99</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="52_1" rareza="5" tipo="Corona" set="Réquiem del Corredor" nombre="Corona de Réquiem del Corredor" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT DMG%">7.8</stat>
+          <stat tipo="ER%">5.2</stat>
+          <stat tipo="CRIT Rate%">2.7</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="52_2" rareza="5" tipo="Cáliz" set="Réquiem del Corredor" nombre="Cáliz de Réquiem del Corredor" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">5.8</stat>
+          <stat tipo="ATK%">4.7</stat>
+          <stat tipo="HP">298.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="52_3" rareza="5" tipo="Flor" set="Réquiem del Corredor" nombre="Flor de Réquiem del Corredor" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="EM">21.0</stat>
+          <stat tipo="DEF%">6.6</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="52_4" rareza="5" tipo="Corona" set="Réquiem del Corredor" nombre="Corona de Réquiem del Corredor" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">4.7</stat>
+          <stat tipo="CRIT DMG%">7.8</stat>
+          <stat tipo="DEF">18.5</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4684</mora>
+    </recompensas>
+  </combate>
+  <combate id="53">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-26</fecha>
+    <dominio>Teatro Apagado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Hydro">Xinqiu</personaje>
+      <personaje elemento="Anemo">Sacarosa</personaje>
+      <personaje elemento="Electro">Cyno</personaje>
+      <personaje elemento="Dendro">Kaveh</personaje>
+    </equipo>
+    <tiempo>79</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="53_1" rareza="5" tipo="Flor" set="Fragmento de la Armonía Fantasiosa" nombre="Flor de Fragmento de la Armonía Fantasiosa" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">5.8</stat>
+          <stat tipo="ATK">17.5</stat>
+          <stat tipo="ER%">5.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2238</mora>
+    </recompensas>
+  </combate>
+  <combate id="54">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-21</fecha>
+    <dominio>Estanque Claro y Caverna de la Montaña</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Cryo">Kaeya</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Electro">Clorinde</personaje>
+    </equipo>
+    <tiempo>236</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="54_1" rareza="5" tipo="Reloj" set="Ritual Antiguo de la Nobleza" nombre="Reloj de Ritual Antiguo de la Nobleza" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK">13.6</stat>
+          <stat tipo="DEF">23.1</stat>
+          <stat tipo="ATK%">5.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="54_2" rareza="5" tipo="Reloj" set="Ritual Antiguo de la Nobleza" nombre="Reloj de Ritual Antiguo de la Nobleza" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">20.8</stat>
+          <stat tipo="ER%">6.5</stat>
+          <stat tipo="DEF%">6.6</stat>
+          <stat tipo="CRIT DMG%">7.0</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="54_3" rareza="5" tipo="Reloj" set="Caballería Sanguinaria" nombre="Reloj de Caballería Sanguinaria" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT Rate%">3.9</stat>
+          <stat tipo="CRIT DMG%">6.2</stat>
+          <stat tipo="ATK">13.6</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="54_4" rareza="5" tipo="Flor" set="Ritual Antiguo de la Nobleza" nombre="Flor de Ritual Antiguo de la Nobleza" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT Rate%">3.5</stat>
+          <stat tipo="DEF%">6.6</stat>
+          <stat tipo="HP%">5.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4566</mora>
+    </recompensas>
+  </combate>
+  <combate id="55">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-07</fecha>
+    <dominio>Guardia de la Montaña</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Dendro">Collei</personaje>
+      <personaje elemento="Cryo">Qiqi</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+    </equipo>
+    <tiempo>155</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="55_1" rareza="5" tipo="Reloj" set="Tenacidad de la Geoarmada" nombre="Reloj de Tenacidad de la Geoarmada" nivel="0">
+        <stat_principal tipo="ER%">ER%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">5.8</stat>
+          <stat tipo="HP">268.9</stat>
+          <stat tipo="DEF%">7.3</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="55_2" rareza="5" tipo="Pluma" set="Llamas Albinas" nombre="Pluma de Llamas Albinas" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT Rate%">3.9</stat>
+          <stat tipo="EM">23.3</stat>
+          <stat tipo="HP%">5.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4088</mora>
+    </recompensas>
+  </combate>
+  <combate id="56">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-10</fecha>
+    <dominio>Teatro Apagado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Electro">Cyno</personaje>
+      <personaje elemento="Cryo">Charlotte</personaje>
+      <personaje elemento="Electro">Sethos</personaje>
+      <personaje elemento="Hydro">Xinqiu</personaje>
+    </equipo>
+    <tiempo>149</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="56_1" rareza="5" tipo="Flor" set="Ensoñación Inacabada" nombre="Flor de Ensoñación Inacabada" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">5.8</stat>
+          <stat tipo="EM">21.0</stat>
+          <stat tipo="ER%">5.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2082</mora>
+    </recompensas>
+  </combate>
+  <combate id="57">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-13</fecha>
+    <dominio>Valle de los Recuerdos</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Cryo">Qiqi</personaje>
+      <personaje elemento="Dendro">Collei</personaje>
+    </equipo>
+    <tiempo>295</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="57_1" rareza="5" tipo="Corona" set="Doncella Amada" nombre="Corona de Doncella Amada" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="EM">18.6</stat>
+          <stat tipo="CRIT DMG%">6.2</stat>
+          <stat tipo="HP">268.9</stat>
+          <stat tipo="ATK">15.6</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="57_2" rareza="5" tipo="Pluma" set="Doncella Amada" nombre="Pluma de Doncella Amada" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">5.8</stat>
+          <stat tipo="CRIT DMG%">7.0</stat>
+          <stat tipo="EM">18.6</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="57_3" rareza="5" tipo="Cáliz" set="Sombra Verde Esmeralda" nombre="Cáliz de Sombra Verde Esmeralda" nivel="0">
+        <stat_principal tipo="HP%">HP%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="EM">16.3</stat>
+          <stat tipo="DEF">23.1</stat>
+          <stat tipo="HP">239.0</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4448</mora>
+    </recompensas>
+  </combate>
+  <combate id="58">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-15</fecha>
+    <dominio>Aureópoli</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Dendro">Collei</personaje>
+      <personaje elemento="Cryo">Qiqi</personaje>
+      <personaje elemento="Cryo">Kaeya</personaje>
+      <personaje elemento="Electro">Clorinde</personaje>
+    </equipo>
+    <tiempo>265</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="58_1" rareza="5" tipo="Corona" set="Épica del Pabellón del Desierto" nombre="Corona de Épica del Pabellón del Desierto" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">5.2</stat>
+          <stat tipo="ATK%">4.7</stat>
+          <stat tipo="HP">239.0</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="58_2" rareza="5" tipo="Cáliz" set="Flor Olvidada del Paraíso" nombre="Cáliz de Flor Olvidada del Paraíso" nivel="0">
+        <stat_principal tipo="Anemo DMG%">Anemo DMG%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="EM">21.0</stat>
+          <stat tipo="ER%">6.5</stat>
+          <stat tipo="ATK%">5.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4480</mora>
+    </recompensas>
+  </combate>
+  <combate id="59">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-17</fecha>
+    <dominio>Corte de la Hibernación</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Dendro">Collei</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+    </equipo>
+    <tiempo>267</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="59_1" rareza="5" tipo="Cáliz" set="Cáscara de Sueños Opulentos" nombre="Cáliz de Cáscara de Sueños Opulentos" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP">209.1</stat>
+          <stat tipo="CRIT DMG%">6.2</stat>
+          <stat tipo="ER%">5.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="59_2" rareza="5" tipo="Flor" set="Perla Oceánica" nombre="Flor de Perla Oceánica" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">5.1</stat>
+          <stat tipo="CRIT DMG%">7.0</stat>
+          <stat tipo="ATK">17.5</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2471</mora>
+    </recompensas>
+  </combate>
+  <combate id="60">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-21</fecha>
+    <dominio>Teatro Apagado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Dendro">Collei</personaje>
+      <personaje elemento="Cryo">Kaeya</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+    </equipo>
+    <tiempo>138</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="60_1" rareza="5" tipo="Cáliz" set="Fragmento de la Armonía Fantasiosa" nombre="Cáliz de Fragmento de la Armonía Fantasiosa" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK">13.6</stat>
+          <stat tipo="HP%">5.8</stat>
+          <stat tipo="CRIT DMG%">7.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2166</mora>
+    </recompensas>
+  </combate>
+  <combate id="61">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-28</fecha>
+    <dominio>Estupa Pratyekabuddha</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Cryo">Kaeya</personaje>
+      <personaje elemento="Electro">Clorinde</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Pyro">Xiangling</personaje>
+    </equipo>
+    <tiempo>89</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="61_1" rareza="5" tipo="Flor" set="Sueños Áureos" nombre="Flor de Sueños Áureos" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ER%">6.5</stat>
+          <stat tipo="CRIT Rate%">3.1</stat>
+          <stat tipo="ATK">17.5</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="61_2" rareza="5" tipo="Cáliz" set="Recuerdos del Bosque" nombre="Cáliz de Recuerdos del Bosque" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT Rate%">3.1</stat>
+          <stat tipo="ATK">17.5</stat>
+          <stat tipo="DEF">16.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4636</mora>
+    </recompensas>
+  </combate>
+  <combate id="62">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-19</fecha>
+    <dominio>Santuario de los Espíritus Iridiscentes</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Pyro">Lyney</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Hydro">Barbara</personaje>
+    </equipo>
+    <tiempo>71</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="62_1" rareza="5" tipo="Reloj" set="Códice de Obsidiana" nombre="Reloj de Códice de Obsidiana" nivel="0">
+        <stat_principal tipo="EM">EM</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT DMG%">6.2</stat>
+          <stat tipo="DEF%">5.1</stat>
+          <stat tipo="DEF">16.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="62_2" rareza="5" tipo="Pluma" set="Códice de Obsidiana" nombre="Pluma de Códice de Obsidiana" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ER%">5.2</stat>
+          <stat tipo="ATK%">4.7</stat>
+          <stat tipo="DEF%">5.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="62_3" rareza="5" tipo="Reloj" set="Códice de Obsidiana" nombre="Reloj de Códice de Obsidiana" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT Rate%">3.5</stat>
+          <stat tipo="ATK">19.4</stat>
+          <stat tipo="ER%">4.5</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4260</mora>
+    </recompensas>
+  </combate>
+  <combate id="63">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-04-02</fecha>
+    <dominio>Corte de la Hibernación</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Hydro">Barbara</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Geo">Xilonen</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+    </equipo>
+    <tiempo>81</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="63_1" rareza="5" tipo="Corona" set="Cáscara de Sueños Opulentos" nombre="Corona de Cáscara de Sueños Opulentos" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK">15.6</stat>
+          <stat tipo="EM">18.6</stat>
+          <stat tipo="HP">268.9</stat>
+          <stat tipo="DEF">20.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="63_2" rareza="5" tipo="Reloj" set="Perla Oceánica" nombre="Reloj de Perla Oceánica" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">4.7</stat>
+          <stat tipo="CRIT DMG%">6.2</stat>
+          <stat tipo="DEF">23.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="63_3" rareza="5" tipo="Corona" set="Perla Oceánica" nombre="Corona de Perla Oceánica" nivel="0">
+        <stat_principal tipo="HP%">HP%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT DMG%">7.0</stat>
+          <stat tipo="DEF">23.1</stat>
+          <stat tipo="DEF%">5.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4520</mora>
+    </recompensas>
+  </combate>
+  <combate id="64">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-11</fecha>
+    <dominio>Corte de la Hibernación</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Electro">Iansan</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Electro">Ororon</personaje>
+      <personaje elemento="Electro">Fishl</personaje>
+    </equipo>
+    <tiempo>105</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="64_1" rareza="5" tipo="Reloj" set="Cáscara de Sueños Opulentos" nombre="Reloj de Cáscara de Sueños Opulentos" nivel="0">
+        <stat_principal tipo="HP%">HP%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">23.1</stat>
+          <stat tipo="CRIT DMG%">6.2</stat>
+          <stat tipo="DEF%">5.1</stat>
+          <stat tipo="CRIT Rate%">3.5</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2048</mora>
+    </recompensas>
+  </combate>
+  <combate id="65">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-09</fecha>
+    <dominio>Aureópoli</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Pyro">Lyney</personaje>
+      <personaje elemento="Electro">Ororon</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+    </equipo>
+    <tiempo>171</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="65_1" rareza="5" tipo="Flor" set="Épica del Pabellón del Desierto" nombre="Flor de Épica del Pabellón del Desierto" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT DMG%">5.4</stat>
+          <stat tipo="EM">18.6</stat>
+          <stat tipo="HP%">4.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="65_2" rareza="5" tipo="Pluma" set="Épica del Pabellón del Desierto" nombre="Pluma de Épica del Pabellón del Desierto" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ER%">5.8</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+          <stat tipo="DEF%">5.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4908</mora>
+    </recompensas>
+  </combate>
+  <combate id="66">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-31</fecha>
+    <dominio>Valle entre Montañas</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Geo">Xilonen</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+    </equipo>
+    <tiempo>120</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="66_1" rareza="5" tipo="Flor" set="Eco del Sacrificio" nombre="Flor de Eco del Sacrificio" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">5.8</stat>
+          <stat tipo="EM">23.3</stat>
+          <stat tipo="ER%">5.8</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="66_2" rareza="5" tipo="Corona" set="Deceso del Cinabrio" nombre="Corona de Deceso del Cinabrio" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK">17.5</stat>
+          <stat tipo="EM">18.6</stat>
+          <stat tipo="HP">268.9</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="66_3" rareza="5" tipo="Reloj" set="Eco del Sacrificio" nombre="Reloj de Eco del Sacrificio" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT DMG%">6.2</stat>
+          <stat tipo="ATK">13.6</stat>
+          <stat tipo="CRIT Rate%">2.7</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4750</mora>
+    </recompensas>
+  </combate>
+  <combate id="67">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-05</fecha>
+    <dominio>Terminación del Pecado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Pyro">Lyney</personaje>
+      <personaje elemento="Electro">Ororon</personaje>
+      <personaje elemento="Electro">Fishl</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+    </equipo>
+    <tiempo>287</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="67_1" rareza="5" tipo="Reloj" set="Compañía Dorada" nombre="Reloj de Compañía Dorada" nivel="0">
+        <stat_principal tipo="HP%">HP%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT DMG%">7.0</stat>
+          <stat tipo="ER%">5.2</stat>
+          <stat tipo="DEF">23.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2129</mora>
+    </recompensas>
+  </combate>
+  <combate id="68">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-26</fecha>
+    <dominio>Aureópoli</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Electro">Fishl</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Pyro">Lyney</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+    </equipo>
+    <tiempo>291</tiempo>
+    <resultado>Derrota</resultado>
+  </combate>
+  <combate id="69">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-21</fecha>
+    <dominio>Valle entre Montañas</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Geo">Xilonen</personaje>
+      <personaje elemento="Hydro">Barbara</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Electro">Fishl</personaje>
+    </equipo>
+    <tiempo>225</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="69_1" rareza="5" tipo="Pluma" set="Deceso del Cinabrio" nombre="Pluma de Deceso del Cinabrio" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="EM">18.6</stat>
+          <stat tipo="HP%">5.2</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2167</mora>
+    </recompensas>
+  </combate>
+  <combate id="70">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-17</fecha>
+    <dominio>Terminación del Pecado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Geo">Xilonen</personaje>
+      <personaje elemento="Hydro">Barbara</personaje>
+    </equipo>
+    <tiempo>87</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="70_1" rareza="5" tipo="Flor" set="Compañía Dorada" nombre="Flor de Compañía Dorada" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK">17.5</stat>
+          <stat tipo="DEF%">6.6</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="70_2" rareza="5" tipo="Corona" set="Compañía Dorada" nombre="Corona de Compañía Dorada" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK">15.6</stat>
+          <stat tipo="ER%">5.2</stat>
+          <stat tipo="EM">18.6</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="70_3" rareza="5" tipo="Reloj" set="Compañía Dorada" nombre="Reloj de Compañía Dorada" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT DMG%">7.8</stat>
+          <stat tipo="ATK">17.5</stat>
+          <stat tipo="ER%">4.5</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="70_4" rareza="5" tipo="Pluma" set="Cazador Fantasmal" nombre="Pluma de Cazador Fantasmal" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT Rate%">3.9</stat>
+          <stat tipo="HP%">4.7</stat>
+          <stat tipo="EM">16.3</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4334</mora>
+    </recompensas>
+  </combate>
+  <combate id="71">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-11</fecha>
+    <dominio>Jardín Estival</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Hydro">Barbara</personaje>
+      <personaje elemento="Electro">Fishl</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+    </equipo>
+    <tiempo>255</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="71_1" rareza="5" tipo="Cáliz" set="Furia del Trueno" nombre="Cáliz de Furia del Trueno" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP">209.1</stat>
+          <stat tipo="CRIT DMG%">6.2</stat>
+          <stat tipo="CRIT Rate%">3.9</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="71_2" rareza="5" tipo="Pluma" set="Domador de Truenos" nombre="Pluma de Domador de Truenos" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">23.1</stat>
+          <stat tipo="ATK%">5.2</stat>
+          <stat tipo="HP%">4.7</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2155</mora>
+    </recompensas>
+  </combate>
+  <combate id="72">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-23</fecha>
+    <dominio>Muelle de Mampostería Abandonado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Hydro">Barbara</personaje>
+      <personaje elemento="Electro">Iansan</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+    </equipo>
+    <tiempo>198</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="72_1" rareza="5" tipo="Reloj" set="Réquiem del Corredor" nombre="Reloj de Réquiem del Corredor" nivel="0">
+        <stat_principal tipo="ER%">ER%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">5.1</stat>
+          <stat tipo="CRIT Rate%">3.9</stat>
+          <stat tipo="ATK">19.4</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2026</mora>
+    </recompensas>
+  </combate>
+  <combate id="73">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-10</fecha>
+    <dominio>Guardia de la Montaña</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Electro">Fishl</personaje>
+      <personaje elemento="Hydro">Barbara</personaje>
+    </equipo>
+    <tiempo>219</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="73_1" rareza="5" tipo="Cáliz" set="Tenacidad de la Geoarmada" nombre="Cáliz de Tenacidad de la Geoarmada" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">20.8</stat>
+          <stat tipo="ATK%">4.7</stat>
+          <stat tipo="HP">209.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="73_2" rareza="5" tipo="Flor" set="Llamas Albinas" nombre="Flor de Llamas Albinas" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">6.6</stat>
+          <stat tipo="ATK%">5.2</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="73_3" rareza="5" tipo="Reloj" set="Tenacidad de la Geoarmada" nombre="Reloj de Tenacidad de la Geoarmada" nivel="0">
+        <stat_principal tipo="HP%">HP%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT Rate%">3.1</stat>
+          <stat tipo="ATK">15.6</stat>
+          <stat tipo="EM">18.6</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="73_4" rareza="5" tipo="Flor" set="Llamas Albinas" nombre="Flor de Llamas Albinas" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">5.1</stat>
+          <stat tipo="ATK%">4.7</stat>
+          <stat tipo="HP%">4.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4430</mora>
+    </recompensas>
+  </combate>
+  <combate id="74">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-30</fecha>
+    <dominio>Fortaleza Hierrofundido</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Hydro">Furina</personaje>
+      <personaje elemento="Electro">Dori</personaje>
+      <personaje elemento="Dendro">Kirara</personaje>
+      <personaje elemento="Dendro">Yaoyao</personaje>
+    </equipo>
+    <tiempo>270</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="74_1" rareza="5" tipo="Cáliz" set="Sueño de la Ninfa" nombre="Cáliz de Sueño de la Ninfa" nivel="0">
+        <stat_principal tipo="Geo DMG%">Geo DMG%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP">298.8</stat>
+          <stat tipo="DEF">18.5</stat>
+          <stat tipo="DEF%">7.3</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="74_2" rareza="5" tipo="Corona" set="Sueño de la Ninfa" nombre="Corona de Sueño de la Ninfa" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ER%">6.5</stat>
+          <stat tipo="ATK">13.6</stat>
+          <stat tipo="HP%">4.1</stat>
+          <stat tipo="DEF">16.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="74_3" rareza="5" tipo="Pluma" set="Sueño de la Ninfa" nombre="Pluma de Sueño de la Ninfa" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ER%">5.2</stat>
+          <stat tipo="CRIT Rate%">3.1</stat>
+          <stat tipo="DEF">23.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="74_4" rareza="5" tipo="Pluma" set="Fulgor de Vorukasha" nombre="Pluma de Fulgor de Vorukasha" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ER%">5.8</stat>
+          <stat tipo="ATK%">4.1</stat>
+          <stat tipo="HP%">4.7</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4332</mora>
+    </recompensas>
+  </combate>
+  <combate id="75">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-16</fecha>
+    <dominio>Urbe de las Cascadas</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Dendro">Kirara</personaje>
+      <personaje elemento="Electro">Dori</personaje>
+      <personaje elemento="Dendro">Yaoyao</personaje>
+      <personaje elemento="Cryo">Rosaria</personaje>
+    </equipo>
+    <tiempo>84</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="75_1" rareza="5" tipo="Reloj" set="Murmullo del Bosque Reverberante" nombre="Reloj de Murmullo del Bosque Reverberante" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK%">4.1</stat>
+          <stat tipo="DEF">23.1</stat>
+          <stat tipo="EM">18.6</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2279</mora>
+    </recompensas>
+  </combate>
+  <combate id="76">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-15</fecha>
+    <dominio>Valle entre Montañas</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Pyro">Xinyian</personaje>
+      <personaje elemento="Dendro">Yaoyao</personaje>
+      <personaje elemento="Cryo">Rosaria</personaje>
+      <personaje elemento="Electro">Dori</personaje>
+    </equipo>
+    <tiempo>213</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="76_1" rareza="5" tipo="Reloj" set="Deceso del Cinabrio" nombre="Reloj de Deceso del Cinabrio" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="EM">18.6</stat>
+          <stat tipo="CRIT DMG%">6.2</stat>
+          <stat tipo="HP">268.9</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2259</mora>
+    </recompensas>
+  </combate>
+  <combate id="77">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-12</fecha>
+    <dominio>Valle entre Montañas</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Pyro">Chevreuse</personaje>
+      <personaje elemento="Anemo">Sayu</personaje>
+      <personaje elemento="Electro">Dori</personaje>
+      <personaje elemento="Cryo">Rosaria</personaje>
+    </equipo>
+    <tiempo>150</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="77_1" rareza="5" tipo="Cáliz" set="Deceso del Cinabrio" nombre="Cáliz de Deceso del Cinabrio" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK">15.6</stat>
+          <stat tipo="HP">268.9</stat>
+          <stat tipo="ER%">6.5</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="77_2" rareza="5" tipo="Corona" set="Eco del Sacrificio" nombre="Corona de Eco del Sacrificio" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT DMG%">6.2</stat>
+          <stat tipo="DEF">20.8</stat>
+          <stat tipo="DEF%">5.8</stat>
+          <stat tipo="ATK">13.6</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2037</mora>
+    </recompensas>
+  </combate>
+  <combate id="78">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-19</fecha>
+    <dominio>Valle de los Recuerdos</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Pyro">Gaming</personaje>
+      <personaje elemento="Hydro">Candace</personaje>
+      <personaje elemento="Electro">Razor</personaje>
+      <personaje elemento="Anemo">Lan Yan</personaje>
+    </equipo>
+    <tiempo>187</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="78_1" rareza="5" tipo="Corona" set="Sombra Verde Esmeralda" nombre="Corona de Sombra Verde Esmeralda" nivel="0">
+        <stat_principal tipo="CRIT Rate%">CRIT Rate%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK%">5.2</stat>
+          <stat tipo="DEF">23.1</stat>
+          <stat tipo="DEF%">6.6</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2275</mora>
+    </recompensas>
+  </combate>
+  <combate id="79">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-12</fecha>
+    <dominio>Muelle de Mampostería Abandonado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Hydro">Furina</personaje>
+      <personaje elemento="Cryo">Rosaria</personaje>
+      <personaje elemento="Anemo">Sayu</personaje>
+      <personaje elemento="Dendro">Yaoyao</personaje>
+    </equipo>
+    <tiempo>108</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="79_1" rareza="5" tipo="Pluma" set="Juramento de la Noche" nombre="Pluma de Juramento de la Noche" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT DMG%">7.8</stat>
+          <stat tipo="ER%">6.5</stat>
+          <stat tipo="ATK%">4.7</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="79_2" rareza="5" tipo="Pluma" set="Juramento de la Noche" nombre="Pluma de Juramento de la Noche" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP">239.0</stat>
+          <stat tipo="DEF">20.8</stat>
+          <stat tipo="ATK%">4.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4482</mora>
+    </recompensas>
+  </combate>
+  <combate id="80">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-19</fecha>
+    <dominio>Valle de los Recuerdos</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Pyro">Xinyian</personaje>
+      <personaje elemento="Electro">Dori</personaje>
+      <personaje elemento="Pyro">Chevreuse</personaje>
+      <personaje elemento="Anemo">Sayu</personaje>
+    </equipo>
+    <tiempo>247</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="80_1" rareza="5" tipo="Flor" set="Doncella Amada" nombre="Flor de Doncella Amada" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="EM">16.3</stat>
+          <stat tipo="DEF">23.1</stat>
+          <stat tipo="ER%">5.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2479</mora>
+    </recompensas>
+  </combate>
+  <combate id="81">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-19</fecha>
+    <dominio>Pico de Vindagnyr</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Electro">Dori</personaje>
+      <personaje elemento="Dendro">Kirara</personaje>
+      <personaje elemento="Pyro">Xinyian</personaje>
+      <personaje elemento="Pyro">Chevreuse</personaje>
+    </equipo>
+    <tiempo>72</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="81_1" rareza="5" tipo="Cáliz" set="Corazón de las Profundidades" nombre="Cáliz de Corazón de las Profundidades" nivel="0">
+        <stat_principal tipo="Hydro DMG%">Hydro DMG%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="EM">16.3</stat>
+          <stat tipo="DEF">20.8</stat>
+          <stat tipo="ATK%">4.7</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="81_2" rareza="5" tipo="Flor" set="Nómada del Invierno" nombre="Flor de Nómada del Invierno" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="EM">23.3</stat>
+          <stat tipo="CRIT DMG%">7.0</stat>
+          <stat tipo="HP%">4.7</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2491</mora>
+    </recompensas>
+  </combate>
+  <combate id="82">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-11</fecha>
+    <dominio>Pico de Vindagnyr</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Cryo">Mika</personaje>
+      <personaje elemento="Pyro">Gaming</personaje>
+      <personaje elemento="Hydro">Candace</personaje>
+      <personaje elemento="Electro">Fishl</personaje>
+    </equipo>
+    <tiempo>93</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="82_1" rareza="5" tipo="Corona" set="Nómada del Invierno" nombre="Corona de Nómada del Invierno" nivel="0">
+        <stat_principal tipo="HP%">HP%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT Rate%">3.9</stat>
+          <stat tipo="DEF%">5.8</stat>
+          <stat tipo="CRIT DMG%">7.0</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="82_2" rareza="5" tipo="Flor" set="Nómada del Invierno" nombre="Flor de Nómada del Invierno" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">20.8</stat>
+          <stat tipo="CRIT DMG%">7.0</stat>
+          <stat tipo="DEF%">6.6</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4912</mora>
+    </recompensas>
+  </combate>
+  <combate id="83">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-04-02</fecha>
+    <dominio>Teatro Apagado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Dendro">Kirara</personaje>
+      <personaje elemento="Cryo">Rosaria</personaje>
+      <personaje elemento="Anemo">Sayu</personaje>
+      <personaje elemento="Hydro">Furina</personaje>
+    </equipo>
+    <tiempo>171</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="83_1" rareza="5" tipo="Flor" set="Fragmento de la Armonía Fantasiosa" nombre="Flor de Fragmento de la Armonía Fantasiosa" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">7.3</stat>
+          <stat tipo="CRIT Rate%">3.5</stat>
+          <stat tipo="CRIT DMG%">6.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2122</mora>
+    </recompensas>
+  </combate>
+  <combate id="84">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-08</fecha>
+    <dominio>Jardín Estival</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Hydro">Furina</personaje>
+      <personaje elemento="Dendro">Kirara</personaje>
+      <personaje elemento="Pyro">Chevreuse</personaje>
+      <personaje elemento="Pyro">Xinyian</personaje>
+    </equipo>
+    <tiempo>270</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="84_1" rareza="5" tipo="Corona" set="Domador de Truenos" nombre="Corona de Domador de Truenos" nivel="0">
+        <stat_principal tipo="ATK%">ATK%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP">298.8</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+          <stat tipo="CRIT Rate%">3.5</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="84_2" rareza="5" tipo="Corona" set="Furia del Trueno" nombre="Corona de Furia del Trueno" nivel="0">
+        <stat_principal tipo="CRIT Rate%">CRIT Rate%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ER%">6.5</stat>
+          <stat tipo="HP%">5.8</stat>
+          <stat tipo="ATK%">5.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2371</mora>
+    </recompensas>
+  </combate>
+  <combate id="85">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-17</fecha>
+    <dominio>Aureópoli</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Electro">Dori</personaje>
+      <personaje elemento="Cryo">Rosaria</personaje>
+      <personaje elemento="Hydro">Furina</personaje>
+      <personaje elemento="Dendro">Yaoyao</personaje>
+    </equipo>
+    <tiempo>74</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="85_1" rareza="5" tipo="Flor" set="Épica del Pabellón del Desierto" nombre="Flor de Épica del Pabellón del Desierto" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT Rate%">2.7</stat>
+          <stat tipo="DEF%">5.8</stat>
+          <stat tipo="HP%">4.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="85_2" rareza="5" tipo="Flor" set="Épica del Pabellón del Desierto" nombre="Flor de Épica del Pabellón del Desierto" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT Rate%">3.5</stat>
+          <stat tipo="ATK%">4.7</stat>
+          <stat tipo="ATK">17.5</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="85_3" rareza="5" tipo="Pluma" set="Flor Olvidada del Paraíso" nombre="Pluma de Flor Olvidada del Paraíso" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">6.6</stat>
+          <stat tipo="HP">298.8</stat>
+          <stat tipo="EM">18.6</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4298</mora>
+    </recompensas>
+  </combate>
+  <combate id="86">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-03</fecha>
+    <dominio>Terminación del Pecado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Electro">Clorinde</personaje>
+      <personaje elemento="Pyro">Xiangling</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Cryo">Kaeya</personaje>
+    </equipo>
+    <tiempo>97</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="86_1" rareza="5" tipo="Cáliz" set="Cazador Fantasmal" nombre="Cáliz de Cazador Fantasmal" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">5.8</stat>
+          <stat tipo="HP">298.8</stat>
+          <stat tipo="ER%">5.2</stat>
+          <stat tipo="DEF">16.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2051</mora>
+    </recompensas>
+  </combate>
+  <combate id="87">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-25</fecha>
+    <dominio>Fortaleza Hierrofundido</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Electro">Clorinde</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+    </equipo>
+    <tiempo>208</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="87_1" rareza="5" tipo="Flor" set="Sueño de la Ninfa" nombre="Flor de Sueño de la Ninfa" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT DMG%">5.4</stat>
+          <stat tipo="DEF%">6.6</stat>
+          <stat tipo="CRIT Rate%">3.9</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="87_2" rareza="5" tipo="Corona" set="Fulgor de Vorukasha" nombre="Corona de Fulgor de Vorukasha" nivel="0">
+        <stat_principal tipo="Bono Curación%">Bono Curación%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">5.1</stat>
+          <stat tipo="EM">23.3</stat>
+          <stat tipo="CRIT Rate%">3.1</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4850</mora>
+    </recompensas>
+  </combate>
+  <combate id="88">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-22</fecha>
+    <dominio>Urbe de las Cascadas</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Cryo">Qiqi</personaje>
+      <personaje elemento="Dendro">Collei</personaje>
+      <personaje elemento="Cryo">Kaeya</personaje>
+    </equipo>
+    <tiempo>217</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="88_1" rareza="5" tipo="Flor" set="Son de Antaño" nombre="Flor de Son de Antaño" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">18.5</stat>
+          <stat tipo="HP%">4.7</stat>
+          <stat tipo="ATK%">4.7</stat>
+          <stat tipo="ATK">13.6</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="88_2" rareza="5" tipo="Corona" set="Son de Antaño" nombre="Corona de Son de Antaño" nivel="0">
+        <stat_principal tipo="Bono Curación%">Bono Curación%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">16.2</stat>
+          <stat tipo="CRIT Rate%">2.7</stat>
+          <stat tipo="ATK">17.5</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4998</mora>
+    </recompensas>
+  </combate>
+  <combate id="89">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-26</fecha>
+    <dominio>Teatro Apagado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Dendro">Collei</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Electro">Clorinde</personaje>
+    </equipo>
+    <tiempo>199</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="89_1" rareza="5" tipo="Pluma" set="Fragmento de la Armonía Fantasiosa" nombre="Pluma de Fragmento de la Armonía Fantasiosa" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT Rate%">3.5</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+          <stat tipo="HP%">4.1</stat>
+          <stat tipo="ATK%">4.7</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2261</mora>
+    </recompensas>
+  </combate>
+  <combate id="90">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-29</fecha>
+    <dominio>Valle de los Recuerdos</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Dendro">Collei</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Cryo">Kaeya</personaje>
+    </equipo>
+    <tiempo>229</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="90_1" rareza="5" tipo="Pluma" set="Doncella Amada" nombre="Pluma de Doncella Amada" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF%">5.1</stat>
+          <stat tipo="CRIT DMG%">7.8</stat>
+          <stat tipo="DEF">16.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2299</mora>
+    </recompensas>
+  </combate>
+  <combate id="91">
+    <jugador>TravelerMain</jugador>
+    <fecha>2025-03-12</fecha>
+    <dominio>Estupa Pratyekabuddha</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Pyro">Xiangling</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Cryo">Qiqi</personaje>
+    </equipo>
+    <tiempo>168</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="91_1" rareza="5" tipo="Flor" set="Sueños Áureos" nombre="Flor de Sueños Áureos" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK%">4.7</stat>
+          <stat tipo="DEF">16.2</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2028</mora>
+    </recompensas>
+  </combate>
+  <combate id="92">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-30</fecha>
+    <dominio>Terminación del Pecado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Electro">Iansan</personaje>
+      <personaje elemento="Geo">Xilonen</personaje>
+      <personaje elemento="Electro">Fishl</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+    </equipo>
+    <tiempo>272</tiempo>
+    <resultado>Derrota</resultado>
+  </combate>
+  <combate id="93">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-06</fecha>
+    <dominio>Santuario de los Espíritus Iridiscentes</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Pyro">Lyney</personaje>
+      <personaje elemento="Electro">Fishl</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+    </equipo>
+    <tiempo>153</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="93_1" rareza="5" tipo="Cáliz" set="Códice de Obsidiana" nombre="Cáliz de Códice de Obsidiana" nivel="0">
+        <stat_principal tipo="Pyro DMG%">Pyro DMG%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">23.1</stat>
+          <stat tipo="DEF%">5.8</stat>
+          <stat tipo="HP">268.9</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="93_2" rareza="5" tipo="Reloj" set="Pergamino del Héroe de la Ciudad de las Cenizas" nombre="Reloj de Pergamino del Héroe de la Ciudad de las Cenizas" nivel="0">
+        <stat_principal tipo="ER%">ER%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP">268.9</stat>
+          <stat tipo="ATK">19.4</stat>
+          <stat tipo="ATK%">4.1</stat>
+          <stat tipo="EM">18.6</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4736</mora>
+    </recompensas>
+  </combate>
+  <combate id="94">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-13</fecha>
+    <dominio>Estanque Claro y Caverna de la Montaña</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Electro">Iansan</personaje>
+      <personaje elemento="Geo">Yun Jin</personaje>
+      <personaje elemento="Electro">Fishl</personaje>
+    </equipo>
+    <tiempo>260</tiempo>
+    <resultado>Derrota</resultado>
+  </combate>
+  <combate id="95">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-04-02</fecha>
+    <dominio>Teatro Apagado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Hydro">Barbara</personaje>
+      <personaje elemento="Geo">Xilonen</personaje>
+      <personaje elemento="Electro">Iansan</personaje>
+      <personaje elemento="Electro">Fishl</personaje>
+    </equipo>
+    <tiempo>158</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="95_1" rareza="5" tipo="Reloj" set="Fragmento de la Armonía Fantasiosa" nombre="Reloj de Fragmento de la Armonía Fantasiosa" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT Rate%">3.1</stat>
+          <stat tipo="HP%">4.1</stat>
+          <stat tipo="CRIT DMG%">5.4</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2051</mora>
+    </recompensas>
+  </combate>
+  <combate id="96">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-03</fecha>
+    <dominio>Dominio de Guyun</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Pyro">Lyney</personaje>
+      <personaje elemento="Hydro">Barbara</personaje>
+      <personaje elemento="Anemo">Shikanoin Heizou</personaje>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+    </equipo>
+    <tiempo>91</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="96_1" rareza="5" tipo="Reloj" set="Petra Arcaica" nombre="Reloj de Petra Arcaica" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">5.2</stat>
+          <stat tipo="ATK%">4.7</stat>
+          <stat tipo="CRIT Rate%">3.1</stat>
+          <stat tipo="EM">18.6</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2438</mora>
+    </recompensas>
+  </combate>
+  <combate id="97">
+    <jugador>PaimonLover</jugador>
+    <fecha>2025-03-07</fecha>
+    <dominio>Estupa Pratyekabuddha</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Anemo">Yumemizuki Mizuki</personaje>
+      <personaje elemento="Electro">Fishl</personaje>
+      <personaje elemento="Hydro">Barbara</personaje>
+      <personaje elemento="Pyro">Lyney</personaje>
+    </equipo>
+    <tiempo>120</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="97_1" rareza="5" tipo="Flor" set="Sueños Áureos" nombre="Flor de Sueños Áureos" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP%">4.1</stat>
+          <stat tipo="ER%">5.2</stat>
+          <stat tipo="DEF">18.5</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="97_2" rareza="5" tipo="Corona" set="Sueños Áureos" nombre="Corona de Sueños Áureos" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="ATK%">5.8</stat>
+          <stat tipo="ER%">6.5</stat>
+          <stat tipo="ATK">19.4</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4384</mora>
+    </recompensas>
+  </combate>
+  <combate id="98">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-21</fecha>
+    <dominio>Pico de Vindagnyr</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Electro">Fishl</personaje>
+      <personaje elemento="Cryo">Diona</personaje>
+      <personaje elemento="Dendro">Collei</personaje>
+      <personaje elemento="Hydro">Xinqiu</personaje>
+    </equipo>
+    <tiempo>285</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="98_1" rareza="5" tipo="Flor" set="Nómada del Invierno" nombre="Flor de Nómada del Invierno" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="EM">21.0</stat>
+          <stat tipo="HP%">4.1</stat>
+          <stat tipo="DEF">18.5</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="98_2" rareza="5" tipo="Pluma" set="Corazón de las Profundidades" nombre="Pluma de Corazón de las Profundidades" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="DEF">23.1</stat>
+          <stat tipo="HP%">5.8</stat>
+          <stat tipo="CRIT Rate%">3.5</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="98_3" rareza="5" tipo="Pluma" set="Corazón de las Profundidades" nombre="Pluma de Corazón de las Profundidades" nivel="0">
+        <stat_principal tipo="ATK">ATK</stat_principal>
+        <stats_secundarios>
+          <stat tipo="HP">209.1</stat>
+          <stat tipo="ER%">5.8</stat>
+          <stat tipo="EM">23.3</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="98_4" rareza="5" tipo="Corona" set="Corazón de las Profundidades" nombre="Corona de Corazón de las Profundidades" nivel="0">
+        <stat_principal tipo="DEF%">DEF%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="EM">16.3</stat>
+          <stat tipo="ATK">15.6</stat>
+          <stat tipo="HP">268.9</stat>
+          <stat tipo="HP%">5.2</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4270</mora>
+    </recompensas>
+  </combate>
+  <combate id="99">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-31</fecha>
+    <dominio>Dominio de Guyun</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Electro">Fishl</personaje>
+      <personaje elemento="Hydro">Xinqiu</personaje>
+      <personaje elemento="Pyro">Yanfei</personaje>
+      <personaje elemento="Anemo">Lan Yan</personaje>
+    </equipo>
+    <tiempo>88</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>20</resina_gastada>
+    <recompensas>
+      <artefacto id="99_1" rareza="5" tipo="Reloj" set="Retroceso del Meteorito" nombre="Reloj de Retroceso del Meteorito" nivel="0">
+        <stat_principal tipo="HP%">HP%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="EM">18.6</stat>
+          <stat tipo="DEF">20.8</stat>
+          <stat tipo="ATK">19.4</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>2096</mora>
+    </recompensas>
+  </combate>
+  <combate id="100">
+    <jugador>RexLapis</jugador>
+    <fecha>2025-03-15</fecha>
+    <dominio>Teatro Apagado</dominio>
+    <tipo>Artefactos</tipo>
+    <equipo>
+      <personaje elemento="Cryo">Rosaria</personaje>
+      <personaje elemento="Anemo">Sayu</personaje>
+      <personaje elemento="Hydro">Furina</personaje>
+      <personaje elemento="Dendro">Kirara</personaje>
+    </equipo>
+    <tiempo>135</tiempo>
+    <resultado>Victoria</resultado>
+    <resina_gastada>40</resina_gastada>
+    <recompensas>
+      <artefacto id="100_1" rareza="5" tipo="Cáliz" set="Fragmento de la Armonía Fantasiosa" nombre="Cáliz de Fragmento de la Armonía Fantasiosa" nivel="0">
+        <stat_principal tipo="Cryo DMG%">Cryo DMG%</stat_principal>
+        <stats_secundarios>
+          <stat tipo="CRIT Rate%">3.1</stat>
+          <stat tipo="ATK%">5.8</stat>
+          <stat tipo="CRIT DMG%">7.8</stat>
+        </stats_secundarios>
+      </artefacto>
+      <artefacto id="100_2" rareza="5" tipo="Flor" set="Ensoñación Inacabada" nombre="Flor de Ensoñación Inacabada" nivel="0">
+        <stat_principal tipo="HP">HP</stat_principal>
+        <stats_secundarios>
+          <stat tipo="EM">23.3</stat>
+          <stat tipo="CRIT DMG%">6.2</stat>
+          <stat tipo="ATK">17.5</stat>
+        </stats_secundarios>
+      </artefacto>
+      <mora>4858</mora>
+    </recompensas>
+  </combate>
+</combates>

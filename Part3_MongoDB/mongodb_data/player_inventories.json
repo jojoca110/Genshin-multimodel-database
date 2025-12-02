@@ -1,0 +1,7546 @@
+[
+  {
+    "_id": "id_40257_1747848942",
+    "player_id": "id_76359_1747848942",
+    "weapons": [
+      {
+        "id": "id_44472_1747848942",
+        "name": "Primordial Jade Cutter",
+        "type": "Espada",
+        "rarity": 5,
+        "level": 58,
+        "refinement": 3,
+        "base_atk": 362.9,
+        "secondary_stat": {
+          "type": "CRIT Rate%",
+          "value": 31.7
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-08-21T19:35:42.599285"
+      },
+      {
+        "id": "id_94657_1747848942",
+        "name": "Aqua Simiulacra",
+        "type": "Arco",
+        "rarity": 5,
+        "level": 75,
+        "refinement": 5,
+        "base_atk": 458.1,
+        "secondary_stat": {
+          "type": "CRIT DMG%",
+          "value": 76.6
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-08-05T19:35:42.599285"
+      },
+      {
+        "id": "id_53834_1747848942",
+        "name": "Aqua Simiulacra",
+        "type": "Arco",
+        "rarity": 5,
+        "level": 90,
+        "refinement": 3,
+        "base_atk": 542.0,
+        "secondary_stat": {
+          "type": "CRIT DMG%",
+          "value": 88.2
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-08-13T19:35:42.599285"
+      },
+      {
+        "id": "id_17042_1747848942",
+        "name": "Haran Geppaku Futsu",
+        "type": "Espada",
+        "rarity": 5,
+        "level": 58,
+        "refinement": 4,
+        "base_atk": 405.9,
+        "secondary_stat": {
+          "type": "CRIT Rate%",
+          "value": 23.8
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-04-12T19:35:42.599285"
+      },
+      {
+        "id": "id_20524_1747848942",
+        "name": "Memory of Dust",
+        "type": "Catalizador",
+        "rarity": 5,
+        "level": 90,
+        "refinement": 5,
+        "base_atk": 608.0,
+        "secondary_stat": {
+          "type": "ATQ%",
+          "value": 49.6
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-01-22T19:35:42.599285"
+      },
+      {
+        "id": "id_31526_1747848942",
+        "name": "Surf's Up",
+        "type": "Catalizador",
+        "rarity": 5,
+        "level": 43,
+        "refinement": 2,
+        "base_atk": 279.0,
+        "secondary_stat": {
+          "type": "CRIT DMG%",
+          "value": 51.8
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-03-31T19:35:42.599285"
+      },
+      {
+        "id": "id_75754_1747848942",
+        "name": "Everlasting Moonglow",
+        "type": "Catalizador",
+        "rarity": 5,
+        "level": 57,
+        "refinement": 4,
+        "base_atk": 399.6,
+        "secondary_stat": {
+          "type": "HP%",
+          "value": 35.2
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-12-06T19:35:42.600284"
+      },
+      {
+        "id": "id_35348_1747848942",
+        "name": "Crimson Moon's Semblance",
+        "type": "Lanza",
+        "rarity": 5,
+        "level": 2,
+        "refinement": 5,
+        "base_atk": 55.0,
+        "secondary_stat": {
+          "type": "CRIT Rate%",
+          "value": 5.0
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-01-02T19:35:42.600284"
+      },
+      {
+        "id": "id_21094_1747848942",
+        "name": "Engulfing Lightning",
+        "type": "Lanza",
+        "rarity": 5,
+        "level": 76,
+        "refinement": 5,
+        "base_atk": 519.6,
+        "secondary_stat": {
+          "type": "ER%",
+          "value": 48.3
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-11-07T19:35:42.600284"
+      },
+      {
+        "id": "id_32149_1747848942",
+        "name": "Crimson Moon's Semblance",
+        "type": "Lanza",
+        "rarity": 5,
+        "level": 55,
+        "refinement": 1,
+        "base_atk": 427.8,
+        "secondary_stat": {
+          "type": "CRIT Rate%",
+          "value": 15.3
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-02-19T19:35:42.600284"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "id_97140_1747848942",
+        "set": "Juramento de la Noche",
+        "type": "Flor",
+        "name": "Flor de Juramento de la Noche",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "HP",
+          "value": 22.19376475505674
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 5.1
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "HP%",
+            "value": 9.9
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 13.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-01T19:35:42.618289"
+      },
+      {
+        "id": "id_90134_1747848942",
+        "set": "Domador de Truenos",
+        "type": "Flor",
+        "name": "Flor de Domador de Truenos",
+        "rarity": 5,
+        "level": 4,
+        "main_stat": {
+          "type": "HP",
+          "value": 34.060872366195866
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "HP%",
+            "value": 11.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          },
+          {
+            "type": "ATK%",
+            "value": 5.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-07-26T19:35:42.618289"
+      },
+      {
+        "id": "id_70887_1747848942",
+        "set": "Compañía Dorada",
+        "type": "Corona",
+        "name": "Corona de Compañía Dorada",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 48.50412718389554
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 3.5
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 35.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-10-19T19:35:42.618289"
+      },
+      {
+        "id": "id_44295_1747848942",
+        "set": "Furia del Trueno",
+        "type": "Corona",
+        "name": "Corona de Furia del Trueno",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 35.42869000140209
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "HP%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF",
+            "value": 37.0
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-08-26T19:35:42.618289"
+      },
+      {
+        "id": "id_73636_1747848942",
+        "set": "Petra Arcaica",
+        "type": "Caliz",
+        "name": "Caliz de Petra Arcaica",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 41.657996934655145
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "ATK",
+            "value": 56.3
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-07-13T19:35:42.618289"
+      },
+      {
+        "id": "id_39718_1747848942",
+        "set": "Juramento de la Noche",
+        "type": "Corona",
+        "name": "Corona de Juramento de la Noche",
+        "rarity": 5,
+        "level": 4,
+        "main_stat": {
+          "type": "HP%",
+          "value": 34.92768679429536
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          },
+          {
+            "type": "ATK%",
+            "value": 5.2
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-24T19:35:42.618289"
+      },
+      {
+        "id": "id_93803_1747848942",
+        "set": "Petra Arcaica",
+        "type": "Corona",
+        "name": "Corona de Petra Arcaica",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "HP%",
+          "value": 42.220092250648776
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "HP",
+            "value": 478.0
+          },
+          {
+            "type": "ER%",
+            "value": 5.2
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 14.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-10-06T19:35:42.618289"
+      },
+      {
+        "id": "id_99520_1747848942",
+        "set": "Réquiem del Corredor",
+        "type": "Caliz",
+        "name": "Caliz de Réquiem del Corredor",
+        "rarity": 5,
+        "level": 12,
+        "main_stat": {
+          "type": "HP%",
+          "value": 45.87067999196243
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 35.0
+          },
+          {
+            "type": "DEF%",
+            "value": 5.8
+          },
+          {
+            "type": "EM",
+            "value": 46.6
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-27T19:35:42.618289"
+      },
+      {
+        "id": "id_13569_1747848942",
+        "set": "Cazador Fantasmal",
+        "type": "Corona",
+        "name": "Corona de Cazador Fantasmal",
+        "rarity": 5,
+        "level": 20,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 41.068072588128686
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 26.4
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "ER%",
+            "value": 9.7
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-10-12T19:35:42.618289"
+      },
+      {
+        "id": "id_35770_1747848942",
+        "set": "Deceso del Cinabrio",
+        "type": "Flor",
+        "name": "Flor de Deceso del Cinabrio",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "HP",
+          "value": 35.1871005330717
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 5.1
+          },
+          {
+            "type": "ATK%",
+            "value": 4.1
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.0
+          },
+          {
+            "type": "EM",
+            "value": 16.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-08-07T19:35:42.618289"
+      },
+      {
+        "id": "id_85404_1747848942",
+        "set": "Cazador Fantasmal",
+        "type": "Pluma",
+        "name": "Pluma de Cazador Fantasmal",
+        "rarity": 5,
+        "level": 12,
+        "main_stat": {
+          "type": "ATK",
+          "value": 22.773371540053702
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 17.8
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "ATK%",
+            "value": 4.7
+          },
+          {
+            "type": "HP",
+            "value": 567.7
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-05-11T19:35:42.618289"
+      },
+      {
+        "id": "id_40796_1747848942",
+        "set": "Doncella Amada",
+        "type": "Pluma",
+        "name": "Pluma de Doncella Amada",
+        "rarity": 5,
+        "level": 16,
+        "main_stat": {
+          "type": "ATK",
+          "value": 21.79351860496447
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 6.6
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 13.2
+          },
+          {
+            "type": "HP%",
+            "value": 11.0
+          },
+          {
+            "type": "ATK%",
+            "value": 9.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-12T19:35:42.618289"
+      },
+      {
+        "id": "id_36049_1747848942",
+        "set": "Ritual Antiguo de la Nobleza",
+        "type": "Pluma",
+        "name": "Pluma de Ritual Antiguo de la Nobleza",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "ATK",
+          "value": 21.34366279257003
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "ATK%",
+            "value": 4.1
+          },
+          {
+            "type": "DEF%",
+            "value": 5.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-10-10T19:35:42.618289"
+      },
+      {
+        "id": "id_70123_1747848942",
+        "set": "Domador de Truenos",
+        "type": "Flor",
+        "name": "Flor de Domador de Truenos",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "HP",
+          "value": 32.84105157116086
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "ATK%",
+            "value": 9.3
+          },
+          {
+            "type": "EM",
+            "value": 55.9
+          },
+          {
+            "type": "ER%",
+            "value": 5.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-25T19:35:42.618289"
+      },
+      {
+        "id": "id_15115_1747848942",
+        "set": "Corazón de las Profundidades",
+        "type": "Corona",
+        "name": "Corona de Corazón de las Profundidades",
+        "rarity": 5,
+        "level": 12,
+        "main_stat": {
+          "type": "CRIT DMG%",
+          "value": 44.117396592448756
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          },
+          {
+            "type": "DEF",
+            "value": 23.1
+          },
+          {
+            "type": "HP%",
+            "value": 15.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-08-20T19:35:42.618289"
+      },
+      {
+        "id": "id_12973_1747848942",
+        "set": "Petra Arcaica",
+        "type": "Flor",
+        "name": "Flor de Petra Arcaica",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "HP",
+          "value": 37.25360950319911
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 13.2
+          },
+          {
+            "type": "DEF%",
+            "value": 5.8
+          },
+          {
+            "type": "ATK",
+            "value": 33.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-19T19:35:42.618289"
+      },
+      {
+        "id": "id_93194_1747848942",
+        "set": "Virtuoso Corredor de Lava",
+        "type": "Flor",
+        "name": "Flor de Virtuoso Corredor de Lava",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "HP",
+          "value": 26.6701029852185
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 5.4
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "ER%",
+            "value": 12.3
+          },
+          {
+            "type": "HP%",
+            "value": 9.9
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-12T19:35:42.618289"
+      },
+      {
+        "id": "id_77840_1747848942",
+        "set": "Fulgor de Vurukasha",
+        "type": "Flor",
+        "name": "Flor de Fulgor de Vurukasha",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "HP",
+          "value": 42.111451658120515
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 15.6
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "HP%",
+            "value": 5.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-04-23T19:35:42.618289"
+      },
+      {
+        "id": "id_29284_1747848942",
+        "set": "Ritual Antiguo de la Nobleza",
+        "type": "Corona",
+        "name": "Corona de Ritual Antiguo de la Nobleza",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "HP%",
+          "value": 26.624916357881855
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 5.8
+          },
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "ATK%",
+            "value": 5.2
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-12-27T19:35:42.619286"
+      },
+      {
+        "id": "id_34796_1747848942",
+        "set": "Murmullo del Bosque Reverberante",
+        "type": "Caliz",
+        "name": "Caliz de Murmullo del Bosque Reverberante",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 45.657144247443824
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 8.8
+          },
+          {
+            "type": "ATK%",
+            "value": 8.8
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          },
+          {
+            "type": "DEF",
+            "value": 37.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-03-15T19:35:42.619286"
+      },
+      {
+        "id": "id_15993_1747848942",
+        "set": "Sombra verde Esmeralda",
+        "type": "Flor",
+        "name": "Flor de Sombra verde Esmeralda",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "HP",
+          "value": 36.15429411516651
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 11.1
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "DEF",
+            "value": 23.1
+          },
+          {
+            "type": "DEF%",
+            "value": 5.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-17T19:35:42.619286"
+      },
+      {
+        "id": "id_60327_1747848942",
+        "set": "Retroceso del Meteorito",
+        "type": "Corona",
+        "name": "Corona de Retroceso del Meteorito",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "CRIT Rate%",
+          "value": 45.52991174178163
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 15.6
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-09-26T19:35:42.619286"
+      },
+      {
+        "id": "id_59788_1747848942",
+        "set": "Virtuoso Corredor de Lava",
+        "type": "Flor",
+        "name": "Flor de Virtuoso Corredor de Lava",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "HP",
+          "value": 40.57705993161139
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 9.3
+          },
+          {
+            "type": "EM",
+            "value": 83.9
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.5
+          },
+          {
+            "type": "ER%",
+            "value": 4.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-10-20T19:35:42.619286"
+      },
+      {
+        "id": "id_46235_1747848942",
+        "set": "Son de Antaño",
+        "type": "Caliz",
+        "name": "Caliz de Son de Antaño",
+        "rarity": 5,
+        "level": 12,
+        "main_stat": {
+          "type": "Hydro DMG%",
+          "value": 33.10007447540039
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          },
+          {
+            "type": "DEF%",
+            "value": 20.5
+          },
+          {
+            "type": "ATK",
+            "value": 15.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-20T19:35:42.619286"
+      },
+      {
+        "id": "id_38509_1747848942",
+        "set": "Emblema de Destino",
+        "type": "Pluma",
+        "name": "Pluma de Emblema de Destino",
+        "rarity": 5,
+        "level": 8,
+        "main_stat": {
+          "type": "ATK",
+          "value": 27.76642223826702
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 9.4
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          },
+          {
+            "type": "ATK%",
+            "value": 4.7
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-05-10T19:35:42.619286"
+      },
+      {
+        "id": "id_22553_1747848942",
+        "set": "Ensoñación Inacabada",
+        "type": "Corona",
+        "name": "Corona de Ensoñación Inacabada",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "CRIT Rate%",
+          "value": 49.79853980298388
+        },
+        "sub_stats": [
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "HP%",
+            "value": 10.5
+          },
+          {
+            "type": "DEF%",
+            "value": 5.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-01-28T19:35:42.619286"
+      },
+      {
+        "id": "id_29152_1747848942",
+        "set": "Tenacidad de la Geormada",
+        "type": "Reloj",
+        "name": "Reloj de Tenacidad de la Geormada",
+        "rarity": 4,
+        "level": 0,
+        "main_stat": {
+          "type": "EM",
+          "value": 40.88244797797152
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          },
+          {
+            "type": "ER%",
+            "value": 5.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-10-13T19:35:42.619286"
+      },
+      {
+        "id": "id_90342_1747848942",
+        "set": "Retroceso del Meteorito",
+        "type": "Reloj",
+        "name": "Reloj de Retroceso del Meteorito",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "ER%",
+          "value": 22.64590474830537
+        },
+        "sub_stats": [
+          {
+            "type": "HP",
+            "value": 239.0
+          },
+          {
+            "type": "DEF%",
+            "value": 16.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 7.4
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-04-11T19:35:42.619286"
+      },
+      {
+        "id": "id_54092_1747848942",
+        "set": "Cáscara de Sueños Opulentos",
+        "type": "Corona",
+        "name": "Corona de Cáscara de Sueños Opulentos",
+        "rarity": 4,
+        "level": 0,
+        "main_stat": {
+          "type": "CRIT DMG%",
+          "value": 29.490148358331382
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "HP",
+            "value": 298.8
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-01-12T19:35:42.619286"
+      },
+      {
+        "id": "id_86204_1747848942",
+        "set": "Domador de Truenos",
+        "type": "Reloj",
+        "name": "Reloj de Domador de Truenos",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "HP%",
+          "value": 22.00884874168719
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 53.2
+          },
+          {
+            "type": "ATK",
+            "value": 31.1
+          },
+          {
+            "type": "ER%",
+            "value": 4.5
+          },
+          {
+            "type": "HP",
+            "value": 478.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-10-18T19:35:42.619286"
+      },
+      {
+        "id": "id_79001_1747848942",
+        "set": "Caballería Sanguinaria",
+        "type": "Flor",
+        "name": "Flor de Caballería Sanguinaria",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "HP",
+          "value": 48.79092448497407
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 11.6
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "DEF%",
+            "value": 10.2
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-03-31T19:35:42.619286"
+      },
+      {
+        "id": "id_93432_1747848942",
+        "set": "Furia del Trueno",
+        "type": "Corona",
+        "name": "Corona de Furia del Trueno",
+        "rarity": 4,
+        "level": 0,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 41.5723178237685
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 5.8
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 5.4
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-04-17T19:35:42.619286"
+      },
+      {
+        "id": "id_33175_1747848942",
+        "set": "Caballería Sanguinaria",
+        "type": "Pluma",
+        "name": "Pluma de Caballería Sanguinaria",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "ATK",
+          "value": 21.34068973551898
+        },
+        "sub_stats": [
+          {
+            "type": "ER%",
+            "value": 12.3
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          },
+          {
+            "type": "EM",
+            "value": 46.6
+          },
+          {
+            "type": "HP%",
+            "value": 9.4
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-01T19:35:42.619286"
+      },
+      {
+        "id": "id_62840_1747848942",
+        "set": "Virtuoso Corredor de Lava",
+        "type": "Corona",
+        "name": "Corona de Virtuoso Corredor de Lava",
+        "rarity": 5,
+        "level": 16,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 46.91934500116339
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 8.2
+          },
+          {
+            "type": "DEF",
+            "value": 41.6
+          },
+          {
+            "type": "EM",
+            "value": 46.6
+          },
+          {
+            "type": "ER%",
+            "value": 4.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-09-09T19:35:42.619286"
+      },
+      {
+        "id": "id_94440_1747848942",
+        "set": "Flor Olvidada del Paraíso",
+        "type": "Reloj",
+        "name": "Reloj de Flor Olvidada del Paraíso",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 30.74645296375297
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          },
+          {
+            "type": "HP%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF",
+            "value": 39.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-08-22T19:35:42.619286"
+      },
+      {
+        "id": "id_82906_1747848942",
+        "set": "Doncella Amada",
+        "type": "Caliz",
+        "name": "Caliz de Doncella Amada",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "Geo DMG%",
+          "value": 33.56907959324738
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          },
+          {
+            "type": "ATK%",
+            "value": 4.7
+          },
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-12-14T19:35:42.619286"
+      },
+      {
+        "id": "id_82178_1747848942",
+        "set": "Pergamino del Héroe de la Ciudad de las Cenizas",
+        "type": "Flor",
+        "name": "Flor de Pergamino del Héroe de la Ciudad de las Cenizas",
+        "rarity": 5,
+        "level": 8,
+        "main_stat": {
+          "type": "HP",
+          "value": 20.436561534736814
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 5.2
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.0
+          },
+          {
+            "type": "DEF%",
+            "value": 13.9
+          },
+          {
+            "type": "DEF",
+            "value": 23.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-08-07T19:35:42.619286"
+      },
+      {
+        "id": "id_70065_1747848942",
+        "set": "Furia del Trueno",
+        "type": "Pluma",
+        "name": "Pluma de Furia del Trueno",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "ATK",
+          "value": 46.59958332342329
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 5.4
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-22T19:35:42.619286"
+      },
+      {
+        "id": "id_53000_1747848942",
+        "set": "Ritual Antiguo de la Nobleza",
+        "type": "Pluma",
+        "name": "Pluma de Ritual Antiguo de la Nobleza",
+        "rarity": 5,
+        "level": 12,
+        "main_stat": {
+          "type": "ATK",
+          "value": 27.000080885057617
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 5.8
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 5.8
+          },
+          {
+            "type": "EM",
+            "value": 41.9
+          },
+          {
+            "type": "HP%",
+            "value": 5.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-09-29T19:35:42.620284"
+      },
+      {
+        "id": "id_82532_1747848942",
+        "set": "Eco del Sacrificio",
+        "type": "Flor",
+        "name": "Flor de Eco del Sacrificio",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "HP",
+          "value": 30.97909766013896
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 5.8
+          },
+          {
+            "type": "ATK",
+            "value": 35.0
+          },
+          {
+            "type": "ER%",
+            "value": 11.0
+          },
+          {
+            "type": "ATK%",
+            "value": 16.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-17T19:35:42.620284"
+      },
+      {
+        "id": "id_17119_1747848942",
+        "set": "Son de Antaño",
+        "type": "Pluma",
+        "name": "Pluma de Son de Antaño",
+        "rarity": 5,
+        "level": 12,
+        "main_stat": {
+          "type": "ATK",
+          "value": 23.64670743501929
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          },
+          {
+            "type": "HP",
+            "value": 746.9
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-04-03T19:35:42.620284"
+      },
+      {
+        "id": "id_82525_1747848942",
+        "set": "Emblema de Destino",
+        "type": "Reloj",
+        "name": "Reloj de Emblema de Destino",
+        "rarity": 5,
+        "level": 8,
+        "main_stat": {
+          "type": "ER%",
+          "value": 37.50868645216893
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "ATK%",
+            "value": 8.8
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 7.4
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-04T19:35:42.620284"
+      },
+      {
+        "id": "id_88244_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "type": "Reloj",
+        "name": "Reloj de Fragmento de la Armonía Fantasiosa",
+        "rarity": 4,
+        "level": 0,
+        "main_stat": {
+          "type": "EM",
+          "value": 22.456692105943223
+        },
+        "sub_stats": [
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "DEF%",
+            "value": 6.6
+          },
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-08-22T19:35:42.620284"
+      },
+      {
+        "id": "id_94580_1747848942",
+        "set": "Sombra verde Esmeralda",
+        "type": "Caliz",
+        "name": "Caliz de Sombra verde Esmeralda",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 29.445012572265476
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 26.3
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.5
+          },
+          {
+            "type": "HP",
+            "value": 298.8
+          },
+          {
+            "type": "ATK",
+            "value": 15.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-03-20T19:35:42.620284"
+      },
+      {
+        "id": "id_39490_1747848942",
+        "set": "Perla Oceánica",
+        "type": "Reloj",
+        "name": "Reloj de Perla Oceánica",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "HP%",
+          "value": 31.204366985536808
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 39.6
+          },
+          {
+            "type": "ER%",
+            "value": 11.0
+          },
+          {
+            "type": "HP",
+            "value": 478.0
+          },
+          {
+            "type": "ATK",
+            "value": 33.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-01-08T19:35:42.620284"
+      },
+      {
+        "id": "id_66525_1747848942",
+        "set": "Perla Oceánica",
+        "type": "Caliz",
+        "name": "Caliz de Perla Oceánica",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "Anemo DMG%",
+          "value": 36.28906375573219
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "ATK",
+            "value": 38.8
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 7.4
+          },
+          {
+            "type": "DEF",
+            "value": 34.7
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-01-03T19:35:42.620284"
+      },
+      {
+        "id": "id_59168_1747848942",
+        "set": "Retroceso del Meteorito",
+        "type": "Reloj",
+        "name": "Reloj de Retroceso del Meteorito",
+        "rarity": 5,
+        "level": 16,
+        "main_stat": {
+          "type": "HP%",
+          "value": 33.916612786741894
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 12.4
+          },
+          {
+            "type": "ATK",
+            "value": 15.6
+          },
+          {
+            "type": "ATK%",
+            "value": 15.8
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-20T19:35:42.620284"
+      },
+      {
+        "id": "id_70143_1747848942",
+        "set": "Petra Arcaica",
+        "type": "Flor",
+        "name": "Flor de Petra Arcaica",
+        "rarity": 5,
+        "level": 12,
+        "main_stat": {
+          "type": "HP",
+          "value": 26.29720400952762
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 14.0
+          },
+          {
+            "type": "ATK%",
+            "value": 4.7
+          },
+          {
+            "type": "EM",
+            "value": 34.9
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-12-26T19:35:42.620284"
+      },
+      {
+        "id": "id_67234_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "type": "Pluma",
+        "name": "Pluma de Fragmento de la Armonía Fantasiosa",
+        "rarity": 5,
+        "level": 16,
+        "main_stat": {
+          "type": "ATK",
+          "value": 32.54694208482665
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          },
+          {
+            "type": "EM",
+            "value": 74.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-13T19:35:42.620284"
+      },
+      {
+        "id": "id_34246_1747848942",
+        "set": "Códice de Obsidiana",
+        "type": "Caliz",
+        "name": "Caliz de Códice de Obsidiana",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 26.257248777381427
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 9.9
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 6.6
+          },
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 15.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-08-24T19:35:42.620284"
+      },
+      {
+        "id": "id_95131_1747848942",
+        "set": "Virtuoso Corredor de Lava",
+        "type": "Corona",
+        "name": "Corona de Virtuoso Corredor de Lava",
+        "rarity": 5,
+        "level": 0,
+        "main_stat": {
+          "type": "HP%",
+          "value": 40.4724905362968
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 4.1
+          },
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-05-05T19:35:42.620284"
+      },
+      {
+        "id": "id_17396_1747848942",
+        "set": "Son de Antaño",
+        "type": "Corona",
+        "name": "Corona de Son de Antaño",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "HP%",
+          "value": 39.62674570051344
+        },
+        "sub_stats": [
+          {
+            "type": "HP",
+            "value": 298.8
+          },
+          {
+            "type": "ATK%",
+            "value": 5.8
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 6.2
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 25.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-15T19:35:42.620284"
+      },
+      {
+        "id": "id_31413_1747848942",
+        "set": "Recuerdos del Bosque",
+        "type": "Corona",
+        "name": "Corona de Recuerdos del Bosque",
+        "rarity": 5,
+        "level": 4,
+        "main_stat": {
+          "type": "HP%",
+          "value": 41.23641569345038
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 5.8
+          },
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-04-08T19:35:42.620284"
+      },
+      {
+        "id": "id_37220_1747848942",
+        "set": "Domador de Truenos",
+        "type": "Caliz",
+        "name": "Caliz de Domador de Truenos",
+        "rarity": 4,
+        "level": 0,
+        "main_stat": {
+          "type": "Electro DMG%",
+          "value": 25.317978262922203
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "DEF%",
+            "value": 6.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-09T19:35:42.620284"
+      },
+      {
+        "id": "id_79165_1747848942",
+        "set": "Fulgor de Vurukasha",
+        "type": "Flor",
+        "name": "Flor de Fulgor de Vurukasha",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "HP",
+          "value": 42.746641795200745
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 21.0
+          },
+          {
+            "type": "DEF%",
+            "value": 5.1
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          },
+          {
+            "type": "ATK",
+            "value": 15.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-26T19:35:42.620284"
+      },
+      {
+        "id": "id_59194_1747848942",
+        "set": "Pergamino del Héroe de la Ciudad de las Cenizas",
+        "type": "Flor",
+        "name": "Flor de Pergamino del Héroe de la Ciudad de las Cenizas",
+        "rarity": 5,
+        "level": 20,
+        "main_stat": {
+          "type": "HP",
+          "value": 36.56375222834962
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 54.5
+          },
+          {
+            "type": "ER%",
+            "value": 10.3
+          },
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "HP%",
+            "value": 9.9
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-08-16T19:35:42.620284"
+      },
+      {
+        "id": "id_49663_1747848942",
+        "set": "Deceso del Cinabrio",
+        "type": "Caliz",
+        "name": "Caliz de Deceso del Cinabrio",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "Pyro DMG%",
+          "value": 46.23347022826874
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 50.9
+          },
+          {
+            "type": "DEF%",
+            "value": 5.1
+          },
+          {
+            "type": "EM",
+            "value": 16.3
+          },
+          {
+            "type": "ATK%",
+            "value": 11.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-28T19:35:42.620284"
+      },
+      {
+        "id": "id_11326_1747848942",
+        "set": "Juramento de la Noche",
+        "type": "Pluma",
+        "name": "Pluma de Juramento de la Noche",
+        "rarity": 5,
+        "level": 8,
+        "main_stat": {
+          "type": "ATK",
+          "value": 21.714162989092404
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 7.0
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          },
+          {
+            "type": "HP%",
+            "value": 9.9
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-04-14T19:35:42.620284"
+      },
+      {
+        "id": "id_81598_1747848942",
+        "set": "Tenacidad de la Geormada",
+        "type": "Corona",
+        "name": "Corona de Tenacidad de la Geormada",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 40.82512638017835
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          },
+          {
+            "type": "ER%",
+            "value": 12.3
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-18T19:35:42.621281"
+      },
+      {
+        "id": "id_91795_1747848942",
+        "set": "Ensoñación Inacabada",
+        "type": "Reloj",
+        "name": "Reloj de Ensoñación Inacabada",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "ER%",
+          "value": 26.822885288485132
+        },
+        "sub_stats": [
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          },
+          {
+            "type": "ATK%",
+            "value": 5.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-07-03T19:35:42.621281"
+      },
+      {
+        "id": "id_14882_1747848942",
+        "set": "Emblema de Destino",
+        "type": "Pluma",
+        "name": "Pluma de Emblema de Destino",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "ATK",
+          "value": 20.008483588878935
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "DEF%",
+            "value": 16.0
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 6.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-12-07T19:35:42.621281"
+      },
+      {
+        "id": "id_40304_1747848942",
+        "set": "Códice de Obsidiana",
+        "type": "Flor",
+        "name": "Flor de Códice de Obsidiana",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "HP",
+          "value": 40.9665146015741
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 5.1
+          },
+          {
+            "type": "HP%",
+            "value": 8.2
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          },
+          {
+            "type": "ATK",
+            "value": 19.4
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-09-13T19:35:42.621281"
+      },
+      {
+        "id": "id_73593_1747848942",
+        "set": "Ensoñación Inacabada",
+        "type": "Flor",
+        "name": "Flor de Ensoñación Inacabada",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "HP",
+          "value": 27.36484576298288
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 33.1
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          },
+          {
+            "type": "DEF",
+            "value": 46.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-05-27T19:35:42.621281"
+      },
+      {
+        "id": "id_30263_1747848942",
+        "set": "Ensoñación Inacabada",
+        "type": "Flor",
+        "name": "Flor de Ensoñación Inacabada",
+        "rarity": 5,
+        "level": 20,
+        "main_stat": {
+          "type": "HP",
+          "value": 41.75669819989715
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 15.7
+          },
+          {
+            "type": "ATK",
+            "value": 52.4
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 5.4
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-05-16T19:35:42.621281"
+      },
+      {
+        "id": "id_16545_1747848942",
+        "set": "Deceso del Cinabrio",
+        "type": "Caliz",
+        "name": "Caliz de Deceso del Cinabrio",
+        "rarity": 5,
+        "level": 12,
+        "main_stat": {
+          "type": "EM",
+          "value": 28.801804061851794
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 13.2
+          },
+          {
+            "type": "HP%",
+            "value": 11.0
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-12T19:35:42.621281"
+      },
+      {
+        "id": "id_60011_1747848942",
+        "set": "Retroceso del Meteorito",
+        "type": "Caliz",
+        "name": "Caliz de Retroceso del Meteorito",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "Físico DMG%",
+          "value": 24.651217654869725
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 11.7
+          },
+          {
+            "type": "ATK%",
+            "value": 5.8
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          },
+          {
+            "type": "ATK",
+            "value": 38.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-10-05T19:35:42.621281"
+      },
+      {
+        "id": "id_65769_1747848942",
+        "set": "Reminiscencia de la Purificación",
+        "type": "Corona",
+        "name": "Corona de Reminiscencia de la Purificación",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "CRIT DMG%",
+          "value": 21.6547936490996
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 10.5
+          },
+          {
+            "type": "HP",
+            "value": 507.9
+          },
+          {
+            "type": "DEF%",
+            "value": 11.6
+          },
+          {
+            "type": "ATK",
+            "value": 52.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-03-14T19:35:42.621281"
+      },
+      {
+        "id": "id_90000_1747848942",
+        "set": "Deceso del Cinabrio",
+        "type": "Pluma",
+        "name": "Pluma de Deceso del Cinabrio",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "ATK",
+          "value": 31.14105546393994
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 12.4
+          },
+          {
+            "type": "ER%",
+            "value": 5.2
+          },
+          {
+            "type": "HP%",
+            "value": 11.1
+          },
+          {
+            "type": "EM",
+            "value": 16.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-10-21T19:35:42.621281"
+      }
+    ],
+    "last_updated": "2025-05-21T19:35:42.629770"
+  },
+  {
+    "_id": "id_41961_1747848942",
+    "player_id": "id_75798_1747848942",
+    "weapons": [
+      {
+        "id": "id_25517_1747848942",
+        "name": "Peak Patrol Song",
+        "type": "Espada",
+        "rarity": 5,
+        "level": 37,
+        "refinement": 3,
+        "base_atk": 245.4,
+        "secondary_stat": {
+          "type": "DEF%",
+          "value": 43.0
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-05-27T19:35:42.600284"
+      },
+      {
+        "id": "id_68549_1747848942",
+        "name": "Peak Patrol Song",
+        "type": "Espada",
+        "rarity": 5,
+        "level": 45,
+        "refinement": 5,
+        "base_atk": 290.2,
+        "secondary_stat": {
+          "type": "DEF%",
+          "value": 49.0
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-11-01T19:35:42.600284"
+      },
+      {
+        "id": "id_80288_1747848942",
+        "name": "Splendor of Tranquil Waters",
+        "type": "Espada",
+        "rarity": 5,
+        "level": 90,
+        "refinement": 1,
+        "base_atk": 542.0,
+        "secondary_stat": {
+          "type": "CRIT DMG%",
+          "value": 88.2
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-02-10T19:35:42.600284"
+      },
+      {
+        "id": "id_36304_1747848942",
+        "name": "Starcaller's Watch",
+        "type": "Catalizador",
+        "rarity": 5,
+        "level": 17,
+        "refinement": 3,
+        "base_atk": 133.5,
+        "secondary_stat": {
+          "type": "EM",
+          "value": 95.2
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-05-21T19:35:42.600284"
+      },
+      {
+        "id": "id_47966_1747848942",
+        "name": "Lumidouce Elegy",
+        "type": "Lanza",
+        "rarity": 5,
+        "level": 79,
+        "refinement": 5,
+        "base_atk": 538.5,
+        "secondary_stat": {
+          "type": "CRIT Rate%",
+          "value": 29.9
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-01-25T19:35:42.600284"
+      },
+      {
+        "id": "id_51473_1747848942",
+        "name": "The First Great Magic",
+        "type": "Arco",
+        "rarity": 5,
+        "level": 55,
+        "refinement": 2,
+        "base_atk": 387.0,
+        "secondary_stat": {
+          "type": "CRIT DMG%",
+          "value": 45.8
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-08-12T19:35:42.600284"
+      },
+      {
+        "id": "id_90315_1747848942",
+        "name": "Skyward Harp",
+        "type": "Arco",
+        "rarity": 5,
+        "level": 83,
+        "refinement": 5,
+        "base_atk": 624.8,
+        "secondary_stat": {
+          "type": "CRIT Rate%",
+          "value": 20.7
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-04-06T19:35:42.600284"
+      },
+      {
+        "id": "id_16422_1747848942",
+        "name": "Veredict",
+        "type": "Mandoble",
+        "rarity": 5,
+        "level": 45,
+        "refinement": 4,
+        "base_atk": 357.5,
+        "secondary_stat": {
+          "type": "CRIT Rate%",
+          "value": 13.4
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-09-12T19:35:42.600284"
+      },
+      {
+        "id": "id_33188_1747848942",
+        "name": "Crane's Echoing Call",
+        "type": "Catalizador",
+        "rarity": 5,
+        "level": 47,
+        "refinement": 3,
+        "base_atk": 406.7,
+        "secondary_stat": {
+          "type": "ATQ%",
+          "value": 10.3
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-08-15T19:35:42.600284"
+      },
+      {
+        "id": "id_35818_1747848942",
+        "name": "Surf's Up",
+        "type": "Catalizador",
+        "rarity": 5,
+        "level": 87,
+        "refinement": 2,
+        "base_atk": 525.2,
+        "secondary_stat": {
+          "type": "CRIT DMG%",
+          "value": 85.9
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-11-23T19:35:42.600284"
+      },
+      {
+        "id": "id_88566_1747848942",
+        "name": "Staff of the Scarlet Sands",
+        "type": "Lanza",
+        "rarity": 5,
+        "level": 51,
+        "refinement": 2,
+        "base_atk": 323.8,
+        "secondary_stat": {
+          "type": "CRIT Rate%",
+          "value": 29.0
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-06-03T19:35:42.600284"
+      },
+      {
+        "id": "id_97258_1747848942",
+        "name": "Haran Geppaku Futsu",
+        "type": "Espada",
+        "rarity": 5,
+        "level": 47,
+        "refinement": 5,
+        "base_atk": 336.5,
+        "secondary_stat": {
+          "type": "CRIT Rate%",
+          "value": 20.6
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-04-04T19:35:42.600284"
+      },
+      {
+        "id": "id_57798_1747848942",
+        "name": "Kagura's Verity",
+        "type": "Catalizador",
+        "rarity": 5,
+        "level": 1,
+        "refinement": 2,
+        "base_atk": 46.0,
+        "secondary_stat": {
+          "type": "CRIT DMG%",
+          "value": 14.4
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-09-09T19:35:42.600284"
+      },
+      {
+        "id": "id_66885_1747848942",
+        "name": "Engulfing Lightning",
+        "type": "Lanza",
+        "rarity": 5,
+        "level": 85,
+        "refinement": 4,
+        "base_atk": 576.4,
+        "secondary_stat": {
+          "type": "ER%",
+          "value": 52.7
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-12-30T19:35:42.600284"
+      },
+      {
+        "id": "id_44783_1747848942",
+        "name": "Skyward Atlas",
+        "type": "Catalizador",
+        "rarity": 5,
+        "level": 20,
+        "refinement": 5,
+        "base_atk": 181.6,
+        "secondary_stat": {
+          "type": "ATQ%",
+          "value": 12.7
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-05-18T19:35:42.600284"
+      },
+      {
+        "id": "id_72989_1747848942",
+        "name": "A Thousand Floating Dreams",
+        "type": "Catalizador",
+        "rarity": 5,
+        "level": 57,
+        "refinement": 3,
+        "base_atk": 183.1,
+        "secondary_stat": {
+          "type": "EM",
+          "value": 188.2
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-05-15T19:35:42.600284"
+      },
+      {
+        "id": "id_30095_1747848942",
+        "name": "jadefall's Splendor",
+        "type": "Catalizador",
+        "rarity": 5,
+        "level": 83,
+        "refinement": 2,
+        "base_atk": 563.8,
+        "secondary_stat": {
+          "type": "HP%",
+          "value": 46.5
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-11-27T19:35:42.600284"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "id_98390_1747848942",
+        "set": "Caballería Sanguinaria",
+        "type": "Corona",
+        "name": "Corona de Caballería Sanguinaria",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 28.299247280430198
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "ATK",
+            "value": 17.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-03-05T19:35:42.621281"
+      },
+      {
+        "id": "id_91514_1747848942",
+        "set": "Llamas Albinas",
+        "type": "Pluma",
+        "name": "Pluma de Llamas Albinas",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "ATK",
+          "value": 26.720835030546397
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "DEF%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-07-25T19:35:42.621281"
+      },
+      {
+        "id": "id_85482_1747848942",
+        "set": "Recuerdos del Bosque",
+        "type": "Flor",
+        "name": "Flor de Recuerdos del Bosque",
+        "rarity": 4,
+        "level": 0,
+        "main_stat": {
+          "type": "HP",
+          "value": 28.293942103891442
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "ER%",
+            "value": 4.5
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-18T19:35:42.621281"
+      },
+      {
+        "id": "id_21390_1747848942",
+        "set": "Virtuoso Corredor de Lava",
+        "type": "Caliz",
+        "name": "Caliz de Virtuoso Corredor de Lava",
+        "rarity": 5,
+        "level": 20,
+        "main_stat": {
+          "type": "Cryo DMG%",
+          "value": 31.797600761705436
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 20.4
+          },
+          {
+            "type": "HP",
+            "value": 298.8
+          },
+          {
+            "type": "ATK",
+            "value": 36.9
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 13.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-05-09T19:35:42.621281"
+      },
+      {
+        "id": "id_35536_1747848942",
+        "set": "Sueño de la Ninfa",
+        "type": "Caliz",
+        "name": "Caliz de Sueño de la Ninfa",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "HP%",
+          "value": 44.951217208972025
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF%",
+            "value": 14.6
+          },
+          {
+            "type": "HP",
+            "value": 448.1
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 14.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-22T19:35:42.621281"
+      },
+      {
+        "id": "id_42301_1747848942",
+        "set": "Sueño de la Ninfa",
+        "type": "Caliz",
+        "name": "Caliz de Sueño de la Ninfa",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 29.34579938300007
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 16.3
+          },
+          {
+            "type": "HP%",
+            "value": 10.5
+          },
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-06T19:35:42.621281"
+      },
+      {
+        "id": "id_45630_1747848942",
+        "set": "Retroceso del Meteorito",
+        "type": "Flor",
+        "name": "Flor de Retroceso del Meteorito",
+        "rarity": 4,
+        "level": 0,
+        "main_stat": {
+          "type": "HP",
+          "value": 34.23813045246747
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-13T19:35:42.621281"
+      },
+      {
+        "id": "id_96472_1747848942",
+        "set": "Corazón de las Profundidades",
+        "type": "Caliz",
+        "name": "Caliz de Corazón de las Profundidades",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "Anemo DMG%",
+          "value": 24.45470475893154
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 36.9
+          },
+          {
+            "type": "HP",
+            "value": 298.8
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.5
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-01-14T19:35:42.621281"
+      },
+      {
+        "id": "id_86528_1747848942",
+        "set": "Deceso del Cinabrio",
+        "type": "Pluma",
+        "name": "Pluma de Deceso del Cinabrio",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "ATK",
+          "value": 24.578735864373407
+        },
+        "sub_stats": [
+          {
+            "type": "ER%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "ATK%",
+            "value": 14.7
+          },
+          {
+            "type": "EM",
+            "value": 51.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-05T19:35:42.621281"
+      },
+      {
+        "id": "id_64901_1747848942",
+        "set": "Ensoñación Inacabada",
+        "type": "Flor",
+        "name": "Flor de Ensoñación Inacabada",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "HP",
+          "value": 44.11126749598734
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 3.5
+          },
+          {
+            "type": "HP%",
+            "value": 11.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 20.2
+          },
+          {
+            "type": "ATK%",
+            "value": 9.9
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-07T19:35:42.621281"
+      },
+      {
+        "id": "id_93766_1747848942",
+        "set": "Deceso del Cinabrio",
+        "type": "Corona",
+        "name": "Corona de Deceso del Cinabrio",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "Bono Curación%",
+          "value": 45.70909712135117
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          },
+          {
+            "type": "ER%",
+            "value": 14.2
+          },
+          {
+            "type": "DEF%",
+            "value": 19.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-05-16T19:35:42.621281"
+      },
+      {
+        "id": "id_72905_1747848942",
+        "set": "Corazón de las Profundidades",
+        "type": "Corona",
+        "name": "Corona de Corazón de las Profundidades",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 23.728861136619418
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 23.1
+          },
+          {
+            "type": "HP",
+            "value": 478.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 13.2
+          },
+          {
+            "type": "EM",
+            "value": 65.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-18T19:35:42.621281"
+      },
+      {
+        "id": "id_81167_1747848942",
+        "set": "Furia del Trueno",
+        "type": "Corona",
+        "name": "Corona de Furia del Trueno",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "CRIT Rate%",
+          "value": 27.795946718379113
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 15.6
+          },
+          {
+            "type": "EM",
+            "value": 32.6
+          },
+          {
+            "type": "ER%",
+            "value": 10.3
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-10-31T19:35:42.621281"
+      },
+      {
+        "id": "id_82229_1747848942",
+        "set": "Perla Oceánica",
+        "type": "Caliz",
+        "name": "Caliz de Perla Oceánica",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "HP%",
+          "value": 42.10639294613668
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 14.6
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          },
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "ATK%",
+            "value": 4.7
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-04-16T19:35:42.621281"
+      },
+      {
+        "id": "id_96359_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "type": "Corona",
+        "name": "Corona de Fragmento de la Armonía Fantasiosa",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 49.74484931417008
+        },
+        "sub_stats": [
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "HP%",
+            "value": 5.8
+          },
+          {
+            "type": "ER%",
+            "value": 5.2
+          },
+          {
+            "type": "ATK%",
+            "value": 5.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-19T19:35:42.622787"
+      },
+      {
+        "id": "id_37457_1747848942",
+        "set": "Sombra verde Esmeralda",
+        "type": "Corona",
+        "name": "Corona de Sombra verde Esmeralda",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 38.368176891061275
+        },
+        "sub_stats": [
+          {
+            "type": "HP",
+            "value": 567.7
+          },
+          {
+            "type": "DEF%",
+            "value": 10.9
+          },
+          {
+            "type": "EM",
+            "value": 55.9
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-12-16T19:35:42.622787"
+      },
+      {
+        "id": "id_88910_1747848942",
+        "set": "Deceso del Cinabrio",
+        "type": "Corona",
+        "name": "Corona de Deceso del Cinabrio",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 22.86653384229892
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 23.4
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 6.6
+          },
+          {
+            "type": "HP%",
+            "value": 5.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-16T19:35:42.622787"
+      },
+      {
+        "id": "id_85215_1747848942",
+        "set": "Sombra verde Esmeralda",
+        "type": "Corona",
+        "name": "Corona de Sombra verde Esmeralda",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 32.79549107602803
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 39.6
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          },
+          {
+            "type": "HP%",
+            "value": 10.5
+          },
+          {
+            "type": "DEF",
+            "value": 69.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-22T19:35:42.622787"
+      },
+      {
+        "id": "id_17998_1747848942",
+        "set": "Son de Antaño",
+        "type": "Corona",
+        "name": "Corona de Son de Antaño",
+        "rarity": 5,
+        "level": 0,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 23.956113279990742
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          },
+          {
+            "type": "ATK%",
+            "value": 5.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-12-21T19:35:42.622787"
+      },
+      {
+        "id": "id_39956_1747848942",
+        "set": "Pergamino del Héroe de la Ciudad de las Cenizas",
+        "type": "Corona",
+        "name": "Corona de Pergamino del Héroe de la Ciudad de las Cenizas",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 48.710209828163734
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 13.2
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          },
+          {
+            "type": "EM",
+            "value": 16.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-09-08T19:35:42.622787"
+      },
+      {
+        "id": "id_28749_1747848942",
+        "set": "Llamas Albinas",
+        "type": "Corona",
+        "name": "Corona de Llamas Albinas",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "CRIT DMG%",
+          "value": 38.171354979906035
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 13.9
+          },
+          {
+            "type": "EM",
+            "value": 41.9
+          },
+          {
+            "type": "ATK%",
+            "value": 10.5
+          },
+          {
+            "type": "ER%",
+            "value": 5.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-04-09T19:35:42.622787"
+      },
+      {
+        "id": "id_27222_1747848942",
+        "set": "Bruja Carmesí en Llamas",
+        "type": "Corona",
+        "name": "Corona de Bruja Carmesí en Llamas",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 22.36859863862596
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 37.2
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          },
+          {
+            "type": "DEF%",
+            "value": 5.8
+          },
+          {
+            "type": "HP",
+            "value": 836.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-12-30T19:35:42.622787"
+      },
+      {
+        "id": "id_87565_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "type": "Pluma",
+        "name": "Pluma de Fragmento de la Armonía Fantasiosa",
+        "rarity": 5,
+        "level": 4,
+        "main_stat": {
+          "type": "ATK",
+          "value": 41.83424681123204
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-03-22T19:35:42.622787"
+      },
+      {
+        "id": "id_72041_1747848942",
+        "set": "Son de Antaño",
+        "type": "Flor",
+        "name": "Flor de Son de Antaño",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "HP",
+          "value": 22.857472658957313
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 33.1
+          },
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "ER%",
+            "value": 5.2
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-10-12T19:35:42.622787"
+      },
+      {
+        "id": "id_91273_1747848942",
+        "set": "Caballería Sanguinaria",
+        "type": "Caliz",
+        "name": "Caliz de Caballería Sanguinaria",
+        "rarity": 4,
+        "level": 0,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 42.1252762596428
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "ATK",
+            "value": 17.5
+          },
+          {
+            "type": "EM",
+            "value": 18.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-03-11T19:35:42.622787"
+      },
+      {
+        "id": "id_72862_1747848942",
+        "set": "Perla Oceánica",
+        "type": "Caliz",
+        "name": "Caliz de Perla Oceánica",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "HP%",
+          "value": 46.31556041269984
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 12.4
+          },
+          {
+            "type": "ATK%",
+            "value": 5.8
+          },
+          {
+            "type": "HP",
+            "value": 985.9
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-04-06T19:35:42.622787"
+      },
+      {
+        "id": "id_91094_1747848942",
+        "set": "Petra Arcaica",
+        "type": "Corona",
+        "name": "Corona de Petra Arcaica",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 28.203248195895853
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 50.5
+          },
+          {
+            "type": "ER%",
+            "value": 9.7
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 5.4
+          },
+          {
+            "type": "EM",
+            "value": 44.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-05-13T19:35:42.622787"
+      },
+      {
+        "id": "id_50136_1747848942",
+        "set": "Cazador Fantasmal",
+        "type": "Corona",
+        "name": "Corona de Cazador Fantasmal",
+        "rarity": 5,
+        "level": 12,
+        "main_stat": {
+          "type": "HP%",
+          "value": 20.03271113706787
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 39.3
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.0
+          },
+          {
+            "type": "EM",
+            "value": 53.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-04-04T19:35:42.622787"
+      },
+      {
+        "id": "id_18054_1747848942",
+        "set": "Pergamino del Héroe de la Ciudad de las Cenizas",
+        "type": "Corona",
+        "name": "Corona de Pergamino del Héroe de la Ciudad de las Cenizas",
+        "rarity": 5,
+        "level": 0,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 33.79757867040136
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          },
+          {
+            "type": "ATK",
+            "value": 15.6
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-10T19:35:42.622787"
+      },
+      {
+        "id": "id_82708_1747848942",
+        "set": "Sombra verde Esmeralda",
+        "type": "Caliz",
+        "name": "Caliz de Sombra verde Esmeralda",
+        "rarity": 5,
+        "level": 16,
+        "main_stat": {
+          "type": "Cryo DMG%",
+          "value": 48.627290306578224
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 39.3
+          },
+          {
+            "type": "HP",
+            "value": 507.9
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 12.4
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-08-07T19:35:42.622787"
+      },
+      {
+        "id": "id_80613_1747848942",
+        "set": "Épica del Pabellón del Desierto",
+        "type": "Corona",
+        "name": "Corona de Épica del Pabellón del Desierto",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "HP%",
+          "value": 30.272970492879665
+        },
+        "sub_stats": [
+          {
+            "type": "HP",
+            "value": 298.8
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 15.6
+          },
+          {
+            "type": "ATK",
+            "value": 17.5
+          },
+          {
+            "type": "ATK%",
+            "value": 5.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-08-30T19:35:42.622787"
+      },
+      {
+        "id": "id_47904_1747848942",
+        "set": "Sueños Áureos",
+        "type": "Reloj",
+        "name": "Reloj de Sueños Áureos",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 20.380593028158952
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 23.3
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 14.0
+          },
+          {
+            "type": "HP",
+            "value": 448.1
+          },
+          {
+            "type": "DEF",
+            "value": 39.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-15T19:35:42.622787"
+      },
+      {
+        "id": "id_49950_1747848942",
+        "set": "Domador de Truenos",
+        "type": "Flor",
+        "name": "Flor de Domador de Truenos",
+        "rarity": 4,
+        "level": 0,
+        "main_stat": {
+          "type": "HP",
+          "value": 46.08964538597582
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 4.7
+          },
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 5.4
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-04-19T19:35:42.622787"
+      },
+      {
+        "id": "id_57852_1747848942",
+        "set": "Sueño de la Ninfa",
+        "type": "Flor",
+        "name": "Flor de Sueño de la Ninfa",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "HP",
+          "value": 29.01896586927178
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 4.7
+          },
+          {
+            "type": "ER%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF",
+            "value": 44.0
+          },
+          {
+            "type": "EM",
+            "value": 35.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-26T19:35:42.623786"
+      },
+      {
+        "id": "id_40766_1747848942",
+        "set": "Códice de Obsidiana",
+        "type": "Caliz",
+        "name": "Caliz de Códice de Obsidiana",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "Geo DMG%",
+          "value": 34.56146905907721
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 5.8
+          },
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "ER%",
+            "value": 4.5
+          },
+          {
+            "type": "DEF",
+            "value": 39.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-01-16T19:35:42.623786"
+      },
+      {
+        "id": "id_64841_1747848942",
+        "set": "Sueño de la Ninfa",
+        "type": "Reloj",
+        "name": "Reloj de Sueño de la Ninfa",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 36.772510845320866
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 6.6
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 10.5
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 14.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-06T19:35:42.623786"
+      },
+      {
+        "id": "id_17032_1747848942",
+        "set": "Recuerdos del Bosque",
+        "type": "Caliz",
+        "name": "Caliz de Recuerdos del Bosque",
+        "rarity": 4,
+        "level": 0,
+        "main_stat": {
+          "type": "HP%",
+          "value": 40.282855232474645
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 7.3
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          },
+          {
+            "type": "ATK%",
+            "value": 4.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-07-30T19:35:42.623786"
+      },
+      {
+        "id": "id_73521_1747848942",
+        "set": "Nómada del Invierno",
+        "type": "Corona",
+        "name": "Corona de Nómada del Invierno",
+        "rarity": 4,
+        "level": 0,
+        "main_stat": {
+          "type": "CRIT Rate%",
+          "value": 32.340093535927764
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-05-26T19:35:42.623786"
+      },
+      {
+        "id": "id_45420_1747848942",
+        "set": "Doncella Amada",
+        "type": "Corona",
+        "name": "Corona de Doncella Amada",
+        "rarity": 5,
+        "level": 20,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 29.37618065672286
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "HP",
+            "value": 478.0
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 12.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-01-19T19:35:42.623786"
+      },
+      {
+        "id": "id_19242_1747848942",
+        "set": "Deceso del Cinabrio",
+        "type": "Reloj",
+        "name": "Reloj de Deceso del Cinabrio",
+        "rarity": 5,
+        "level": 20,
+        "main_stat": {
+          "type": "HP%",
+          "value": 25.85549278919585
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 62.9
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "ATK",
+            "value": 52.5
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-11T19:35:42.623786"
+      },
+      {
+        "id": "id_79701_1747848942",
+        "set": "Emblema de Destino",
+        "type": "Pluma",
+        "name": "Pluma de Emblema de Destino",
+        "rarity": 4,
+        "level": 0,
+        "main_stat": {
+          "type": "ATK",
+          "value": 45.568328485954126
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "ATK%",
+            "value": 4.7
+          },
+          {
+            "type": "DEF%",
+            "value": 6.6
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-10-18T19:35:42.623786"
+      },
+      {
+        "id": "id_19282_1747848942",
+        "set": "Réquiem del Corredor",
+        "type": "Caliz",
+        "name": "Caliz de Réquiem del Corredor",
+        "rarity": 5,
+        "level": 8,
+        "main_stat": {
+          "type": "Dendro DMG%",
+          "value": 20.413146455647595
+        },
+        "sub_stats": [
+          {
+            "type": "ER%",
+            "value": 4.5
+          },
+          {
+            "type": "DEF",
+            "value": 34.7
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "ATK%",
+            "value": 4.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-10-11T19:35:42.623786"
+      },
+      {
+        "id": "id_67575_1747848942",
+        "set": "Emblema de Destino",
+        "type": "Flor",
+        "name": "Flor de Emblema de Destino",
+        "rarity": 5,
+        "level": 8,
+        "main_stat": {
+          "type": "HP",
+          "value": 47.48808541114956
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "ATK",
+            "value": 33.0
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-06T19:35:42.623786"
+      },
+      {
+        "id": "id_30772_1747848942",
+        "set": "Nómada del Invierno",
+        "type": "Corona",
+        "name": "Corona de Nómada del Invierno",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "HP%",
+          "value": 48.40946750207324
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 31.2
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 15.6
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "ATK%",
+            "value": 9.9
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-04-04T19:35:42.623786"
+      },
+      {
+        "id": "id_10851_1747848942",
+        "set": "Furia del Trueno",
+        "type": "Reloj",
+        "name": "Reloj de Furia del Trueno",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 42.12698001517011
+        },
+        "sub_stats": [
+          {
+            "type": "ER%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF%",
+            "value": 12.4
+          },
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 7.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-02T19:35:42.623786"
+      },
+      {
+        "id": "id_73442_1747848942",
+        "set": "Tenacidad de la Geormada",
+        "type": "Pluma",
+        "name": "Pluma de Tenacidad de la Geormada",
+        "rarity": 5,
+        "level": 20,
+        "main_stat": {
+          "type": "ATK",
+          "value": 37.740598160772365
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 14.5
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "ATK%",
+            "value": 14.6
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-26T19:35:42.623786"
+      },
+      {
+        "id": "id_77615_1747848942",
+        "set": "Sueños Áureos",
+        "type": "Corona",
+        "name": "Corona de Sueños Áureos",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 35.447302140443156
+        },
+        "sub_stats": [
+          {
+            "type": "ER%",
+            "value": 11.0
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 5.4
+          },
+          {
+            "type": "HP",
+            "value": 239.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-08-25T19:35:42.623786"
+      }
+    ],
+    "last_updated": "2025-05-21T19:35:42.629770"
+  },
+  {
+    "_id": "id_25903_1747848942",
+    "player_id": "id_68770_1747848942",
+    "weapons": [
+      {
+        "id": "id_39286_1747848942",
+        "name": "Cashflow Supervision",
+        "type": "Catalizador",
+        "rarity": 5,
+        "level": 58,
+        "refinement": 2,
+        "base_atk": 448.9,
+        "secondary_stat": {
+          "type": "CRIT Rate%",
+          "value": 15.9
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-02-21T19:35:42.601279"
+      },
+      {
+        "id": "id_78174_1747848942",
+        "name": "Starcaller's Watch",
+        "type": "Catalizador",
+        "rarity": 5,
+        "level": 48,
+        "refinement": 4,
+        "base_atk": 307.0,
+        "secondary_stat": {
+          "type": "EM",
+          "value": 167.3
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-06-20T19:35:42.601279"
+      },
+      {
+        "id": "id_23865_1747848942",
+        "name": "A Thousand Blazing Suns",
+        "type": "Mandoble",
+        "rarity": 5,
+        "level": 73,
+        "refinement": 1,
+        "base_atk": 608.8,
+        "secondary_stat": {
+          "type": "CRIT Rate%",
+          "value": 9.4
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-10-10T19:35:42.601279"
+      },
+      {
+        "id": "id_66693_1747848942",
+        "name": "Skyward Harp",
+        "type": "Arco",
+        "rarity": 5,
+        "level": 17,
+        "refinement": 2,
+        "base_atk": 160.5,
+        "secondary_stat": {
+          "type": "CRIT Rate%",
+          "value": 7.9
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-02-16T19:35:42.601279"
+      },
+      {
+        "id": "id_80501_1747848942",
+        "name": "Sunny Morning Sleep-In",
+        "type": "Catalizador",
+        "rarity": 5,
+        "level": 2,
+        "refinement": 3,
+        "base_atk": 49.6,
+        "secondary_stat": {
+          "type": "EM",
+          "value": 60.3
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-10-26T19:35:42.601279"
+      },
+      {
+        "id": "id_69125_1747848942",
+        "name": "Thrundering Pulse",
+        "type": "Arco",
+        "rarity": 5,
+        "level": 24,
+        "refinement": 4,
+        "base_atk": 191.2,
+        "secondary_stat": {
+          "type": "CRIT DMG%",
+          "value": 27.8
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-08-21T19:35:42.601279"
+      },
+      {
+        "id": "id_98279_1747848942",
+        "name": "Silvershower Heartstrings",
+        "type": "Arco",
+        "rarity": 5,
+        "level": 54,
+        "refinement": 4,
+        "base_atk": 340.6,
+        "secondary_stat": {
+          "type": "HP%",
+          "value": 45.2
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-05-27T19:35:42.601279"
+      },
+      {
+        "id": "id_38197_1747848942",
+        "name": "Everlasting Moonglow",
+        "type": "Catalizador",
+        "rarity": 5,
+        "level": 90,
+        "refinement": 4,
+        "base_atk": 608.0,
+        "secondary_stat": {
+          "type": "HP%",
+          "value": 49.6
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-04-18T19:35:42.601279"
+      },
+      {
+        "id": "id_88487_1747848942",
+        "name": "Wolf's Gravestone",
+        "type": "Mandoble",
+        "rarity": 5,
+        "level": 90,
+        "refinement": 5,
+        "base_atk": 608.0,
+        "secondary_stat": {
+          "type": "ATQ%",
+          "value": 49.6
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-09-01T19:35:42.601279"
+      },
+      {
+        "id": "id_43276_1747848942",
+        "name": "Skyward Spine",
+        "type": "Lanza",
+        "rarity": 5,
+        "level": 2,
+        "refinement": 2,
+        "base_atk": 55.0,
+        "secondary_stat": {
+          "type": "ER%",
+          "value": 8.3
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-07-30T19:35:42.601279"
+      },
+      {
+        "id": "id_80563_1747848942",
+        "name": "Tulaytullah's Rememberance",
+        "type": "Catalizador",
+        "rarity": 5,
+        "level": 18,
+        "refinement": 1,
+        "base_atk": 167.6,
+        "secondary_stat": {
+          "type": "CRIT DMG%",
+          "value": 16.2
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-02-21T19:35:42.601279"
+      },
+      {
+        "id": "id_98071_1747848942",
+        "name": "Lost Prayer to the Sacred Winds",
+        "type": "Catalizador",
+        "rarity": 5,
+        "level": 90,
+        "refinement": 1,
+        "base_atk": 608.0,
+        "secondary_stat": {
+          "type": "CRIT Rate%",
+          "value": 33.1
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-11-11T19:35:42.601279"
+      },
+      {
+        "id": "id_89203_1747848942",
+        "name": "Redhorn Stonethresher",
+        "type": "Mandoble",
+        "rarity": 5,
+        "level": 80,
+        "refinement": 5,
+        "base_atk": 486.0,
+        "secondary_stat": {
+          "type": "CRIT DMG%",
+          "value": 80.4
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-06-19T19:35:42.601279"
+      },
+      {
+        "id": "id_75586_1747848942",
+        "name": "Summit Shaper",
+        "type": "Espada",
+        "rarity": 5,
+        "level": 57,
+        "refinement": 4,
+        "base_atk": 399.6,
+        "secondary_stat": {
+          "type": "ATQ%",
+          "value": 35.2
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-03-24T19:35:42.601279"
+      },
+      {
+        "id": "id_14084_1747848942",
+        "name": "Staff of the Scarlet Sands",
+        "type": "Lanza",
+        "rarity": 5,
+        "level": 90,
+        "refinement": 5,
+        "base_atk": 542.0,
+        "secondary_stat": {
+          "type": "CRIT Rate%",
+          "value": 44.1
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-01-02T19:35:42.601279"
+      },
+      {
+        "id": "id_24706_1747848942",
+        "name": "Light of Foliar Incision",
+        "type": "Espada",
+        "rarity": 5,
+        "level": 55,
+        "refinement": 4,
+        "base_atk": 346.2,
+        "secondary_stat": {
+          "type": "CRIT DMG%",
+          "value": 61.1
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-03-30T19:35:42.601279"
+      },
+      {
+        "id": "id_66138_1747848942",
+        "name": "jadefall's Splendor",
+        "type": "Catalizador",
+        "rarity": 5,
+        "level": 5,
+        "refinement": 3,
+        "base_atk": 71.3,
+        "secondary_stat": {
+          "type": "HP%",
+          "value": 12.5
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-04-05T19:35:42.601279"
+      },
+      {
+        "id": "id_39187_1747848942",
+        "name": "Peak Patrol Song",
+        "type": "Espada",
+        "rarity": 5,
+        "level": 15,
+        "refinement": 3,
+        "base_atk": 122.3,
+        "secondary_stat": {
+          "type": "DEF%",
+          "value": 26.5
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-03-19T19:35:42.601279"
+      },
+      {
+        "id": "id_87616_1747848942",
+        "name": "Aquila Favonia",
+        "type": "Espada",
+        "rarity": 5,
+        "level": 64,
+        "refinement": 2,
+        "base_atk": 491.1,
+        "secondary_stat": {
+          "type": "Daño Físico%",
+          "value": 31.9
+        },
+        "equipped_by": null,
+        "acquisition_date": "2025-03-13T19:35:42.601279"
+      },
+      {
+        "id": "id_82163_1747848942",
+        "name": "Crane's Echoing Call",
+        "type": "Catalizador",
+        "rarity": 5,
+        "level": 6,
+        "refinement": 4,
+        "base_atk": 87.9,
+        "secondary_stat": {
+          "type": "ATQ%",
+          "value": 4.3
+        },
+        "equipped_by": null,
+        "acquisition_date": "2024-07-13T19:35:42.601279"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "id_45466_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "type": "Flor",
+        "name": "Flor de Fragmento de la Armonía Fantasiosa",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "HP",
+          "value": 40.90173509363729
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 16.3
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 9.7
+          },
+          {
+            "type": "ER%",
+            "value": 12.3
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 12.4
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-09-27T19:35:42.624783"
+      },
+      {
+        "id": "id_71469_1747848942",
+        "set": "Juramento de la Noche",
+        "type": "Pluma",
+        "name": "Pluma de Juramento de la Noche",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "ATK",
+          "value": 25.93505768837194
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 39.3
+          },
+          {
+            "type": "DEF%",
+            "value": 12.4
+          },
+          {
+            "type": "HP%",
+            "value": 10.5
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-03-24T19:35:42.624783"
+      },
+      {
+        "id": "id_81456_1747848942",
+        "set": "Sueño de la Ninfa",
+        "type": "Pluma",
+        "name": "Pluma de Sueño de la Ninfa",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "ATK",
+          "value": 41.68052889455109
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          },
+          {
+            "type": "DEF%",
+            "value": 6.6
+          },
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-02T19:35:42.624783"
+      },
+      {
+        "id": "id_36130_1747848942",
+        "set": "Deceso del Cinabrio",
+        "type": "Reloj",
+        "name": "Reloj de Deceso del Cinabrio",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 21.02182068699687
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 23.1
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          },
+          {
+            "type": "DEF%",
+            "value": 6.6
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 10.9
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-07-09T19:35:42.624783"
+      },
+      {
+        "id": "id_16594_1747848942",
+        "set": "Son de Antaño",
+        "type": "Pluma",
+        "name": "Pluma de Son de Antaño",
+        "rarity": 5,
+        "level": 0,
+        "main_stat": {
+          "type": "ATK",
+          "value": 37.2666646403323
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 16.3
+          },
+          {
+            "type": "DEF%",
+            "value": 5.1
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          },
+          {
+            "type": "ER%",
+            "value": 4.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-06T19:35:42.624783"
+      },
+      {
+        "id": "id_72123_1747848942",
+        "set": "Épica del Pabellón del Desierto",
+        "type": "Corona",
+        "name": "Corona de Épica del Pabellón del Desierto",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 36.95010378161687
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 18.5
+          },
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "HP%",
+            "value": 12.9
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 15.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-05-21T19:35:42.624783"
+      },
+      {
+        "id": "id_16916_1747848942",
+        "set": "Cáscara de Sueños Opulentos",
+        "type": "Caliz",
+        "name": "Caliz de Cáscara de Sueños Opulentos",
+        "rarity": 5,
+        "level": 8,
+        "main_stat": {
+          "type": "Anemo DMG%",
+          "value": 44.392418708360665
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          },
+          {
+            "type": "ER%",
+            "value": 4.5
+          },
+          {
+            "type": "DEF%",
+            "value": 13.1
+          },
+          {
+            "type": "HP%",
+            "value": 4.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-09-30T19:35:42.624783"
+      },
+      {
+        "id": "id_29006_1747848942",
+        "set": "Sueño de la Ninfa",
+        "type": "Pluma",
+        "name": "Pluma de Sueño de la Ninfa",
+        "rarity": 5,
+        "level": 20,
+        "main_stat": {
+          "type": "ATK",
+          "value": 37.40161954415451
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 80.9
+          },
+          {
+            "type": "ER%",
+            "value": 11.7
+          },
+          {
+            "type": "ATK%",
+            "value": 4.1
+          },
+          {
+            "type": "HP%",
+            "value": 4.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-12-25T19:35:42.624783"
+      },
+      {
+        "id": "id_24095_1747848942",
+        "set": "Son de Antaño",
+        "type": "Corona",
+        "name": "Corona de Son de Antaño",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "HP%",
+          "value": 21.096129939351222
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 5.2
+          },
+          {
+            "type": "HP",
+            "value": 298.8
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 6.6
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-01-12T19:35:42.624783"
+      },
+      {
+        "id": "id_89114_1747848942",
+        "set": "Sueños Áureos",
+        "type": "Flor",
+        "name": "Flor de Sueños Áureos",
+        "rarity": 5,
+        "level": 20,
+        "main_stat": {
+          "type": "HP",
+          "value": 49.89084322092329
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 16.3
+          },
+          {
+            "type": "DEF%",
+            "value": 18.2
+          },
+          {
+            "type": "HP%",
+            "value": 14.1
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-05-12T19:35:42.624783"
+      },
+      {
+        "id": "id_15531_1747848942",
+        "set": "Juramento de la Noche",
+        "type": "Corona",
+        "name": "Corona de Juramento de la Noche",
+        "rarity": 5,
+        "level": 12,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 40.6161424472879
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 9.7
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.0
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-03-26T19:35:42.624783"
+      },
+      {
+        "id": "id_40394_1747848942",
+        "set": "Flor Olvidada del Paraíso",
+        "type": "Corona",
+        "name": "Corona de Flor Olvidada del Paraíso",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 45.80172202985965
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 32.6
+          },
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 13.2
+          },
+          {
+            "type": "ATK",
+            "value": 19.4
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-09-21T19:35:42.624783"
+      },
+      {
+        "id": "id_81362_1747848942",
+        "set": "Corazón de las Profundidades",
+        "type": "Corona",
+        "name": "Corona de Corazón de las Profundidades",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 21.089394138659546
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 18.1
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 14.0
+          },
+          {
+            "type": "DEF%",
+            "value": 10.9
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-03-24T19:35:42.624783"
+      },
+      {
+        "id": "id_98649_1747848942",
+        "set": "Eco del Sacrificio",
+        "type": "Pluma",
+        "name": "Pluma de Eco del Sacrificio",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "ATK",
+          "value": 22.068500406107752
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 13.1
+          },
+          {
+            "type": "ATK%",
+            "value": 11.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 10.8
+          },
+          {
+            "type": "HP%",
+            "value": 10.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-24T19:35:42.624783"
+      },
+      {
+        "id": "id_95917_1747848942",
+        "set": "Deceso del Cinabrio",
+        "type": "Reloj",
+        "name": "Reloj de Deceso del Cinabrio",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 29.23775025820943
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 42.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 14.8
+          },
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "DEF%",
+            "value": 6.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-11T19:35:42.625780"
+      },
+      {
+        "id": "id_35392_1747848942",
+        "set": "Sueño de la Ninfa",
+        "type": "Pluma",
+        "name": "Pluma de Sueño de la Ninfa",
+        "rarity": 5,
+        "level": 12,
+        "main_stat": {
+          "type": "ATK",
+          "value": 45.34184873472525
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 5.8
+          },
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 15.6
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 7.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-02T19:35:42.625780"
+      },
+      {
+        "id": "id_75161_1747848942",
+        "set": "Recuerdos del Bosque",
+        "type": "Pluma",
+        "name": "Pluma de Recuerdos del Bosque",
+        "rarity": 5,
+        "level": 20,
+        "main_stat": {
+          "type": "ATK",
+          "value": 46.13306139301211
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 5.1
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 10.5
+          },
+          {
+            "type": "EM",
+            "value": 62.9
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-04-15T19:35:42.625780"
+      },
+      {
+        "id": "id_89909_1747848942",
+        "set": "Sombra verde Esmeralda",
+        "type": "Reloj",
+        "name": "Reloj de Sombra verde Esmeralda",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 40.901349410090575
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "ATK%",
+            "value": 11.1
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-10-10T19:35:42.625780"
+      },
+      {
+        "id": "id_43800_1747848942",
+        "set": "Fulgor de Vurukasha",
+        "type": "Pluma",
+        "name": "Pluma de Fulgor de Vurukasha",
+        "rarity": 5,
+        "level": 20,
+        "main_stat": {
+          "type": "ATK",
+          "value": 41.829934584950195
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 14.0
+          },
+          {
+            "type": "HP%",
+            "value": 19.3
+          },
+          {
+            "type": "ATK%",
+            "value": 5.8
+          },
+          {
+            "type": "ER%",
+            "value": 4.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-25T19:35:42.625780"
+      },
+      {
+        "id": "id_93410_1747848942",
+        "set": "Retroceso del Meteorito",
+        "type": "Caliz",
+        "name": "Caliz de Retroceso del Meteorito",
+        "rarity": 4,
+        "level": 0,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 38.88461956594338
+        },
+        "sub_stats": [
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "DEF%",
+            "value": 6.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-12-17T19:35:42.625780"
+      },
+      {
+        "id": "id_98497_1747848942",
+        "set": "Cáscara de Sueños Opulentos",
+        "type": "Reloj",
+        "name": "Reloj de Cáscara de Sueños Opulentos",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 25.284947292262864
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 39.3
+          },
+          {
+            "type": "HP%",
+            "value": 11.0
+          },
+          {
+            "type": "ATK%",
+            "value": 11.1
+          },
+          {
+            "type": "ATK",
+            "value": 33.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-10-24T19:35:42.625780"
+      },
+      {
+        "id": "id_66672_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "type": "Corona",
+        "name": "Corona de Fragmento de la Armonía Fantasiosa",
+        "rarity": 5,
+        "level": 20,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 49.16497435646154
+        },
+        "sub_stats": [
+          {
+            "type": "HP",
+            "value": 717.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 20.2
+          },
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "HP%",
+            "value": 5.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-04T19:35:42.625780"
+      },
+      {
+        "id": "id_68591_1747848942",
+        "set": "Épica del Pabellón del Desierto",
+        "type": "Caliz",
+        "name": "Caliz de Épica del Pabellón del Desierto",
+        "rarity": 5,
+        "level": 8,
+        "main_stat": {
+          "type": "Geo DMG%",
+          "value": 46.76999161466861
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 17.5
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "ATK%",
+            "value": 11.1
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 5.4
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-05-11T19:35:42.625780"
+      },
+      {
+        "id": "id_86083_1747848942",
+        "set": "Réquiem del Corredor",
+        "type": "Corona",
+        "name": "Corona de Réquiem del Corredor",
+        "rarity": 5,
+        "level": 16,
+        "main_stat": {
+          "type": "EM",
+          "value": 21.680004689542105
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 33.0
+          },
+          {
+            "type": "ER%",
+            "value": 10.4
+          },
+          {
+            "type": "DEF",
+            "value": 41.6
+          },
+          {
+            "type": "DEF%",
+            "value": 13.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-09-10T19:35:42.625780"
+      },
+      {
+        "id": "id_35093_1747848942",
+        "set": "Domador de Truenos",
+        "type": "Reloj",
+        "name": "Reloj de Domador de Truenos",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 30.724307255676905
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 16.3
+          },
+          {
+            "type": "ATK%",
+            "value": 5.8
+          },
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "HP",
+            "value": 209.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-12-08T19:35:42.625780"
+      },
+      {
+        "id": "id_54518_1747848942",
+        "set": "Ritual Antiguo de la Nobleza",
+        "type": "Reloj",
+        "name": "Reloj de Ritual Antiguo de la Nobleza",
+        "rarity": 5,
+        "level": 12,
+        "main_stat": {
+          "type": "HP%",
+          "value": 40.35458137844276
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 35.0
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          },
+          {
+            "type": "ATK%",
+            "value": 8.8
+          },
+          {
+            "type": "ER%",
+            "value": 11.7
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-03-01T19:35:42.625780"
+      },
+      {
+        "id": "id_97334_1747848942",
+        "set": "Códice de Obsidiana",
+        "type": "Corona",
+        "name": "Corona de Códice de Obsidiana",
+        "rarity": 5,
+        "level": 8,
+        "main_stat": {
+          "type": "Bono Curación%",
+          "value": 24.37275498760628
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          },
+          {
+            "type": "HP",
+            "value": 298.8
+          },
+          {
+            "type": "ATK%",
+            "value": 4.1
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 5.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-03-24T19:35:42.625780"
+      },
+      {
+        "id": "id_42339_1747848942",
+        "set": "Perla Oceánica",
+        "type": "Flor",
+        "name": "Flor de Perla Oceánica",
+        "rarity": 5,
+        "level": 8,
+        "main_stat": {
+          "type": "HP",
+          "value": 39.67257111738598
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "EM",
+            "value": 44.3
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-14T19:35:42.625780"
+      },
+      {
+        "id": "id_92432_1747848942",
+        "set": "Deceso del Cinabrio",
+        "type": "Caliz",
+        "name": "Caliz de Deceso del Cinabrio",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "HP%",
+          "value": 47.157761754413016
+        },
+        "sub_stats": [
+          {
+            "type": "ER%",
+            "value": 11.6
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          },
+          {
+            "type": "HP",
+            "value": 537.8
+          },
+          {
+            "type": "EM",
+            "value": 18.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-20T19:35:42.625780"
+      },
+      {
+        "id": "id_35862_1747848942",
+        "set": "Códice de Obsidiana",
+        "type": "Corona",
+        "name": "Corona de Códice de Obsidiana",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "CRIT DMG%",
+          "value": 45.117889726887114
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 5.8
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          },
+          {
+            "type": "EM",
+            "value": 46.6
+          },
+          {
+            "type": "DEF",
+            "value": 39.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-10-29T19:35:42.625780"
+      },
+      {
+        "id": "id_75600_1747848942",
+        "set": "Son de Antaño",
+        "type": "Reloj",
+        "name": "Reloj de Son de Antaño",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 42.72260136007739
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 13.4
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 7.4
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-08-06T19:35:42.625780"
+      },
+      {
+        "id": "id_58340_1747848942",
+        "set": "Fulgor de Vurukasha",
+        "type": "Pluma",
+        "name": "Pluma de Fulgor de Vurukasha",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "ATK",
+          "value": 42.31625603036009
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 12.4
+          },
+          {
+            "type": "ER%",
+            "value": 10.3
+          },
+          {
+            "type": "HP",
+            "value": 298.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-09-10T19:35:42.625780"
+      },
+      {
+        "id": "id_12634_1747848942",
+        "set": "Recuerdos del Bosque",
+        "type": "Reloj",
+        "name": "Reloj de Recuerdos del Bosque",
+        "rarity": 5,
+        "level": 12,
+        "main_stat": {
+          "type": "EM",
+          "value": 37.074781020781714
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 17.5
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          },
+          {
+            "type": "ER%",
+            "value": 11.0
+          },
+          {
+            "type": "HP",
+            "value": 448.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-08-01T19:35:42.625780"
+      },
+      {
+        "id": "id_53640_1747848942",
+        "set": "Flor Olvidada del Paraíso",
+        "type": "Flor",
+        "name": "Flor de Flor Olvidada del Paraíso",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "HP",
+          "value": 41.05051201239511
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 29.2
+          },
+          {
+            "type": "ER%",
+            "value": 12.3
+          },
+          {
+            "type": "DEF",
+            "value": 67.2
+          },
+          {
+            "type": "HP%",
+            "value": 11.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-22T19:35:42.625780"
+      },
+      {
+        "id": "id_96500_1747848942",
+        "set": "Petra Arcaica",
+        "type": "Caliz",
+        "name": "Caliz de Petra Arcaica",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 31.11151452767783
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 16.8
+          },
+          {
+            "type": "ATK",
+            "value": 37.0
+          },
+          {
+            "type": "ER%",
+            "value": 5.8
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 13.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-03-13T19:35:42.626778"
+      },
+      {
+        "id": "id_76838_1747848942",
+        "set": "Cáscara de Sueños Opulentos",
+        "type": "Flor",
+        "name": "Flor de Cáscara de Sueños Opulentos",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "HP",
+          "value": 32.03827787397477
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "DEF%",
+            "value": 18.2
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          },
+          {
+            "type": "ATK%",
+            "value": 14.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-09-30T19:35:42.626778"
+      },
+      {
+        "id": "id_23365_1747848942",
+        "set": "Caballería Sanguinaria",
+        "type": "Reloj",
+        "name": "Reloj de Caballería Sanguinaria",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 33.432050613732144
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 43.9
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 5.4
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          },
+          {
+            "type": "HP%",
+            "value": 4.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-03-23T19:35:42.626778"
+      },
+      {
+        "id": "id_34588_1747848942",
+        "set": "Fulgor de Vurukasha",
+        "type": "Flor",
+        "name": "Flor de Fulgor de Vurukasha",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "HP",
+          "value": 37.48796374804575
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-01-12T19:35:42.626778"
+      },
+      {
+        "id": "id_29566_1747848942",
+        "set": "Ritual Antiguo de la Nobleza",
+        "type": "Flor",
+        "name": "Flor de Ritual Antiguo de la Nobleza",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "HP",
+          "value": 35.64239169459053
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "EM",
+            "value": 39.6
+          },
+          {
+            "type": "ATK%",
+            "value": 10.4
+          },
+          {
+            "type": "ATK",
+            "value": 48.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-14T19:35:42.626778"
+      },
+      {
+        "id": "id_79780_1747848942",
+        "set": "Llamas Albinas",
+        "type": "Caliz",
+        "name": "Caliz de Llamas Albinas",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "HP%",
+          "value": 38.558499407204636
+        },
+        "sub_stats": [
+          {
+            "type": "HP",
+            "value": 268.9
+          },
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 9.3
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-05-31T19:35:42.626778"
+      },
+      {
+        "id": "id_57060_1747848942",
+        "set": "Doncella Amada",
+        "type": "Flor",
+        "name": "Flor de Doncella Amada",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "HP",
+          "value": 23.556566991987022
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          },
+          {
+            "type": "ATK%",
+            "value": 5.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-23T19:35:42.626778"
+      },
+      {
+        "id": "id_31942_1747848942",
+        "set": "Épica del Pabellón del Desierto",
+        "type": "Reloj",
+        "name": "Reloj de Épica del Pabellón del Desierto",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "HP%",
+          "value": 29.36966424098608
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 6.6
+          },
+          {
+            "type": "EM",
+            "value": 39.6
+          },
+          {
+            "type": "HP",
+            "value": 567.6
+          },
+          {
+            "type": "ER%",
+            "value": 16.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-09-19T19:35:42.626778"
+      },
+      {
+        "id": "id_23365_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "type": "Pluma",
+        "name": "Pluma de Fragmento de la Armonía Fantasiosa",
+        "rarity": 5,
+        "level": 16,
+        "main_stat": {
+          "type": "ATK",
+          "value": 41.0060790613102
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 39.6
+          },
+          {
+            "type": "HP%",
+            "value": 9.3
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 15.6
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-06T19:35:42.626778"
+      },
+      {
+        "id": "id_95885_1747848942",
+        "set": "Ritual Antiguo de la Nobleza",
+        "type": "Pluma",
+        "name": "Pluma de Ritual Antiguo de la Nobleza",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "ATK",
+          "value": 45.238124304275786
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 3.5
+          },
+          {
+            "type": "HP",
+            "value": 448.1
+          },
+          {
+            "type": "DEF%",
+            "value": 13.2
+          },
+          {
+            "type": "HP%",
+            "value": 8.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-01-24T19:35:42.626778"
+      },
+      {
+        "id": "id_48279_1747848942",
+        "set": "Ritual Antiguo de la Nobleza",
+        "type": "Pluma",
+        "name": "Pluma de Ritual Antiguo de la Nobleza",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "ATK",
+          "value": 49.68953688975614
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "DEF%",
+            "value": 5.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-01T19:35:42.626778"
+      },
+      {
+        "id": "id_21647_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "type": "Caliz",
+        "name": "Caliz de Fragmento de la Armonía Fantasiosa",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "Físico DMG%",
+          "value": 44.194798051267355
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 6.2
+          },
+          {
+            "type": "ER%",
+            "value": 4.5
+          },
+          {
+            "type": "HP",
+            "value": 956.0
+          },
+          {
+            "type": "HP%",
+            "value": 10.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-07-26T19:35:42.626778"
+      },
+      {
+        "id": "id_22152_1747848942",
+        "set": "Corazón de las Profundidades",
+        "type": "Corona",
+        "name": "Corona de Corazón de las Profundidades",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 33.96642748693771
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 8.1
+          },
+          {
+            "type": "ATK%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF",
+            "value": 39.3
+          },
+          {
+            "type": "ER%",
+            "value": 9.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-21T19:35:42.626778"
+      },
+      {
+        "id": "id_72321_1747848942",
+        "set": "Cazador Fantasmal",
+        "type": "Reloj",
+        "name": "Reloj de Cazador Fantasmal",
+        "rarity": 5,
+        "level": 4,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 42.360386662347906
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "EM",
+            "value": 16.3
+          },
+          {
+            "type": "HP",
+            "value": 298.8
+          },
+          {
+            "type": "ER%",
+            "value": 5.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-07T19:35:42.626778"
+      },
+      {
+        "id": "id_18221_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "type": "Caliz",
+        "name": "Caliz de Fragmento de la Armonía Fantasiosa",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "HP%",
+          "value": 35.89804585275634
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 7.3
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "ATK%",
+            "value": 9.4
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 7.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-09-30T19:35:42.626778"
+      },
+      {
+        "id": "id_92473_1747848942",
+        "set": "Pergamino del Héroe de la Ciudad de las Cenizas",
+        "type": "Corona",
+        "name": "Corona de Pergamino del Héroe de la Ciudad de las Cenizas",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 26.098201281341794
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 5.2
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 10.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-01-12T19:35:42.626778"
+      },
+      {
+        "id": "id_39827_1747848942",
+        "set": "Recuerdos del Bosque",
+        "type": "Flor",
+        "name": "Flor de Recuerdos del Bosque",
+        "rarity": 5,
+        "level": 0,
+        "main_stat": {
+          "type": "HP",
+          "value": 23.78402544832266
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "ATK%",
+            "value": 4.1
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-03-13T19:35:42.626778"
+      },
+      {
+        "id": "id_16383_1747848942",
+        "set": "Fulgor de Vurukasha",
+        "type": "Caliz",
+        "name": "Caliz de Fulgor de Vurukasha",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "Pyro DMG%",
+          "value": 38.103996167682794
+        },
+        "sub_stats": [
+          {
+            "type": "ER%",
+            "value": 5.8
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 13.2
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-04-24T19:35:42.626778"
+      },
+      {
+        "id": "id_57066_1747848942",
+        "set": "Sueños Áureos",
+        "type": "Pluma",
+        "name": "Pluma de Sueños Áureos",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "ATK",
+          "value": 36.540948870070444
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 6.6
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          },
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "ATK%",
+            "value": 5.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-01T19:35:42.627775"
+      },
+      {
+        "id": "id_49749_1747848942",
+        "set": "Pergamino del Héroe de la Ciudad de las Cenizas",
+        "type": "Reloj",
+        "name": "Reloj de Pergamino del Héroe de la Ciudad de las Cenizas",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 36.263866234933644
+        },
+        "sub_stats": [
+          {
+            "type": "ER%",
+            "value": 16.2
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-01-11T19:35:42.627775"
+      },
+      {
+        "id": "id_14079_1747848942",
+        "set": "Épica del Pabellón del Desierto",
+        "type": "Pluma",
+        "name": "Pluma de Épica del Pabellón del Desierto",
+        "rarity": 5,
+        "level": 20,
+        "main_stat": {
+          "type": "ATK",
+          "value": 31.405489909529095
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 16.0
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 7.4
+          },
+          {
+            "type": "EM",
+            "value": 39.6
+          },
+          {
+            "type": "HP%",
+            "value": 4.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-04-15T19:35:42.627775"
+      },
+      {
+        "id": "id_10933_1747848942",
+        "set": "Caballería Sanguinaria",
+        "type": "Caliz",
+        "name": "Caliz de Caballería Sanguinaria",
+        "rarity": 5,
+        "level": 16,
+        "main_stat": {
+          "type": "Electro DMG%",
+          "value": 26.11275627642418
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF",
+            "value": 44.0
+          },
+          {
+            "type": "EM",
+            "value": 37.3
+          },
+          {
+            "type": "ER%",
+            "value": 10.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-07-16T19:35:42.627775"
+      },
+      {
+        "id": "id_24547_1747848942",
+        "set": "Domador de Truenos",
+        "type": "Pluma",
+        "name": "Pluma de Domador de Truenos",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "ATK",
+          "value": 23.919036016173237
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 9.3
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          },
+          {
+            "type": "HP%",
+            "value": 9.9
+          },
+          {
+            "type": "DEF%",
+            "value": 10.9
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-16T19:35:42.627775"
+      },
+      {
+        "id": "id_64905_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "type": "Caliz",
+        "name": "Caliz de Fragmento de la Armonía Fantasiosa",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 45.35092408017668
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 15.6
+          },
+          {
+            "type": "EM",
+            "value": 39.6
+          },
+          {
+            "type": "HP%",
+            "value": 9.3
+          },
+          {
+            "type": "DEF",
+            "value": 37.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-28T19:35:42.627775"
+      },
+      {
+        "id": "id_72686_1747848942",
+        "set": "Ritual Antiguo de la Nobleza",
+        "type": "Caliz",
+        "name": "Caliz de Ritual Antiguo de la Nobleza",
+        "rarity": 5,
+        "level": 16,
+        "main_stat": {
+          "type": "Pyro DMG%",
+          "value": 35.26649948720591
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 44.3
+          },
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "HP",
+            "value": 537.8
+          },
+          {
+            "type": "ER%",
+            "value": 9.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-24T19:35:42.627775"
+      },
+      {
+        "id": "id_21682_1747848942",
+        "set": "Murmullo del Bosque Reverberante",
+        "type": "Reloj",
+        "name": "Reloj de Murmullo del Bosque Reverberante",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 46.38636103896551
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 37.0
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 14.8
+          },
+          {
+            "type": "ER%",
+            "value": 10.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-18T19:35:42.627775"
+      },
+      {
+        "id": "id_23119_1747848942",
+        "set": "Furia del Trueno",
+        "type": "Pluma",
+        "name": "Pluma de Furia del Trueno",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "ATK",
+          "value": 48.02006838909058
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 10.4
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 20.2
+          },
+          {
+            "type": "HP",
+            "value": 478.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-04-22T19:35:42.627775"
+      },
+      {
+        "id": "id_99157_1747848942",
+        "set": "Ritual Antiguo de la Nobleza",
+        "type": "Pluma",
+        "name": "Pluma de Ritual Antiguo de la Nobleza",
+        "rarity": 5,
+        "level": 16,
+        "main_stat": {
+          "type": "ATK",
+          "value": 29.11612400190648
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 8.2
+          },
+          {
+            "type": "DEF%",
+            "value": 12.4
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 12.4
+          },
+          {
+            "type": "HP",
+            "value": 209.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-01-03T19:35:42.627775"
+      },
+      {
+        "id": "id_96179_1747848942",
+        "set": "Tenacidad de la Geormada",
+        "type": "Flor",
+        "name": "Flor de Tenacidad de la Geormada",
+        "rarity": 5,
+        "level": 4,
+        "main_stat": {
+          "type": "HP",
+          "value": 27.581348127185112
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 17.5
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "DEF%",
+            "value": 6.6
+          },
+          {
+            "type": "EM",
+            "value": 16.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-12-23T19:35:42.627775"
+      },
+      {
+        "id": "id_89799_1747848942",
+        "set": "Juramento de la Noche",
+        "type": "Flor",
+        "name": "Flor de Juramento de la Noche",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "HP",
+          "value": 45.04935508877827
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          },
+          {
+            "type": "ATK",
+            "value": 31.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-03-21T19:35:42.627775"
+      },
+      {
+        "id": "id_95586_1747848942",
+        "set": "Retroceso del Meteorito",
+        "type": "Flor",
+        "name": "Flor de Retroceso del Meteorito",
+        "rarity": 5,
+        "level": 8,
+        "main_stat": {
+          "type": "HP",
+          "value": 46.0467547204334
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "DEF",
+            "value": 34.7
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-08-13T19:35:42.627775"
+      },
+      {
+        "id": "id_23981_1747848942",
+        "set": "Pergamino del Héroe de la Ciudad de las Cenizas",
+        "type": "Corona",
+        "name": "Corona de Pergamino del Héroe de la Ciudad de las Cenizas",
+        "rarity": 4,
+        "level": 0,
+        "main_stat": {
+          "type": "Bono Curación%",
+          "value": 27.990185704831923
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 7.0
+          },
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "ATK%",
+            "value": 5.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-07-23T19:35:42.627775"
+      },
+      {
+        "id": "id_31303_1747848942",
+        "set": "Son de Antaño",
+        "type": "Flor",
+        "name": "Flor de Son de Antaño",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "HP",
+          "value": 37.41470170033142
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "EM",
+            "value": 16.3
+          },
+          {
+            "type": "DEF%",
+            "value": 12.4
+          },
+          {
+            "type": "DEF",
+            "value": 41.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-10-09T19:35:42.627775"
+      },
+      {
+        "id": "id_86147_1747848942",
+        "set": "Petra Arcaica",
+        "type": "Caliz",
+        "name": "Caliz de Petra Arcaica",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 40.67613388687891
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "DEF",
+            "value": 23.1
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-04-09T19:35:42.627775"
+      },
+      {
+        "id": "id_80110_1747848942",
+        "set": "Sueños Áureos",
+        "type": "Reloj",
+        "name": "Reloj de Sueños Áureos",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 23.186492600776365
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 39.3
+          },
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.0
+          },
+          {
+            "type": "ATK",
+            "value": 15.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-05-25T19:35:42.627775"
+      },
+      {
+        "id": "id_59018_1747848942",
+        "set": "Bruja Carmesí en Llamas",
+        "type": "Flor",
+        "name": "Flor de Bruja Carmesí en Llamas",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "HP",
+          "value": 38.34542750781183
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 37.0
+          },
+          {
+            "type": "DEF%",
+            "value": 5.8
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "ATK",
+            "value": 17.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-12-02T19:35:42.627775"
+      },
+      {
+        "id": "id_33419_1747848942",
+        "set": "Deceso del Cinabrio",
+        "type": "Corona",
+        "name": "Corona de Deceso del Cinabrio",
+        "rarity": 4,
+        "level": 16,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 26.765432049676317
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 12.4
+          },
+          {
+            "type": "ATK",
+            "value": 31.2
+          },
+          {
+            "type": "DEF%",
+            "value": 13.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-25T19:35:42.628772"
+      },
+      {
+        "id": "id_69313_1747848942",
+        "set": "Sueños Áureos",
+        "type": "Caliz",
+        "name": "Caliz de Sueños Áureos",
+        "rarity": 4,
+        "level": 0,
+        "main_stat": {
+          "type": "Dendro DMG%",
+          "value": 48.01208306957414
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "EM",
+            "value": 18.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-19T19:35:42.628772"
+      },
+      {
+        "id": "id_99816_1747848942",
+        "set": "Nómada del Invierno",
+        "type": "Flor",
+        "name": "Flor de Nómada del Invierno",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "HP",
+          "value": 47.31504957209086
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 15.2
+          },
+          {
+            "type": "DEF%",
+            "value": 10.2
+          },
+          {
+            "type": "ATK",
+            "value": 35.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.0
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-07-14T19:35:42.628772"
+      },
+      {
+        "id": "id_39129_1747848942",
+        "set": "Petra Arcaica",
+        "type": "Corona",
+        "name": "Corona de Petra Arcaica",
+        "rarity": 5,
+        "level": 20,
+        "main_stat": {
+          "type": "CRIT DMG%",
+          "value": 48.5774152085944
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 17.5
+          },
+          {
+            "type": "HP",
+            "value": 507.9
+          },
+          {
+            "type": "DEF%",
+            "value": 13.1
+          },
+          {
+            "type": "HP%",
+            "value": 15.7
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-07T19:35:42.628772"
+      },
+      {
+        "id": "id_38654_1747848942",
+        "set": "Sueño de la Ninfa",
+        "type": "Caliz",
+        "name": "Caliz de Sueño de la Ninfa",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 26.67153800945403
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "ATK%",
+            "value": 10.5
+          },
+          {
+            "type": "HP",
+            "value": 717.0
+          },
+          {
+            "type": "EM",
+            "value": 39.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-01-26T19:35:42.628772"
+      },
+      {
+        "id": "id_58588_1747848942",
+        "set": "Pergamino del Héroe de la Ciudad de las Cenizas",
+        "type": "Corona",
+        "name": "Corona de Pergamino del Héroe de la Ciudad de las Cenizas",
+        "rarity": 5,
+        "level": 12,
+        "main_stat": {
+          "type": "CRIT DMG%",
+          "value": 21.529541413702916
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 42.8
+          },
+          {
+            "type": "HP",
+            "value": 298.8
+          },
+          {
+            "type": "ATK%",
+            "value": 5.2
+          },
+          {
+            "type": "EM",
+            "value": 18.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-23T19:35:42.628772"
+      },
+      {
+        "id": "id_85750_1747848942",
+        "set": "Reminiscencia de la Purificación",
+        "type": "Reloj",
+        "name": "Reloj de Reminiscencia de la Purificación",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 21.637050007465465
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "ER%",
+            "value": 11.6
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          },
+          {
+            "type": "EM",
+            "value": 44.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-09-05T19:35:42.628772"
+      },
+      {
+        "id": "id_14417_1747848942",
+        "set": "Pergamino del Héroe de la Ciudad de las Cenizas",
+        "type": "Reloj",
+        "name": "Reloj de Pergamino del Héroe de la Ciudad de las Cenizas",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "HP%",
+          "value": 37.92726068042464
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 8.2
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 19.4
+          },
+          {
+            "type": "DEF%",
+            "value": 18.2
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-08-30T19:35:42.628772"
+      },
+      {
+        "id": "id_20902_1747848942",
+        "set": "Murmullo del Bosque Reverberante",
+        "type": "Pluma",
+        "name": "Pluma de Murmullo del Bosque Reverberante",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "ATK",
+          "value": 46.8638873647302
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 18.8
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          },
+          {
+            "type": "DEF",
+            "value": 34.7
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-21T19:35:42.628772"
+      },
+      {
+        "id": "id_90205_1747848942",
+        "set": "Son de Antaño",
+        "type": "Corona",
+        "name": "Corona de Son de Antaño",
+        "rarity": 5,
+        "level": 0,
+        "main_stat": {
+          "type": "HP%",
+          "value": 23.58794417794152
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 5.8
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          },
+          {
+            "type": "DEF%",
+            "value": 5.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-10-11T19:35:42.628772"
+      },
+      {
+        "id": "id_79422_1747848942",
+        "set": "Corazón de las Profundidades",
+        "type": "Reloj",
+        "name": "Reloj de Corazón de las Profundidades",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "ER%",
+          "value": 41.40663514711207
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 5.1
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "HP",
+            "value": 537.8
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-02T19:35:42.628772"
+      },
+      {
+        "id": "id_30888_1747848942",
+        "set": "Recuerdos del Bosque",
+        "type": "Caliz",
+        "name": "Caliz de Recuerdos del Bosque",
+        "rarity": 4,
+        "level": 0,
+        "main_stat": {
+          "type": "Electro DMG%",
+          "value": 43.02054412581382
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 5.1
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-03-15T19:35:42.628772"
+      },
+      {
+        "id": "id_13563_1747848942",
+        "set": "Flor Olvidada del Paraíso",
+        "type": "Reloj",
+        "name": "Reloj de Flor Olvidada del Paraíso",
+        "rarity": 5,
+        "level": 12,
+        "main_stat": {
+          "type": "EM",
+          "value": 24.449074355553876
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          },
+          {
+            "type": "HP",
+            "value": 836.5
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "ATK%",
+            "value": 4.7
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-04-28T19:35:42.628772"
+      },
+      {
+        "id": "id_40894_1747848942",
+        "set": "Ensoñación Inacabada",
+        "type": "Pluma",
+        "name": "Pluma de Ensoñación Inacabada",
+        "rarity": 4,
+        "level": 12,
+        "main_stat": {
+          "type": "ATK",
+          "value": 27.812650538610644
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 7.3
+          },
+          {
+            "type": "DEF",
+            "value": 37.0
+          },
+          {
+            "type": "HP",
+            "value": 298.8
+          },
+          {
+            "type": "EM",
+            "value": 37.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-12-06T19:35:42.628772"
+      },
+      {
+        "id": "id_37492_1747848942",
+        "set": "Códice de Obsidiana",
+        "type": "Flor",
+        "name": "Flor de Códice de Obsidiana",
+        "rarity": 5,
+        "level": 16,
+        "main_stat": {
+          "type": "HP",
+          "value": 21.166482460336024
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 10.9
+          },
+          {
+            "type": "DEF%",
+            "value": 12.4
+          },
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-09-13T19:35:42.628772"
+      },
+      {
+        "id": "id_23155_1747848942",
+        "set": "Sueños Áureos",
+        "type": "Caliz",
+        "name": "Caliz de Sueños Áureos",
+        "rarity": 5,
+        "level": 16,
+        "main_stat": {
+          "type": "Físico DMG%",
+          "value": 28.75780811103285
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          },
+          {
+            "type": "ER%",
+            "value": 12.3
+          },
+          {
+            "type": "ATK",
+            "value": 48.7
+          },
+          {
+            "type": "HP",
+            "value": 298.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-05-03T19:35:42.628772"
+      },
+      {
+        "id": "id_23098_1747848942",
+        "set": "Virtuoso Corredor de Lava",
+        "type": "Corona",
+        "name": "Corona de Virtuoso Corredor de Lava",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "CRIT Rate%",
+          "value": 25.201729523928158
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 9.9
+          },
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "EM",
+            "value": 16.3
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-04-13T19:35:42.628772"
+      },
+      {
+        "id": "id_40668_1747848942",
+        "set": "Sombra verde Esmeralda",
+        "type": "Caliz",
+        "name": "Caliz de Sombra verde Esmeralda",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "Dendro DMG%",
+          "value": 33.836331420773156
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 10.5
+          },
+          {
+            "type": "DEF%",
+            "value": 11.7
+          },
+          {
+            "type": "DEF",
+            "value": 64.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-07-24T19:35:42.628772"
+      },
+      {
+        "id": "id_25240_1747848942",
+        "set": "Domador de Truenos",
+        "type": "Caliz",
+        "name": "Caliz de Domador de Truenos",
+        "rarity": 5,
+        "level": 8,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 47.10850784648397
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 4.7
+          },
+          {
+            "type": "EM",
+            "value": 39.6
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "ATK",
+            "value": 17.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-11-15T19:35:42.628772"
+      },
+      {
+        "id": "id_95427_1747848942",
+        "set": "Emblema de Destino",
+        "type": "Reloj",
+        "name": "Reloj de Emblema de Destino",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "HP%",
+          "value": 35.53189426422246
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 5.1
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          },
+          {
+            "type": "ATK%",
+            "value": 4.1
+          },
+          {
+            "type": "ATK",
+            "value": 17.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-03T19:35:42.628772"
+      },
+      {
+        "id": "id_62358_1747848942",
+        "set": "Nómada del Invierno",
+        "type": "Caliz",
+        "name": "Caliz de Nómada del Invierno",
+        "rarity": 4,
+        "level": 8,
+        "main_stat": {
+          "type": "Geo DMG%",
+          "value": 32.66923756326905
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          },
+          {
+            "type": "ATK%",
+            "value": 4.7
+          },
+          {
+            "type": "ER%",
+            "value": 5.2
+          },
+          {
+            "type": "DEF%",
+            "value": 13.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-10-27T19:35:42.629770"
+      },
+      {
+        "id": "id_60428_1747848942",
+        "set": "Deceso del Cinabrio",
+        "type": "Pluma",
+        "name": "Pluma de Deceso del Cinabrio",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "ATK",
+          "value": 25.950075974275727
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 10.9
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 14.0
+          },
+          {
+            "type": "DEF",
+            "value": 41.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-09-16T19:35:42.629770"
+      },
+      {
+        "id": "id_36763_1747848942",
+        "set": "Cáscara de Sueños Opulentos",
+        "type": "Flor",
+        "name": "Flor de Cáscara de Sueños Opulentos",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "HP",
+          "value": 37.55721096776563
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "ER%",
+            "value": 5.2
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.0
+          },
+          {
+            "type": "ATK%",
+            "value": 5.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-12-18T19:35:42.629770"
+      },
+      {
+        "id": "id_66958_1747848942",
+        "set": "Cáscara de Sueños Opulentos",
+        "type": "Pluma",
+        "name": "Pluma de Cáscara de Sueños Opulentos",
+        "rarity": 4,
+        "level": 4,
+        "main_stat": {
+          "type": "ATK",
+          "value": 21.233168829129056
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 4.7
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 5.4
+          },
+          {
+            "type": "HP%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF%",
+            "value": 5.8
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-02-22T19:35:42.629770"
+      },
+      {
+        "id": "id_67613_1747848942",
+        "set": "Petra Arcaica",
+        "type": "Corona",
+        "name": "Corona de Petra Arcaica",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 27.649919573925168
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          },
+          {
+            "type": "HP",
+            "value": 717.0
+          },
+          {
+            "type": "ATK%",
+            "value": 11.0
+          },
+          {
+            "type": "ER%",
+            "value": 14.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-05-18T19:35:42.629770"
+      },
+      {
+        "id": "id_30393_1747848942",
+        "set": "Retroceso del Meteorito",
+        "type": "Pluma",
+        "name": "Pluma de Retroceso del Meteorito",
+        "rarity": 5,
+        "level": 20,
+        "main_stat": {
+          "type": "ATK",
+          "value": 46.29054062859408
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          },
+          {
+            "type": "ATK%",
+            "value": 9.4
+          },
+          {
+            "type": "EM",
+            "value": 51.2
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 6.6
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-14T19:35:42.629770"
+      },
+      {
+        "id": "id_38306_1747848942",
+        "set": "Emblema de Destino",
+        "type": "Corona",
+        "name": "Corona de Emblema de Destino",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "HP%",
+          "value": 31.534291432888377
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 10.5
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 10.8
+          },
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "DEF%",
+            "value": 17.5
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-05-07T19:35:42.629770"
+      },
+      {
+        "id": "id_75469_1747848942",
+        "set": "Domador de Truenos",
+        "type": "Flor",
+        "name": "Flor de Domador de Truenos",
+        "rarity": 4,
+        "level": 20,
+        "main_stat": {
+          "type": "HP",
+          "value": 40.001507175868966
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 9.3
+          },
+          {
+            "type": "EM",
+            "value": 16.3
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 25.6
+          },
+          {
+            "type": "DEF",
+            "value": 23.1
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2025-01-15T19:35:42.629770"
+      },
+      {
+        "id": "id_57784_1747848942",
+        "set": "Sombra verde Esmeralda",
+        "type": "Flor",
+        "name": "Flor de Sombra verde Esmeralda",
+        "rarity": 4,
+        "level": 0,
+        "main_stat": {
+          "type": "HP",
+          "value": 29.05752754840413
+        },
+        "sub_stats": [
+          {
+            "type": "ER%",
+            "value": 5.2
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-06-27T19:35:42.629770"
+      },
+      {
+        "id": "id_38793_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "type": "Caliz",
+        "name": "Caliz de Fragmento de la Armonía Fantasiosa",
+        "rarity": 5,
+        "level": 12,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 43.09509679190326
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 41.6
+          },
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "DEF%",
+            "value": 12.4
+          }
+        ],
+        "equipped_by": null,
+        "acquisition_date": "2024-12-02T19:35:42.629770"
+      }
+    ],
+    "last_updated": "2025-05-21T19:35:42.629770"
+  }
+]

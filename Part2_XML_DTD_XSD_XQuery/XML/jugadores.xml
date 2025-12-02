@@ -1,0 +1,25 @@
+<?xml version="1.0" ?>
+<!DOCTYPE jugadores SYSTEM "jugadores.dtd">
+<jugadores>
+  <jugador id="1">
+    <nombre_usuario>TravelerMain</nombre_usuario>
+    <nivel>55</nivel>
+    <mundo_nivel>8</mundo_nivel>
+    <fecha_registro>2021-05-18</fecha_registro>
+    <ultima_conexion>2025-03-31T23:54:39</ultima_conexion>
+  </jugador>
+  <jugador id="2">
+    <nombre_usuario>PaimonLover</nombre_usuario>
+    <nivel>45</nivel>
+    <mundo_nivel>6</mundo_nivel>
+    <fecha_registro>2022-03-23</fecha_registro>
+    <ultima_conexion>2025-03-31T01:54:39</ultima_conexion>
+  </jugador>
+  <jugador id="3">
+    <nombre_usuario>RexLapis</nombre_usuario>
+    <nivel>60</nivel>
+    <mundo_nivel>8</mundo_nivel>
+    <fecha_registro>2022-11-10</fecha_registro>
+    <ultima_conexion>2025-03-25T10:54:39</ultima_conexion>
+  </jugador>
+</jugadores>

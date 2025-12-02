@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <!-- Definición del elemento raíz primero -->
+  <xs:element name="armas">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="arma" type="armaType" minOccurs="1" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <!-- Tipos personalizados -->
+  <xs:simpleType name="tipoArmaType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Espada"/>
+      <xs:enumeration value="Mandoble"/>
+      <xs:enumeration value="Lanza"/>
+      <xs:enumeration value="Arco"/>
+      <xs:enumeration value="Catalizador"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="rarezaArmaType">
+    <xs:restriction base="xs:integer">
+      <xs:minInclusive value="1"/>
+      <xs:maxInclusive value="5"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="statSecundarioType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="ATK%"/>
+      <xs:enumeration value="DEF%"/>
+      <xs:enumeration value="HP%"/>
+      <xs:enumeration value="CRIT Rate%"/>
+      <xs:enumeration value="CRIT DMG%"/>
+      <xs:enumeration value="EM"/>
+      <xs:enumeration value="ER%"/>
+      <xs:enumeration value="Daño Físico%"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Definición del tipo arma -->
+  <xs:complexType name="armaType">
+    <xs:sequence>
+      <xs:element name="nombre" type="xs:string"/>
+      <xs:element name="tipo_arma" type="tipoArmaType"/>
+      <xs:element name="rareza" type="rarezaArmaType"/>
+      <xs:element name="ataque_base_1" type="xs:decimal"/>
+      <xs:element name="ataque_base_90" type="xs:decimal"/>
+      <xs:element name="stat_secundario_tipo" type="statSecundarioType"/>
+      <xs:element name="stat_secundario_1" type="xs:decimal"/>
+      <xs:element name="stat_secundario_90" type="xs:decimal"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+  </xs:complexType>
+
+</xs:schema>

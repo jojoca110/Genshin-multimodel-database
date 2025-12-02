@@ -1,0 +1,8311 @@
+[
+  {
+    "_id": "id_93687_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-24",
+    "domain": "Urbe de las Cascadas",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      },
+      {
+        "character_id": 18,
+        "name": "Collei",
+        "element": "Dendro",
+        "level": 80
+      },
+      {
+        "character_id": 17,
+        "name": "Clorinde",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 70
+      }
+    ],
+    "duration": 137,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Son de Antaño",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK%",
+              "value": 4.7
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.0
+            },
+            {
+              "type": "ER%",
+              "value": 5.2
+            }
+          ]
+        }
+      ],
+      "mora": 2409
+    }
+  },
+  {
+    "_id": "id_95050_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-09",
+    "domain": "Corte de la Hibernación",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 82,
+        "name": "Xiangling",
+        "element": "Pyro",
+        "level": 64
+      },
+      {
+        "character_id": 18,
+        "name": "Collei",
+        "element": "Dendro",
+        "level": 80
+      },
+      {
+        "character_id": 17,
+        "name": "Clorinde",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 64,
+        "name": "Qiqi",
+        "element": "Cryo",
+        "level": 29
+      }
+    ],
+    "duration": 98,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Perla Oceánica",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK%",
+              "value": 4.7
+            },
+            {
+              "type": "DEF%",
+              "value": 7.3
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.0
+            }
+          ]
+        }
+      ],
+      "mora": 2431
+    }
+  },
+  {
+    "_id": "id_33565_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-23",
+    "domain": "Fortaleza Hierrofundido",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 41,
+        "name": "Kaveh",
+        "element": "Dendro",
+        "level": 24
+      },
+      {
+        "character_id": 70,
+        "name": "Sethos",
+        "element": "Electro",
+        "level": 40
+      },
+      {
+        "character_id": 11,
+        "name": "Charlotte",
+        "element": "Cryo",
+        "level": 10
+      },
+      {
+        "character_id": 19,
+        "name": "Cyno",
+        "element": "Electro",
+        "level": 23
+      }
+    ],
+    "duration": 133,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Sueño de la Ninfa",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "CRIT Rate%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 4.1
+            },
+            {
+              "type": "HP",
+              "value": 239.0
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.8
+            }
+          ]
+        },
+        {
+          "set": "Sueño de la Ninfa",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK%",
+              "value": 4.1
+            },
+            {
+              "type": "ATK",
+              "value": 19.4
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 2.7
+            }
+          ]
+        }
+      ],
+      "mora": 4108
+    }
+  },
+  {
+    "_id": "id_29095_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-04-01",
+    "domain": "Corte de la Hibernación",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 38,
+        "name": "Kaeya",
+        "element": "Cryo",
+        "level": 73
+      },
+      {
+        "character_id": 17,
+        "name": "Clorinde",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 70
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 72
+      }
+    ],
+    "duration": 154,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Perla Oceánica",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT DMG%",
+              "value": 7.8
+            },
+            {
+              "type": "EM",
+              "value": 23.3
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.5
+            }
+          ]
+        }
+      ],
+      "mora": 2295
+    }
+  },
+  {
+    "_id": "id_72686_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-07",
+    "domain": "Estanque Claro y Caverna de la Montaña",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 86,
+        "name": "Xinqiu",
+        "element": "Hydro",
+        "level": 57
+      },
+      {
+        "character_id": 67,
+        "name": "Sacarosa",
+        "element": "Anemo",
+        "level": 8
+      },
+      {
+        "character_id": 41,
+        "name": "Kaveh",
+        "element": "Dendro",
+        "level": 24
+      },
+      {
+        "character_id": 11,
+        "name": "Charlotte",
+        "element": "Cryo",
+        "level": 10
+      }
+    ],
+    "duration": 278,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Ritual Antiguo de la Nobleza",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 5.2
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.0
+            },
+            {
+              "type": "ATK",
+              "value": 17.5
+            },
+            {
+              "type": "ER%",
+              "value": 5.8
+            }
+          ]
+        },
+        {
+          "set": "Ritual Antiguo de la Nobleza",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT DMG%",
+              "value": 7.8
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.5
+            },
+            {
+              "type": "DEF%",
+              "value": 5.8
+            }
+          ]
+        }
+      ],
+      "mora": 2455
+    }
+  },
+  {
+    "_id": "id_17613_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-04-02",
+    "domain": "Muelle de Mampostería Abandonado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 72
+      },
+      {
+        "character_id": 17,
+        "name": "Clorinde",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 18,
+        "name": "Collei",
+        "element": "Dendro",
+        "level": 80
+      }
+    ],
+    "duration": 90,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Réquiem del Corredor",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 18.5
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            },
+            {
+              "type": "DEF%",
+              "value": 5.1
+            }
+          ]
+        }
+      ],
+      "mora": 2432
+    }
+  },
+  {
+    "_id": "id_12275_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-12",
+    "domain": "Valle entre Montañas",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 17,
+        "name": "Clorinde",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      },
+      {
+        "character_id": 64,
+        "name": "Qiqi",
+        "element": "Cryo",
+        "level": 29
+      },
+      {
+        "character_id": 82,
+        "name": "Xiangling",
+        "element": "Pyro",
+        "level": 64
+      }
+    ],
+    "duration": 200,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Deceso del Cinabrio",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 5.2
+            },
+            {
+              "type": "HP",
+              "value": 268.9
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            }
+          ]
+        },
+        {
+          "set": "Eco del Sacrificio",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ER%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 7.3
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 2.7
+            },
+            {
+              "type": "ATK%",
+              "value": 5.8
+            }
+          ]
+        }
+      ],
+      "mora": 4974
+    }
+  },
+  {
+    "_id": "id_21617_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-28",
+    "domain": "Palacio Oculto de la Fórmula de Zhou",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 11,
+        "name": "Charlotte",
+        "element": "Cryo",
+        "level": 10
+      },
+      {
+        "character_id": 67,
+        "name": "Sacarosa",
+        "element": "Anemo",
+        "level": 8
+      },
+      {
+        "character_id": 70,
+        "name": "Sethos",
+        "element": "Electro",
+        "level": 40
+      },
+      {
+        "character_id": 41,
+        "name": "Kaveh",
+        "element": "Dendro",
+        "level": 24
+      }
+    ],
+    "duration": 99,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Bruja Carmesí en Llamas",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP",
+              "value": 209.1
+            },
+            {
+              "type": "EM",
+              "value": 23.3
+            },
+            {
+              "type": "ER%",
+              "value": 4.5
+            }
+          ]
+        }
+      ],
+      "mora": 2064
+    }
+  },
+  {
+    "_id": "id_85953_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-23",
+    "domain": "Guardia de la Montaña",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 72
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      },
+      {
+        "character_id": 64,
+        "name": "Qiqi",
+        "element": "Cryo",
+        "level": 29
+      },
+      {
+        "character_id": 82,
+        "name": "Xiangling",
+        "element": "Pyro",
+        "level": 64
+      }
+    ],
+    "duration": 149,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Llamas Albinas",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ER%",
+              "value": 6.5
+            },
+            {
+              "type": "EM",
+              "value": 18.6
+            },
+            {
+              "type": "ATK",
+              "value": 19.4
+            },
+            {
+              "type": "HP%",
+              "value": 4.7
+            }
+          ]
+        },
+        {
+          "set": "Llamas Albinas",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ER%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT Rate%",
+              "value": 3.1
+            },
+            {
+              "type": "DEF",
+              "value": 18.5
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            }
+          ]
+        }
+      ],
+      "mora": 4336
+    }
+  },
+  {
+    "_id": "id_58456_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-21",
+    "domain": "Dominio de Guyun",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 70,
+        "name": "Sethos",
+        "element": "Electro",
+        "level": 40
+      },
+      {
+        "character_id": 19,
+        "name": "Cyno",
+        "element": "Electro",
+        "level": 23
+      },
+      {
+        "character_id": 11,
+        "name": "Charlotte",
+        "element": "Cryo",
+        "level": 10
+      },
+      {
+        "character_id": 67,
+        "name": "Sacarosa",
+        "element": "Anemo",
+        "level": 8
+      }
+    ],
+    "duration": 290,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Retroceso del Meteorito",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            },
+            {
+              "type": "ATK",
+              "value": 19.4
+            },
+            {
+              "type": "DEF%",
+              "value": 5.8
+            }
+          ]
+        },
+        {
+          "set": "Retroceso del Meteorito",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP",
+              "value": 298.8
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.9
+            },
+            {
+              "type": "ER%",
+              "value": 5.8
+            }
+          ]
+        }
+      ],
+      "mora": 4854
+    }
+  },
+  {
+    "_id": "id_78469_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-04",
+    "domain": "Pico de Vindagnyr",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 70
+      },
+      {
+        "character_id": 17,
+        "name": "Clorinde",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 38,
+        "name": "Kaeya",
+        "element": "Cryo",
+        "level": 73
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      }
+    ],
+    "duration": 135,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Nómada del Invierno",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 5.2
+            },
+            {
+              "type": "ER%",
+              "value": 5.8
+            },
+            {
+              "type": "HP",
+              "value": 268.9
+            }
+          ]
+        },
+        {
+          "set": "Nómada del Invierno",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "Físico DMG%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "EM",
+              "value": 18.6
+            },
+            {
+              "type": "ATK",
+              "value": 15.6
+            },
+            {
+              "type": "DEF",
+              "value": 20.8
+            }
+          ]
+        }
+      ],
+      "mora": 4998
+    }
+  },
+  {
+    "_id": "id_15636_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-29",
+    "domain": "Fortaleza Hierrofundido",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 11,
+        "name": "Charlotte",
+        "element": "Cryo",
+        "level": 10
+      },
+      {
+        "character_id": 41,
+        "name": "Kaveh",
+        "element": "Dendro",
+        "level": 24
+      },
+      {
+        "character_id": 70,
+        "name": "Sethos",
+        "element": "Electro",
+        "level": 40
+      },
+      {
+        "character_id": 86,
+        "name": "Xinqiu",
+        "element": "Hydro",
+        "level": 57
+      }
+    ],
+    "duration": 84,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Sueño de la Ninfa",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ER%",
+              "value": 5.8
+            },
+            {
+              "type": "HP",
+              "value": 298.8
+            },
+            {
+              "type": "HP%",
+              "value": 4.7
+            }
+          ]
+        },
+        {
+          "set": "Sueño de la Ninfa",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 4.1
+            },
+            {
+              "type": "ATK%",
+              "value": 5.2
+            },
+            {
+              "type": "DEF%",
+              "value": 5.8
+            }
+          ]
+        }
+      ],
+      "mora": 4184
+    }
+  },
+  {
+    "_id": "id_28820_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-06",
+    "domain": "Valle entre Montañas",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 82,
+        "name": "Xiangling",
+        "element": "Pyro",
+        "level": 64
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 72
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 70
+      }
+    ],
+    "duration": 168,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Eco del Sacrificio",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "CRIT Rate%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT DMG%",
+              "value": 7.8
+            },
+            {
+              "type": "EM",
+              "value": 21.0
+            },
+            {
+              "type": "ATK%",
+              "value": 5.2
+            }
+          ]
+        }
+      ],
+      "mora": 2020
+    }
+  },
+  {
+    "_id": "id_83528_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-26",
+    "domain": "Dominio de Guyun",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 64,
+        "name": "Qiqi",
+        "element": "Cryo",
+        "level": 29
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 70
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 72
+      }
+    ],
+    "duration": 166,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Petra Arcaica",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK",
+              "value": 13.6
+            },
+            {
+              "type": "ER%",
+              "value": 6.5
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 2.7
+            }
+          ]
+        },
+        {
+          "set": "Retroceso del Meteorito",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 5.8
+            },
+            {
+              "type": "ER%",
+              "value": 4.5
+            },
+            {
+              "type": "ATK%",
+              "value": 5.8
+            },
+            {
+              "type": "EM",
+              "value": 23.3
+            }
+          ]
+        },
+        {
+          "set": "Petra Arcaica",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ER%",
+              "value": 5.2
+            },
+            {
+              "type": "ATK",
+              "value": 15.6
+            },
+            {
+              "type": "HP",
+              "value": 298.8
+            },
+            {
+              "type": "HP%",
+              "value": 4.1
+            }
+          ]
+        }
+      ],
+      "mora": 4898
+    }
+  },
+  {
+    "_id": "id_58691_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-29",
+    "domain": "Aureópoli",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 70,
+        "name": "Sethos",
+        "element": "Electro",
+        "level": 40
+      },
+      {
+        "character_id": 11,
+        "name": "Charlotte",
+        "element": "Cryo",
+        "level": 10
+      },
+      {
+        "character_id": 67,
+        "name": "Sacarosa",
+        "element": "Anemo",
+        "level": 8
+      },
+      {
+        "character_id": 86,
+        "name": "Xinqiu",
+        "element": "Hydro",
+        "level": 57
+      }
+    ],
+    "duration": 62,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Épica del Pabellón del Desierto",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "EM",
+              "value": 23.3
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.0
+            },
+            {
+              "type": "ATK",
+              "value": 15.6
+            }
+          ]
+        }
+      ],
+      "mora": 2468
+    }
+  },
+  {
+    "_id": "id_52086_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-22",
+    "domain": "Estanque Claro y Caverna de la Montaña",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      },
+      {
+        "character_id": 63,
+        "name": "Ororon",
+        "element": "Electro",
+        "level": 10
+      },
+      {
+        "character_id": 34,
+        "name": "Iansan",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 52,
+        "name": "Lyney",
+        "element": "Pyro",
+        "level": 55
+      }
+    ],
+    "duration": 253,
+    "result": "Derrota"
+  },
+  {
+    "_id": "id_64634_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-09",
+    "domain": "Dominio de Guyun",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 41
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 54
+      },
+      {
+        "character_id": 85,
+        "name": "Xilonen",
+        "element": "Geo",
+        "level": 20
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 21
+      }
+    ],
+    "duration": 235,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Retroceso del Meteorito",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 20.8
+            },
+            {
+              "type": "DEF%",
+              "value": 7.3
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.9
+            }
+          ]
+        }
+      ],
+      "mora": 2116
+    }
+  },
+  {
+    "_id": "id_75392_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-24",
+    "domain": "Corte de la Hibernación",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 52,
+        "name": "Lyney",
+        "element": "Pyro",
+        "level": 55
+      },
+      {
+        "character_id": 9,
+        "name": "Barbara",
+        "element": "Hydro",
+        "level": 57
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 21
+      },
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      }
+    ],
+    "duration": 127,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Cáscara de Sueños Opulentos",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 20.8
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 6.2
+            },
+            {
+              "type": "EM",
+              "value": 23.3
+            }
+          ]
+        }
+      ],
+      "mora": 2256
+    }
+  },
+  {
+    "_id": "id_64730_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-07",
+    "domain": "Valle de los Recuerdos",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 85,
+        "name": "Xilonen",
+        "element": "Geo",
+        "level": 20
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 21
+      },
+      {
+        "character_id": 34,
+        "name": "Iansan",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      }
+    ],
+    "duration": 108,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Sombra Verde Esmeralda",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 6.6
+            },
+            {
+              "type": "HP",
+              "value": 209.1
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 6.2
+            }
+          ]
+        }
+      ],
+      "mora": 2342
+    }
+  },
+  {
+    "_id": "id_29558_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-19",
+    "domain": "Jardín de otoño",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 52,
+        "name": "Lyney",
+        "element": "Pyro",
+        "level": 55
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 21
+      },
+      {
+        "character_id": 9,
+        "name": "Barbara",
+        "element": "Hydro",
+        "level": 57
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 41
+      }
+    ],
+    "duration": 209,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Reminiscencia de la Purificación",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "EM",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 18.5
+            },
+            {
+              "type": "ATK%",
+              "value": 4.7
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.5
+            },
+            {
+              "type": "ATK",
+              "value": 15.6
+            }
+          ]
+        }
+      ],
+      "mora": 2223
+    }
+  },
+  {
+    "_id": "id_51815_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-26",
+    "domain": "Fortaleza Hierrofundido",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 21
+      },
+      {
+        "character_id": 9,
+        "name": "Barbara",
+        "element": "Hydro",
+        "level": 57
+      },
+      {
+        "character_id": 85,
+        "name": "Xilonen",
+        "element": "Geo",
+        "level": 20
+      }
+    ],
+    "duration": 300,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Fulgor de Vorukasha",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 4.7
+            },
+            {
+              "type": "DEF",
+              "value": 16.2
+            },
+            {
+              "type": "ATK",
+              "value": 19.4
+            }
+          ]
+        },
+        {
+          "set": "Fulgor de Vorukasha",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 4.1
+            },
+            {
+              "type": "HP",
+              "value": 268.9
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.5
+            }
+          ]
+        }
+      ],
+      "mora": 4708
+    }
+  },
+  {
+    "_id": "id_53247_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-05",
+    "domain": "Corte de la Hibernación",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      },
+      {
+        "character_id": 85,
+        "name": "Xilonen",
+        "element": "Geo",
+        "level": 20
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 54
+      },
+      {
+        "character_id": 52,
+        "name": "Lyney",
+        "element": "Pyro",
+        "level": 55
+      }
+    ],
+    "duration": 167,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Cáscara de Sueños Opulentos",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK%",
+              "value": 5.2
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 2.7
+            },
+            {
+              "type": "ER%",
+              "value": 5.8
+            }
+          ]
+        },
+        {
+          "set": "Perla Oceánica",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK%",
+              "value": 5.2
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.9
+            },
+            {
+              "type": "EM",
+              "value": 16.3
+            },
+            {
+              "type": "HP",
+              "value": 268.9
+            }
+          ]
+        }
+      ],
+      "mora": 4232
+    }
+  },
+  {
+    "_id": "id_52799_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-04-02",
+    "domain": "Valle entre Montañas",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 23,
+        "name": "Dori",
+        "element": "Electro",
+        "level": 70
+      },
+      {
+        "character_id": 13,
+        "name": "Chevreuse",
+        "element": "Pyro",
+        "level": 84
+      },
+      {
+        "character_id": 44,
+        "name": "Kirara",
+        "element": "Dendro",
+        "level": 54
+      },
+      {
+        "character_id": 29,
+        "name": "Furina",
+        "element": "Hydro",
+        "level": 83
+      }
+    ],
+    "duration": 299,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Eco del Sacrificio",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 18.5
+            },
+            {
+              "type": "EM",
+              "value": 18.6
+            },
+            {
+              "type": "ATK%",
+              "value": 4.7
+            }
+          ]
+        },
+        {
+          "set": "Deceso del Cinabrio",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK%",
+              "value": 4.1
+            },
+            {
+              "type": "HP",
+              "value": 268.9
+            },
+            {
+              "type": "ER%",
+              "value": 4.5
+            }
+          ]
+        }
+      ],
+      "mora": 4630
+    }
+  },
+  {
+    "_id": "id_98958_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-20",
+    "domain": "Jardín Estival",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 66,
+        "name": "Rosaria",
+        "element": "Cryo",
+        "level": 90
+      },
+      {
+        "character_id": 13,
+        "name": "Chevreuse",
+        "element": "Pyro",
+        "level": 84
+      },
+      {
+        "character_id": 29,
+        "name": "Furina",
+        "element": "Hydro",
+        "level": 83
+      },
+      {
+        "character_id": 44,
+        "name": "Kirara",
+        "element": "Dendro",
+        "level": 54
+      }
+    ],
+    "duration": 256,
+    "result": "Derrota"
+  },
+  {
+    "_id": "id_36803_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-03",
+    "domain": "Santuario de los Espíritus Iridiscentes",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 10,
+        "name": "Candace",
+        "element": "Hydro",
+        "level": 69
+      },
+      {
+        "character_id": 86,
+        "name": "Xinqiu",
+        "element": "Hydro",
+        "level": 49
+      },
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      },
+      {
+        "character_id": 49,
+        "name": "Lan Yan",
+        "element": "Anemo",
+        "level": 58
+      }
+    ],
+    "duration": 106,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Códice de Obsidiana",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK",
+              "value": 13.6
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 6.2
+            },
+            {
+              "type": "ATK%",
+              "value": 4.7
+            }
+          ]
+        },
+        {
+          "set": "Códice de Obsidiana",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ER%",
+              "value": 6.5
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.0
+            },
+            {
+              "type": "DEF%",
+              "value": 5.1
+            }
+          ]
+        }
+      ],
+      "mora": 4876
+    }
+  },
+  {
+    "_id": "id_58029_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-28",
+    "domain": "Fortaleza Hierrofundido",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 90,
+        "name": "Yaoyao",
+        "element": "Dendro",
+        "level": 69
+      },
+      {
+        "character_id": 29,
+        "name": "Furina",
+        "element": "Hydro",
+        "level": 83
+      },
+      {
+        "character_id": 13,
+        "name": "Chevreuse",
+        "element": "Pyro",
+        "level": 84
+      },
+      {
+        "character_id": 66,
+        "name": "Rosaria",
+        "element": "Cryo",
+        "level": 90
+      }
+    ],
+    "duration": 76,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Fulgor de Vorukasha",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 7.3
+            },
+            {
+              "type": "DEF",
+              "value": 16.2
+            },
+            {
+              "type": "ATK",
+              "value": 17.5
+            },
+            {
+              "type": "HP%",
+              "value": 4.1
+            }
+          ]
+        },
+        {
+          "set": "Sueño de la Ninfa",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT DMG%",
+              "value": 7.8
+            },
+            {
+              "type": "DEF",
+              "value": 20.8
+            },
+            {
+              "type": "EM",
+              "value": 21.0
+            }
+          ]
+        }
+      ],
+      "mora": 4670
+    }
+  },
+  {
+    "_id": "id_91252_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-31",
+    "domain": "Pico de Vindagnyr",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 29,
+        "name": "Furina",
+        "element": "Hydro",
+        "level": 83
+      },
+      {
+        "character_id": 87,
+        "name": "Xinyian",
+        "element": "Pyro",
+        "level": 58
+      },
+      {
+        "character_id": 44,
+        "name": "Kirara",
+        "element": "Dendro",
+        "level": 54
+      },
+      {
+        "character_id": 66,
+        "name": "Rosaria",
+        "element": "Cryo",
+        "level": 90
+      }
+    ],
+    "duration": 170,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Corazón de las Profundidades",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT DMG%",
+              "value": 6.2
+            },
+            {
+              "type": "HP",
+              "value": 209.1
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.9
+            },
+            {
+              "type": "ATK",
+              "value": 13.6
+            }
+          ]
+        },
+        {
+          "set": "Corazón de las Profundidades",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP",
+              "value": 268.9
+            },
+            {
+              "type": "DEF%",
+              "value": 5.8
+            },
+            {
+              "type": "EM",
+              "value": 21.0
+            }
+          ]
+        }
+      ],
+      "mora": 2354
+    }
+  },
+  {
+    "_id": "id_76427_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-08",
+    "domain": "Guardia de la Montaña",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      },
+      {
+        "character_id": 18,
+        "name": "Collei",
+        "element": "Dendro",
+        "level": 80
+      },
+      {
+        "character_id": 82,
+        "name": "Xiangling",
+        "element": "Pyro",
+        "level": 64
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 70
+      }
+    ],
+    "duration": 144,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Llamas Albinas",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "EM",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 20.8
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 6.2
+            },
+            {
+              "type": "ATK%",
+              "value": 5.2
+            }
+          ]
+        }
+      ],
+      "mora": 2067
+    }
+  },
+  {
+    "_id": "id_92084_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-30",
+    "domain": "Muelle de Mampostería Abandonado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 70,
+        "name": "Sethos",
+        "element": "Electro",
+        "level": 40
+      },
+      {
+        "character_id": 19,
+        "name": "Cyno",
+        "element": "Electro",
+        "level": 23
+      },
+      {
+        "character_id": 11,
+        "name": "Charlotte",
+        "element": "Cryo",
+        "level": 10
+      },
+      {
+        "character_id": 67,
+        "name": "Sacarosa",
+        "element": "Anemo",
+        "level": 8
+      }
+    ],
+    "duration": 166,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Juramento de la Noche",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP",
+              "value": 239.0
+            },
+            {
+              "type": "ATK%",
+              "value": 5.8
+            },
+            {
+              "type": "DEF",
+              "value": 20.8
+            }
+          ]
+        },
+        {
+          "set": "Juramento de la Noche",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 5.8
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            },
+            {
+              "type": "ER%",
+              "value": 6.5
+            }
+          ]
+        }
+      ],
+      "mora": 4442
+    }
+  },
+  {
+    "_id": "id_92907_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-23",
+    "domain": "Valle entre Montañas",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 64,
+        "name": "Qiqi",
+        "element": "Cryo",
+        "level": 29
+      },
+      {
+        "character_id": 18,
+        "name": "Collei",
+        "element": "Dendro",
+        "level": 80
+      },
+      {
+        "character_id": 82,
+        "name": "Xiangling",
+        "element": "Pyro",
+        "level": 64
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      }
+    ],
+    "duration": 214,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Eco del Sacrificio",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 18.5
+            },
+            {
+              "type": "ATK%",
+              "value": 4.7
+            },
+            {
+              "type": "DEF%",
+              "value": 6.6
+            }
+          ]
+        },
+        {
+          "set": "Eco del Sacrificio",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT Rate%",
+              "value": 3.5
+            },
+            {
+              "type": "ATK",
+              "value": 13.6
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            },
+            {
+              "type": "EM",
+              "value": 21.0
+            }
+          ]
+        }
+      ],
+      "mora": 2332
+    }
+  },
+  {
+    "_id": "id_42576_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-22",
+    "domain": "Palacio Oculto de la Fórmula de Zhou",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 64,
+        "name": "Qiqi",
+        "element": "Cryo",
+        "level": 29
+      },
+      {
+        "character_id": 82,
+        "name": "Xiangling",
+        "element": "Pyro",
+        "level": 64
+      },
+      {
+        "character_id": 38,
+        "name": "Kaeya",
+        "element": "Cryo",
+        "level": 73
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 72
+      }
+    ],
+    "duration": 201,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Virtuoso Corredor de Lava",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT Rate%",
+              "value": 3.9
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.8
+            },
+            {
+              "type": "ER%",
+              "value": 5.2
+            }
+          ]
+        },
+        {
+          "set": "Bruja Carmesí en Llamas",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ER%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 7.3
+            },
+            {
+              "type": "ATK",
+              "value": 13.6
+            },
+            {
+              "type": "EM",
+              "value": 21.0
+            }
+          ]
+        },
+        {
+          "set": "Bruja Carmesí en Llamas",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT Rate%",
+              "value": 3.5
+            },
+            {
+              "type": "HP",
+              "value": 298.8
+            },
+            {
+              "type": "ER%",
+              "value": 5.2
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            }
+          ]
+        }
+      ],
+      "mora": 4394
+    }
+  },
+  {
+    "_id": "id_68764_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-09",
+    "domain": "Valle de los Recuerdos",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 70
+      },
+      {
+        "character_id": 64,
+        "name": "Qiqi",
+        "element": "Cryo",
+        "level": 29
+      },
+      {
+        "character_id": 17,
+        "name": "Clorinde",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      }
+    ],
+    "duration": 99,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Sombra Verde Esmeralda",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK%",
+              "value": 5.8
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.8
+            },
+            {
+              "type": "HP%",
+              "value": 5.2
+            }
+          ]
+        },
+        {
+          "set": "Doncella Amada",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 16.2
+            },
+            {
+              "type": "ATK%",
+              "value": 4.1
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 2.7
+            }
+          ]
+        }
+      ],
+      "mora": 4260
+    }
+  },
+  {
+    "_id": "id_60982_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-15",
+    "domain": "Estanque Claro y Caverna de la Montaña",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 72
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 70
+      },
+      {
+        "character_id": 17,
+        "name": "Clorinde",
+        "element": "Electro",
+        "level": 60
+      }
+    ],
+    "duration": 293,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Caballería Sanguinaria",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ER%",
+              "value": 6.5
+            },
+            {
+              "type": "DEF%",
+              "value": 6.6
+            },
+            {
+              "type": "EM",
+              "value": 21.0
+            }
+          ]
+        },
+        {
+          "set": "Caballería Sanguinaria",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 6.6
+            },
+            {
+              "type": "HP%",
+              "value": 5.8
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.8
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 2.7
+            }
+          ]
+        }
+      ],
+      "mora": 2415
+    }
+  },
+  {
+    "_id": "id_56751_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-07",
+    "domain": "Teatro Apagado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 64,
+        "name": "Qiqi",
+        "element": "Cryo",
+        "level": 29
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 72
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      },
+      {
+        "character_id": 17,
+        "name": "Clorinde",
+        "element": "Electro",
+        "level": 60
+      }
+    ],
+    "duration": 298,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Ensoñación Inacabada",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT Rate%",
+              "value": 3.1
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            },
+            {
+              "type": "ATK%",
+              "value": 5.2
+            }
+          ]
+        },
+        {
+          "set": "Ensoñación Inacabada",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT DMG%",
+              "value": 7.8
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.9
+            },
+            {
+              "type": "HP%",
+              "value": 4.1
+            }
+          ]
+        }
+      ],
+      "mora": 4110
+    }
+  },
+  {
+    "_id": "id_28382_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-18",
+    "domain": "Valle de los Recuerdos",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 64,
+        "name": "Qiqi",
+        "element": "Cryo",
+        "level": 29
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 72
+      },
+      {
+        "character_id": 18,
+        "name": "Collei",
+        "element": "Dendro",
+        "level": 80
+      },
+      {
+        "character_id": 82,
+        "name": "Xiangling",
+        "element": "Pyro",
+        "level": 64
+      }
+    ],
+    "duration": 188,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Sombra Verde Esmeralda",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT DMG%",
+              "value": 7.8
+            },
+            {
+              "type": "DEF",
+              "value": 16.2
+            },
+            {
+              "type": "ATK%",
+              "value": 5.8
+            }
+          ]
+        },
+        {
+          "set": "Doncella Amada",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP",
+              "value": 209.1
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 6.2
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 2.7
+            }
+          ]
+        }
+      ],
+      "mora": 4432
+    }
+  },
+  {
+    "_id": "id_11088_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-18",
+    "domain": "Teatro Apagado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 82,
+        "name": "Xiangling",
+        "element": "Pyro",
+        "level": 64
+      },
+      {
+        "character_id": 17,
+        "name": "Clorinde",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 38,
+        "name": "Kaeya",
+        "element": "Cryo",
+        "level": 73
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      }
+    ],
+    "duration": 100,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Fragmento de la Armonía Fantasiosa",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 16.2
+            },
+            {
+              "type": "ER%",
+              "value": 6.5
+            },
+            {
+              "type": "EM",
+              "value": 23.3
+            }
+          ]
+        }
+      ],
+      "mora": 2479
+    }
+  },
+  {
+    "_id": "id_13363_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-19",
+    "domain": "Fortaleza Hierrofundido",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 52,
+        "name": "Lyney",
+        "element": "Pyro",
+        "level": 55
+      },
+      {
+        "character_id": 85,
+        "name": "Xilonen",
+        "element": "Geo",
+        "level": 20
+      },
+      {
+        "character_id": 34,
+        "name": "Iansan",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 9,
+        "name": "Barbara",
+        "element": "Hydro",
+        "level": 57
+      }
+    ],
+    "duration": 77,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Fulgor de Vorukasha",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 18.5
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            },
+            {
+              "type": "DEF%",
+              "value": 5.8
+            }
+          ]
+        },
+        {
+          "set": "Fulgor de Vorukasha",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ER%",
+              "value": 4.5
+            },
+            {
+              "type": "ATK%",
+              "value": 4.7
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            }
+          ]
+        }
+      ],
+      "mora": 4486
+    }
+  },
+  {
+    "_id": "id_75684_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-13",
+    "domain": "Estupa Pratyekabuddha",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 85,
+        "name": "Xilonen",
+        "element": "Geo",
+        "level": 20
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 54
+      },
+      {
+        "character_id": 52,
+        "name": "Lyney",
+        "element": "Pyro",
+        "level": 55
+      },
+      {
+        "character_id": 9,
+        "name": "Barbara",
+        "element": "Hydro",
+        "level": 57
+      }
+    ],
+    "duration": 295,
+    "result": "Derrota"
+  },
+  {
+    "_id": "id_17132_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-13",
+    "domain": "Aureópoli",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 34,
+        "name": "Iansan",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 54
+      },
+      {
+        "character_id": 85,
+        "name": "Xilonen",
+        "element": "Geo",
+        "level": 20
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 41
+      }
+    ],
+    "duration": 155,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Épica del Pabellón del Desierto",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "EM",
+              "value": 21.0
+            },
+            {
+              "type": "HP%",
+              "value": 5.2
+            },
+            {
+              "type": "ATK%",
+              "value": 5.8
+            }
+          ]
+        },
+        {
+          "set": "Flor Olvidada del Paraíso",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ER%",
+              "value": 4.5
+            },
+            {
+              "type": "DEF%",
+              "value": 6.6
+            },
+            {
+              "type": "DEF",
+              "value": 16.2
+            }
+          ]
+        }
+      ],
+      "mora": 4274
+    }
+  },
+  {
+    "_id": "id_17267_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-09",
+    "domain": "Jardín Estival",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 85,
+        "name": "Xilonen",
+        "element": "Geo",
+        "level": 20
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 41
+      },
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      },
+      {
+        "character_id": 9,
+        "name": "Barbara",
+        "element": "Hydro",
+        "level": 57
+      }
+    ],
+    "duration": 76,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Domador de Truenos",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 4.1
+            },
+            {
+              "type": "ER%",
+              "value": 6.5
+            },
+            {
+              "type": "DEF%",
+              "value": 7.3
+            }
+          ]
+        },
+        {
+          "set": "Furia del Trueno",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ER%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK",
+              "value": 17.5
+            },
+            {
+              "type": "ATK%",
+              "value": 4.7
+            },
+            {
+              "type": "HP",
+              "value": 209.1
+            }
+          ]
+        },
+        {
+          "set": "Domador de Truenos",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT Rate%",
+              "value": 2.7
+            },
+            {
+              "type": "DEF%",
+              "value": 7.3
+            },
+            {
+              "type": "HP%",
+              "value": 5.8
+            }
+          ]
+        }
+      ],
+      "mora": 4702
+    }
+  },
+  {
+    "_id": "id_79023_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-19",
+    "domain": "Valle de los Recuerdos",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 34,
+        "name": "Iansan",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 9,
+        "name": "Barbara",
+        "element": "Hydro",
+        "level": 57
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 41
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 21
+      }
+    ],
+    "duration": 176,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Sombra Verde Esmeralda",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT Rate%",
+              "value": 3.5
+            },
+            {
+              "type": "EM",
+              "value": 23.3
+            },
+            {
+              "type": "DEF",
+              "value": 16.2
+            }
+          ]
+        },
+        {
+          "set": "Doncella Amada",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "Cryo DMG%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK%",
+              "value": 4.7
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.8
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.9
+            }
+          ]
+        },
+        {
+          "set": "Sombra Verde Esmeralda",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "CRIT DMG%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK",
+              "value": 15.6
+            },
+            {
+              "type": "EM",
+              "value": 16.3
+            },
+            {
+              "type": "ATK%",
+              "value": 5.8
+            },
+            {
+              "type": "DEF",
+              "value": 20.8
+            }
+          ]
+        }
+      ],
+      "mora": 4840
+    }
+  },
+  {
+    "_id": "id_84181_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-24",
+    "domain": "Teatro Apagado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 69,
+        "name": "Sayu",
+        "element": "Anemo",
+        "level": 85
+      },
+      {
+        "character_id": 13,
+        "name": "Chevreuse",
+        "element": "Pyro",
+        "level": 84
+      },
+      {
+        "character_id": 29,
+        "name": "Furina",
+        "element": "Hydro",
+        "level": 83
+      },
+      {
+        "character_id": 44,
+        "name": "Kirara",
+        "element": "Dendro",
+        "level": 54
+      }
+    ],
+    "duration": 152,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Ensoñación Inacabada",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 5.2
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            },
+            {
+              "type": "EM",
+              "value": 18.6
+            }
+          ]
+        },
+        {
+          "set": "Fragmento de la Armonía Fantasiosa",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "EM",
+              "value": 18.6
+            },
+            {
+              "type": "HP%",
+              "value": 4.7
+            },
+            {
+              "type": "ER%",
+              "value": 5.2
+            },
+            {
+              "type": "DEF%",
+              "value": 5.1
+            }
+          ]
+        }
+      ],
+      "mora": 4230
+    }
+  },
+  {
+    "_id": "id_28274_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-04-02",
+    "domain": "Fortaleza Hierrofundido",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 90,
+        "name": "Yaoyao",
+        "element": "Dendro",
+        "level": 69
+      },
+      {
+        "character_id": 23,
+        "name": "Dori",
+        "element": "Electro",
+        "level": 70
+      },
+      {
+        "character_id": 87,
+        "name": "Xinyian",
+        "element": "Pyro",
+        "level": 58
+      },
+      {
+        "character_id": 29,
+        "name": "Furina",
+        "element": "Hydro",
+        "level": 83
+      }
+    ],
+    "duration": 124,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Fulgor de Vorukasha",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP",
+              "value": 209.1
+            },
+            {
+              "type": "ATK%",
+              "value": 5.2
+            },
+            {
+              "type": "DEF%",
+              "value": 5.8
+            }
+          ]
+        },
+        {
+          "set": "Sueño de la Ninfa",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "Electro DMG%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "EM",
+              "value": 23.3
+            },
+            {
+              "type": "ATK%",
+              "value": 5.2
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 2.7
+            },
+            {
+              "type": "ATK",
+              "value": 19.4
+            }
+          ]
+        }
+      ],
+      "mora": 4948
+    }
+  },
+  {
+    "_id": "id_31564_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-20",
+    "domain": "Pico de Vindagnyr",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 87,
+        "name": "Xinyian",
+        "element": "Pyro",
+        "level": 58
+      },
+      {
+        "character_id": 44,
+        "name": "Kirara",
+        "element": "Dendro",
+        "level": 54
+      },
+      {
+        "character_id": 90,
+        "name": "Yaoyao",
+        "element": "Dendro",
+        "level": 69
+      },
+      {
+        "character_id": 66,
+        "name": "Rosaria",
+        "element": "Cryo",
+        "level": 90
+      }
+    ],
+    "duration": 118,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Corazón de las Profundidades",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 16.2
+            },
+            {
+              "type": "DEF%",
+              "value": 6.6
+            },
+            {
+              "type": "HP%",
+              "value": 4.1
+            },
+            {
+              "type": "ER%",
+              "value": 6.5
+            }
+          ]
+        }
+      ],
+      "mora": 2351
+    }
+  },
+  {
+    "_id": "id_54415_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-14",
+    "domain": "Teatro Apagado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 10,
+        "name": "Candace",
+        "element": "Hydro",
+        "level": 69
+      },
+      {
+        "character_id": 38,
+        "name": "Kaeya",
+        "element": "Cryo",
+        "level": 29
+      },
+      {
+        "character_id": 49,
+        "name": "Lan Yan",
+        "element": "Anemo",
+        "level": 58
+      },
+      {
+        "character_id": 86,
+        "name": "Xinqiu",
+        "element": "Hydro",
+        "level": 49
+      }
+    ],
+    "duration": 64,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Fragmento de la Armonía Fantasiosa",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "Dendro DMG%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ER%",
+              "value": 5.8
+            },
+            {
+              "type": "EM",
+              "value": 16.3
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.0
+            }
+          ]
+        }
+      ],
+      "mora": 2260
+    }
+  },
+  {
+    "_id": "id_21159_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-08",
+    "domain": "Jardín de otoño",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 18,
+        "name": "Collei",
+        "element": "Dendro",
+        "level": 51
+      },
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      },
+      {
+        "character_id": 38,
+        "name": "Kaeya",
+        "element": "Cryo",
+        "level": 29
+      },
+      {
+        "character_id": 65,
+        "name": "Razor",
+        "element": "Electro",
+        "level": 62
+      }
+    ],
+    "duration": 109,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Reminiscencia de la Purificación",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ER%",
+              "value": 5.2
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.5
+            },
+            {
+              "type": "DEF%",
+              "value": 5.1
+            },
+            {
+              "type": "EM",
+              "value": 23.3
+            }
+          ]
+        },
+        {
+          "set": "Reminiscencia de la Purificación",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "EM",
+              "value": 23.3
+            },
+            {
+              "type": "HP",
+              "value": 298.8
+            },
+            {
+              "type": "DEF%",
+              "value": 5.1
+            }
+          ]
+        }
+      ],
+      "mora": 2450
+    }
+  },
+  {
+    "_id": "id_84778_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-09",
+    "domain": "Pico de Vindagnyr",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 30,
+        "name": "Gaming",
+        "element": "Pyro",
+        "level": 3
+      },
+      {
+        "character_id": 49,
+        "name": "Lan Yan",
+        "element": "Anemo",
+        "level": 58
+      },
+      {
+        "character_id": 38,
+        "name": "Kaeya",
+        "element": "Cryo",
+        "level": 29
+      },
+      {
+        "character_id": 54,
+        "name": "Mika",
+        "element": "Cryo",
+        "level": 1
+      }
+    ],
+    "duration": 85,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Nómada del Invierno",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 16.2
+            },
+            {
+              "type": "EM",
+              "value": 16.3
+            },
+            {
+              "type": "HP",
+              "value": 209.1
+            }
+          ]
+        },
+        {
+          "set": "Nómada del Invierno",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK",
+              "value": 13.6
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.8
+            },
+            {
+              "type": "DEF",
+              "value": 20.8
+            }
+          ]
+        }
+      ],
+      "mora": 4990
+    }
+  },
+  {
+    "_id": "id_98053_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-26",
+    "domain": "Santuario de los Espíritus Iridiscentes",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 17,
+        "name": "Clorinde",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 82,
+        "name": "Xiangling",
+        "element": "Pyro",
+        "level": 64
+      },
+      {
+        "character_id": 64,
+        "name": "Qiqi",
+        "element": "Cryo",
+        "level": 29
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      }
+    ],
+    "duration": 142,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Pergamino del Héroe de la Ciudad de las Cenizas",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 5.8
+            },
+            {
+              "type": "EM",
+              "value": 21.0
+            },
+            {
+              "type": "ATK",
+              "value": 13.6
+            }
+          ]
+        },
+        {
+          "set": "Códice de Obsidiana",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 6.6
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 6.2
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.1
+            }
+          ]
+        },
+        {
+          "set": "Códice de Obsidiana",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT DMG%",
+              "value": 7.8
+            },
+            {
+              "type": "HP%",
+              "value": 5.8
+            },
+            {
+              "type": "EM",
+              "value": 21.0
+            }
+          ]
+        },
+        {
+          "set": "Códice de Obsidiana",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 5.8
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.0
+            },
+            {
+              "type": "ATK",
+              "value": 19.4
+            },
+            {
+              "type": "DEF%",
+              "value": 7.3
+            }
+          ]
+        }
+      ],
+      "mora": 4102
+    }
+  },
+  {
+    "_id": "id_96091_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-04",
+    "domain": "Teatro Apagado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 18,
+        "name": "Collei",
+        "element": "Dendro",
+        "level": 80
+      },
+      {
+        "character_id": 17,
+        "name": "Clorinde",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 38,
+        "name": "Kaeya",
+        "element": "Cryo",
+        "level": 73
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 72
+      }
+    ],
+    "duration": 131,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Fragmento de la Armonía Fantasiosa",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 5.1
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            },
+            {
+              "type": "EM",
+              "value": 16.3
+            }
+          ]
+        }
+      ],
+      "mora": 2213
+    }
+  },
+  {
+    "_id": "id_92319_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-29",
+    "domain": "Jardín de otoño",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 64,
+        "name": "Qiqi",
+        "element": "Cryo",
+        "level": 29
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      },
+      {
+        "character_id": 17,
+        "name": "Clorinde",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 82,
+        "name": "Xiangling",
+        "element": "Pyro",
+        "level": 64
+      }
+    ],
+    "duration": 169,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Emblema del Destino",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 5.1
+            },
+            {
+              "type": "ER%",
+              "value": 4.5
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.9
+            }
+          ]
+        },
+        {
+          "set": "Emblema del Destino",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK",
+              "value": 13.6
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.0
+            },
+            {
+              "type": "HP",
+              "value": 209.1
+            },
+            {
+              "type": "HP%",
+              "value": 4.7
+            }
+          ]
+        },
+        {
+          "set": "Emblema del Destino",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP",
+              "value": 239.0
+            },
+            {
+              "type": "EM",
+              "value": 21.0
+            },
+            {
+              "type": "ATK",
+              "value": 19.4
+            }
+          ]
+        },
+        {
+          "set": "Reminiscencia de la Purificación",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK",
+              "value": 19.4
+            },
+            {
+              "type": "ATK%",
+              "value": 4.1
+            },
+            {
+              "type": "DEF",
+              "value": 18.5
+            },
+            {
+              "type": "ER%",
+              "value": 5.2
+            }
+          ]
+        }
+      ],
+      "mora": 4404
+    }
+  },
+  {
+    "_id": "id_55656_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-24",
+    "domain": "Corte de la Hibernación",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      },
+      {
+        "character_id": 18,
+        "name": "Collei",
+        "element": "Dendro",
+        "level": 80
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 70
+      },
+      {
+        "character_id": 82,
+        "name": "Xiangling",
+        "element": "Pyro",
+        "level": 64
+      }
+    ],
+    "duration": 259,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Cáscara de Sueños Opulentos",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 5.8
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 2.7
+            },
+            {
+              "type": "HP%",
+              "value": 5.2
+            }
+          ]
+        },
+        {
+          "set": "Perla Oceánica",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 4.7
+            },
+            {
+              "type": "DEF",
+              "value": 20.8
+            },
+            {
+              "type": "HP",
+              "value": 239.0
+            }
+          ]
+        },
+        {
+          "set": "Cáscara de Sueños Opulentos",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 16.2
+            },
+            {
+              "type": "HP%",
+              "value": 5.2
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 6.2
+            }
+          ]
+        }
+      ],
+      "mora": 4782
+    }
+  },
+  {
+    "_id": "id_53912_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-24",
+    "domain": "Muelle de Mampostería Abandonado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 38,
+        "name": "Kaeya",
+        "element": "Cryo",
+        "level": 73
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 70
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 72
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      }
+    ],
+    "duration": 99,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Réquiem del Corredor",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT DMG%",
+              "value": 7.8
+            },
+            {
+              "type": "ER%",
+              "value": 5.2
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 2.7
+            }
+          ]
+        },
+        {
+          "set": "Réquiem del Corredor",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 5.8
+            },
+            {
+              "type": "ATK%",
+              "value": 4.7
+            },
+            {
+              "type": "HP",
+              "value": 298.8
+            }
+          ]
+        },
+        {
+          "set": "Réquiem del Corredor",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "EM",
+              "value": 21.0
+            },
+            {
+              "type": "DEF%",
+              "value": 6.6
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            }
+          ]
+        },
+        {
+          "set": "Réquiem del Corredor",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 4.7
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.8
+            },
+            {
+              "type": "DEF",
+              "value": 18.5
+            }
+          ]
+        }
+      ],
+      "mora": 4684
+    }
+  },
+  {
+    "_id": "id_53850_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-26",
+    "domain": "Teatro Apagado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 86,
+        "name": "Xinqiu",
+        "element": "Hydro",
+        "level": 57
+      },
+      {
+        "character_id": 67,
+        "name": "Sacarosa",
+        "element": "Anemo",
+        "level": 8
+      },
+      {
+        "character_id": 19,
+        "name": "Cyno",
+        "element": "Electro",
+        "level": 23
+      },
+      {
+        "character_id": 41,
+        "name": "Kaveh",
+        "element": "Dendro",
+        "level": 24
+      }
+    ],
+    "duration": 79,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Fragmento de la Armonía Fantasiosa",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 5.8
+            },
+            {
+              "type": "ATK",
+              "value": 17.5
+            },
+            {
+              "type": "ER%",
+              "value": 5.8
+            }
+          ]
+        }
+      ],
+      "mora": 2238
+    }
+  },
+  {
+    "_id": "id_64916_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-21",
+    "domain": "Estanque Claro y Caverna de la Montaña",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 38,
+        "name": "Kaeya",
+        "element": "Cryo",
+        "level": 73
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 70
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      },
+      {
+        "character_id": 17,
+        "name": "Clorinde",
+        "element": "Electro",
+        "level": 60
+      }
+    ],
+    "duration": 236,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Ritual Antiguo de la Nobleza",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK",
+              "value": 13.6
+            },
+            {
+              "type": "DEF",
+              "value": 23.1
+            },
+            {
+              "type": "ATK%",
+              "value": 5.2
+            }
+          ]
+        },
+        {
+          "set": "Ritual Antiguo de la Nobleza",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 20.8
+            },
+            {
+              "type": "ER%",
+              "value": 6.5
+            },
+            {
+              "type": "DEF%",
+              "value": 6.6
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.0
+            }
+          ]
+        },
+        {
+          "set": "Caballería Sanguinaria",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT Rate%",
+              "value": 3.9
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 6.2
+            },
+            {
+              "type": "ATK",
+              "value": 13.6
+            }
+          ]
+        },
+        {
+          "set": "Ritual Antiguo de la Nobleza",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT Rate%",
+              "value": 3.5
+            },
+            {
+              "type": "DEF%",
+              "value": 6.6
+            },
+            {
+              "type": "HP%",
+              "value": 5.2
+            }
+          ]
+        }
+      ],
+      "mora": 4566
+    }
+  },
+  {
+    "_id": "id_43974_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-07",
+    "domain": "Guardia de la Montaña",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 18,
+        "name": "Collei",
+        "element": "Dendro",
+        "level": 80
+      },
+      {
+        "character_id": 64,
+        "name": "Qiqi",
+        "element": "Cryo",
+        "level": 29
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 72
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 70
+      }
+    ],
+    "duration": 155,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Tenacidad de la Geoarmada",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ER%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 5.8
+            },
+            {
+              "type": "HP",
+              "value": 268.9
+            },
+            {
+              "type": "DEF%",
+              "value": 7.3
+            }
+          ]
+        },
+        {
+          "set": "Llamas Albinas",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT Rate%",
+              "value": 3.9
+            },
+            {
+              "type": "EM",
+              "value": 23.3
+            },
+            {
+              "type": "HP%",
+              "value": 5.8
+            }
+          ]
+        }
+      ],
+      "mora": 4088
+    }
+  },
+  {
+    "_id": "id_64702_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-10",
+    "domain": "Teatro Apagado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 19,
+        "name": "Cyno",
+        "element": "Electro",
+        "level": 23
+      },
+      {
+        "character_id": 11,
+        "name": "Charlotte",
+        "element": "Cryo",
+        "level": 10
+      },
+      {
+        "character_id": 70,
+        "name": "Sethos",
+        "element": "Electro",
+        "level": 40
+      },
+      {
+        "character_id": 86,
+        "name": "Xinqiu",
+        "element": "Hydro",
+        "level": 57
+      }
+    ],
+    "duration": 149,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Ensoñación Inacabada",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 5.8
+            },
+            {
+              "type": "EM",
+              "value": 21.0
+            },
+            {
+              "type": "ER%",
+              "value": 5.8
+            }
+          ]
+        }
+      ],
+      "mora": 2082
+    }
+  },
+  {
+    "_id": "id_34566_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-13",
+    "domain": "Valle de los Recuerdos",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 70
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      },
+      {
+        "character_id": 64,
+        "name": "Qiqi",
+        "element": "Cryo",
+        "level": 29
+      },
+      {
+        "character_id": 18,
+        "name": "Collei",
+        "element": "Dendro",
+        "level": 80
+      }
+    ],
+    "duration": 295,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Doncella Amada",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "EM",
+              "value": 18.6
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 6.2
+            },
+            {
+              "type": "HP",
+              "value": 268.9
+            },
+            {
+              "type": "ATK",
+              "value": 15.6
+            }
+          ]
+        },
+        {
+          "set": "Doncella Amada",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 5.8
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.0
+            },
+            {
+              "type": "EM",
+              "value": 18.6
+            }
+          ]
+        },
+        {
+          "set": "Sombra Verde Esmeralda",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "EM",
+              "value": 16.3
+            },
+            {
+              "type": "DEF",
+              "value": 23.1
+            },
+            {
+              "type": "HP",
+              "value": 239.0
+            }
+          ]
+        }
+      ],
+      "mora": 4448
+    }
+  },
+  {
+    "_id": "id_77434_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-15",
+    "domain": "Aureópoli",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 18,
+        "name": "Collei",
+        "element": "Dendro",
+        "level": 80
+      },
+      {
+        "character_id": 64,
+        "name": "Qiqi",
+        "element": "Cryo",
+        "level": 29
+      },
+      {
+        "character_id": 38,
+        "name": "Kaeya",
+        "element": "Cryo",
+        "level": 73
+      },
+      {
+        "character_id": 17,
+        "name": "Clorinde",
+        "element": "Electro",
+        "level": 60
+      }
+    ],
+    "duration": 265,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Épica del Pabellón del Desierto",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 5.2
+            },
+            {
+              "type": "ATK%",
+              "value": 4.7
+            },
+            {
+              "type": "HP",
+              "value": 239.0
+            }
+          ]
+        },
+        {
+          "set": "Flor Olvidada del Paraíso",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "Anemo DMG%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "EM",
+              "value": 21.0
+            },
+            {
+              "type": "ER%",
+              "value": 6.5
+            },
+            {
+              "type": "ATK%",
+              "value": 5.8
+            }
+          ]
+        }
+      ],
+      "mora": 4480
+    }
+  },
+  {
+    "_id": "id_32511_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-17",
+    "domain": "Corte de la Hibernación",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 72
+      },
+      {
+        "character_id": 18,
+        "name": "Collei",
+        "element": "Dendro",
+        "level": 80
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 70
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      }
+    ],
+    "duration": 267,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Cáscara de Sueños Opulentos",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP",
+              "value": 209.1
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 6.2
+            },
+            {
+              "type": "ER%",
+              "value": 5.8
+            }
+          ]
+        },
+        {
+          "set": "Perla Oceánica",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 5.1
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.0
+            },
+            {
+              "type": "ATK",
+              "value": 17.5
+            }
+          ]
+        }
+      ],
+      "mora": 2471
+    }
+  },
+  {
+    "_id": "id_96075_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-21",
+    "domain": "Teatro Apagado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      },
+      {
+        "character_id": 18,
+        "name": "Collei",
+        "element": "Dendro",
+        "level": 80
+      },
+      {
+        "character_id": 38,
+        "name": "Kaeya",
+        "element": "Cryo",
+        "level": 73
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 70
+      }
+    ],
+    "duration": 138,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Fragmento de la Armonía Fantasiosa",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK",
+              "value": 13.6
+            },
+            {
+              "type": "HP%",
+              "value": 5.8
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.8
+            }
+          ]
+        }
+      ],
+      "mora": 2166
+    }
+  },
+  {
+    "_id": "id_85009_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-28",
+    "domain": "Estupa Pratyekabuddha",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 38,
+        "name": "Kaeya",
+        "element": "Cryo",
+        "level": 73
+      },
+      {
+        "character_id": 17,
+        "name": "Clorinde",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      },
+      {
+        "character_id": 82,
+        "name": "Xiangling",
+        "element": "Pyro",
+        "level": 64
+      }
+    ],
+    "duration": 89,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Sueños Áureos",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ER%",
+              "value": 6.5
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.1
+            },
+            {
+              "type": "ATK",
+              "value": 17.5
+            }
+          ]
+        },
+        {
+          "set": "Recuerdos del Bosque",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT Rate%",
+              "value": 3.1
+            },
+            {
+              "type": "ATK",
+              "value": 17.5
+            },
+            {
+              "type": "DEF",
+              "value": 16.2
+            }
+          ]
+        }
+      ],
+      "mora": 4636
+    }
+  },
+  {
+    "_id": "id_83151_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-19",
+    "domain": "Santuario de los Espíritus Iridiscentes",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 21
+      },
+      {
+        "character_id": 52,
+        "name": "Lyney",
+        "element": "Pyro",
+        "level": 55
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 54
+      },
+      {
+        "character_id": 9,
+        "name": "Barbara",
+        "element": "Hydro",
+        "level": 57
+      }
+    ],
+    "duration": 71,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Códice de Obsidiana",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "EM",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT DMG%",
+              "value": 6.2
+            },
+            {
+              "type": "DEF%",
+              "value": 5.1
+            },
+            {
+              "type": "DEF",
+              "value": 16.2
+            }
+          ]
+        },
+        {
+          "set": "Códice de Obsidiana",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ER%",
+              "value": 5.2
+            },
+            {
+              "type": "ATK%",
+              "value": 4.7
+            },
+            {
+              "type": "DEF%",
+              "value": 5.1
+            }
+          ]
+        },
+        {
+          "set": "Códice de Obsidiana",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT Rate%",
+              "value": 3.5
+            },
+            {
+              "type": "ATK",
+              "value": 19.4
+            },
+            {
+              "type": "ER%",
+              "value": 4.5
+            }
+          ]
+        }
+      ],
+      "mora": 4260
+    }
+  },
+  {
+    "_id": "id_64560_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-04-02",
+    "domain": "Corte de la Hibernación",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 9,
+        "name": "Barbara",
+        "element": "Hydro",
+        "level": 57
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 41
+      },
+      {
+        "character_id": 85,
+        "name": "Xilonen",
+        "element": "Geo",
+        "level": 20
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 54
+      }
+    ],
+    "duration": 81,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Cáscara de Sueños Opulentos",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK",
+              "value": 15.6
+            },
+            {
+              "type": "EM",
+              "value": 18.6
+            },
+            {
+              "type": "HP",
+              "value": 268.9
+            },
+            {
+              "type": "DEF",
+              "value": 20.8
+            }
+          ]
+        },
+        {
+          "set": "Perla Oceánica",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 4.7
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 6.2
+            },
+            {
+              "type": "DEF",
+              "value": 23.1
+            }
+          ]
+        },
+        {
+          "set": "Perla Oceánica",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT DMG%",
+              "value": 7.0
+            },
+            {
+              "type": "DEF",
+              "value": 23.1
+            },
+            {
+              "type": "DEF%",
+              "value": 5.8
+            }
+          ]
+        }
+      ],
+      "mora": 4520
+    }
+  },
+  {
+    "_id": "id_85523_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-11",
+    "domain": "Corte de la Hibernación",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 34,
+        "name": "Iansan",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 54
+      },
+      {
+        "character_id": 63,
+        "name": "Ororon",
+        "element": "Electro",
+        "level": 10
+      },
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      }
+    ],
+    "duration": 105,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Cáscara de Sueños Opulentos",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 23.1
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 6.2
+            },
+            {
+              "type": "DEF%",
+              "value": 5.1
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.5
+            }
+          ]
+        }
+      ],
+      "mora": 2048
+    }
+  },
+  {
+    "_id": "id_54212_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-09",
+    "domain": "Aureópoli",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 52,
+        "name": "Lyney",
+        "element": "Pyro",
+        "level": 55
+      },
+      {
+        "character_id": 63,
+        "name": "Ororon",
+        "element": "Electro",
+        "level": 10
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 54
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 21
+      }
+    ],
+    "duration": 171,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Épica del Pabellón del Desierto",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            },
+            {
+              "type": "EM",
+              "value": 18.6
+            },
+            {
+              "type": "HP%",
+              "value": 4.1
+            }
+          ]
+        },
+        {
+          "set": "Épica del Pabellón del Desierto",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ER%",
+              "value": 5.8
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            },
+            {
+              "type": "DEF%",
+              "value": 5.1
+            }
+          ]
+        }
+      ],
+      "mora": 4908
+    }
+  },
+  {
+    "_id": "id_90061_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-31",
+    "domain": "Valle entre Montañas",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 21
+      },
+      {
+        "character_id": 85,
+        "name": "Xilonen",
+        "element": "Geo",
+        "level": 20
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 54
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 41
+      }
+    ],
+    "duration": 120,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Eco del Sacrificio",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 5.8
+            },
+            {
+              "type": "EM",
+              "value": 23.3
+            },
+            {
+              "type": "ER%",
+              "value": 5.8
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            }
+          ]
+        },
+        {
+          "set": "Deceso del Cinabrio",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK",
+              "value": 17.5
+            },
+            {
+              "type": "EM",
+              "value": 18.6
+            },
+            {
+              "type": "HP",
+              "value": 268.9
+            }
+          ]
+        },
+        {
+          "set": "Eco del Sacrificio",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT DMG%",
+              "value": 6.2
+            },
+            {
+              "type": "ATK",
+              "value": 13.6
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 2.7
+            }
+          ]
+        }
+      ],
+      "mora": 4750
+    }
+  },
+  {
+    "_id": "id_23793_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-05",
+    "domain": "Terminación del Pecado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 52,
+        "name": "Lyney",
+        "element": "Pyro",
+        "level": 55
+      },
+      {
+        "character_id": 63,
+        "name": "Ororon",
+        "element": "Electro",
+        "level": 10
+      },
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 21
+      }
+    ],
+    "duration": 287,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Compañía Dorada",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT DMG%",
+              "value": 7.0
+            },
+            {
+              "type": "ER%",
+              "value": 5.2
+            },
+            {
+              "type": "DEF",
+              "value": 23.1
+            }
+          ]
+        }
+      ],
+      "mora": 2129
+    }
+  },
+  {
+    "_id": "id_34137_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-26",
+    "domain": "Aureópoli",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 21
+      },
+      {
+        "character_id": 52,
+        "name": "Lyney",
+        "element": "Pyro",
+        "level": 55
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 41
+      }
+    ],
+    "duration": 291,
+    "result": "Derrota"
+  },
+  {
+    "_id": "id_57398_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-21",
+    "domain": "Valle entre Montañas",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 85,
+        "name": "Xilonen",
+        "element": "Geo",
+        "level": 20
+      },
+      {
+        "character_id": 9,
+        "name": "Barbara",
+        "element": "Hydro",
+        "level": 57
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 21
+      },
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      }
+    ],
+    "duration": 225,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Deceso del Cinabrio",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "EM",
+              "value": 18.6
+            },
+            {
+              "type": "HP%",
+              "value": 5.2
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            }
+          ]
+        }
+      ],
+      "mora": 2167
+    }
+  },
+  {
+    "_id": "id_29398_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-17",
+    "domain": "Terminación del Pecado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 54
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 41
+      },
+      {
+        "character_id": 85,
+        "name": "Xilonen",
+        "element": "Geo",
+        "level": 20
+      },
+      {
+        "character_id": 9,
+        "name": "Barbara",
+        "element": "Hydro",
+        "level": 57
+      }
+    ],
+    "duration": 87,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Compañía Dorada",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK",
+              "value": 17.5
+            },
+            {
+              "type": "DEF%",
+              "value": 6.6
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            }
+          ]
+        },
+        {
+          "set": "Compañía Dorada",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK",
+              "value": 15.6
+            },
+            {
+              "type": "ER%",
+              "value": 5.2
+            },
+            {
+              "type": "EM",
+              "value": 18.6
+            }
+          ]
+        },
+        {
+          "set": "Compañía Dorada",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT DMG%",
+              "value": 7.8
+            },
+            {
+              "type": "ATK",
+              "value": 17.5
+            },
+            {
+              "type": "ER%",
+              "value": 4.5
+            }
+          ]
+        },
+        {
+          "set": "Cazador Fantasmal",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT Rate%",
+              "value": 3.9
+            },
+            {
+              "type": "HP%",
+              "value": 4.7
+            },
+            {
+              "type": "EM",
+              "value": 16.3
+            }
+          ]
+        }
+      ],
+      "mora": 4334
+    }
+  },
+  {
+    "_id": "id_54384_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-11",
+    "domain": "Jardín Estival",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 41
+      },
+      {
+        "character_id": 9,
+        "name": "Barbara",
+        "element": "Hydro",
+        "level": 57
+      },
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 54
+      }
+    ],
+    "duration": 255,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Furia del Trueno",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP",
+              "value": 209.1
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 6.2
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.9
+            }
+          ]
+        },
+        {
+          "set": "Domador de Truenos",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 23.1
+            },
+            {
+              "type": "ATK%",
+              "value": 5.2
+            },
+            {
+              "type": "HP%",
+              "value": 4.7
+            }
+          ]
+        }
+      ],
+      "mora": 2155
+    }
+  },
+  {
+    "_id": "id_24268_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-23",
+    "domain": "Muelle de Mampostería Abandonado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 54
+      },
+      {
+        "character_id": 9,
+        "name": "Barbara",
+        "element": "Hydro",
+        "level": 57
+      },
+      {
+        "character_id": 34,
+        "name": "Iansan",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 41
+      }
+    ],
+    "duration": 198,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Réquiem del Corredor",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ER%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 5.1
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.9
+            },
+            {
+              "type": "ATK",
+              "value": 19.4
+            }
+          ]
+        }
+      ],
+      "mora": 2026
+    }
+  },
+  {
+    "_id": "id_63505_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-10",
+    "domain": "Guardia de la Montaña",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 21
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 54
+      },
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      },
+      {
+        "character_id": 9,
+        "name": "Barbara",
+        "element": "Hydro",
+        "level": 57
+      }
+    ],
+    "duration": 219,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Tenacidad de la Geoarmada",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 20.8
+            },
+            {
+              "type": "ATK%",
+              "value": 4.7
+            },
+            {
+              "type": "HP",
+              "value": 209.1
+            }
+          ]
+        },
+        {
+          "set": "Llamas Albinas",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 6.6
+            },
+            {
+              "type": "ATK%",
+              "value": 5.2
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            }
+          ]
+        },
+        {
+          "set": "Tenacidad de la Geoarmada",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT Rate%",
+              "value": 3.1
+            },
+            {
+              "type": "ATK",
+              "value": 15.6
+            },
+            {
+              "type": "EM",
+              "value": 18.6
+            }
+          ]
+        },
+        {
+          "set": "Llamas Albinas",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 5.1
+            },
+            {
+              "type": "ATK%",
+              "value": 4.7
+            },
+            {
+              "type": "HP%",
+              "value": 4.1
+            }
+          ]
+        }
+      ],
+      "mora": 4430
+    }
+  },
+  {
+    "_id": "id_95846_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-30",
+    "domain": "Fortaleza Hierrofundido",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 29,
+        "name": "Furina",
+        "element": "Hydro",
+        "level": 83
+      },
+      {
+        "character_id": 23,
+        "name": "Dori",
+        "element": "Electro",
+        "level": 70
+      },
+      {
+        "character_id": 44,
+        "name": "Kirara",
+        "element": "Dendro",
+        "level": 54
+      },
+      {
+        "character_id": 90,
+        "name": "Yaoyao",
+        "element": "Dendro",
+        "level": 69
+      }
+    ],
+    "duration": 270,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Sueño de la Ninfa",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "Geo DMG%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP",
+              "value": 298.8
+            },
+            {
+              "type": "DEF",
+              "value": 18.5
+            },
+            {
+              "type": "DEF%",
+              "value": 7.3
+            }
+          ]
+        },
+        {
+          "set": "Sueño de la Ninfa",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ER%",
+              "value": 6.5
+            },
+            {
+              "type": "ATK",
+              "value": 13.6
+            },
+            {
+              "type": "HP%",
+              "value": 4.1
+            },
+            {
+              "type": "DEF",
+              "value": 16.2
+            }
+          ]
+        },
+        {
+          "set": "Sueño de la Ninfa",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ER%",
+              "value": 5.2
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.1
+            },
+            {
+              "type": "DEF",
+              "value": 23.1
+            }
+          ]
+        },
+        {
+          "set": "Fulgor de Vorukasha",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ER%",
+              "value": 5.8
+            },
+            {
+              "type": "ATK%",
+              "value": 4.1
+            },
+            {
+              "type": "HP%",
+              "value": 4.7
+            }
+          ]
+        }
+      ],
+      "mora": 4332
+    }
+  },
+  {
+    "_id": "id_59280_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-16",
+    "domain": "Urbe de las Cascadas",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 44,
+        "name": "Kirara",
+        "element": "Dendro",
+        "level": 54
+      },
+      {
+        "character_id": 23,
+        "name": "Dori",
+        "element": "Electro",
+        "level": 70
+      },
+      {
+        "character_id": 90,
+        "name": "Yaoyao",
+        "element": "Dendro",
+        "level": 69
+      },
+      {
+        "character_id": 66,
+        "name": "Rosaria",
+        "element": "Cryo",
+        "level": 90
+      }
+    ],
+    "duration": 84,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Murmullo del Bosque Reverberante",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK%",
+              "value": 4.1
+            },
+            {
+              "type": "DEF",
+              "value": 23.1
+            },
+            {
+              "type": "EM",
+              "value": 18.6
+            }
+          ]
+        }
+      ],
+      "mora": 2279
+    }
+  },
+  {
+    "_id": "id_57197_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-15",
+    "domain": "Valle entre Montañas",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 87,
+        "name": "Xinyian",
+        "element": "Pyro",
+        "level": 58
+      },
+      {
+        "character_id": 90,
+        "name": "Yaoyao",
+        "element": "Dendro",
+        "level": 69
+      },
+      {
+        "character_id": 66,
+        "name": "Rosaria",
+        "element": "Cryo",
+        "level": 90
+      },
+      {
+        "character_id": 23,
+        "name": "Dori",
+        "element": "Electro",
+        "level": 70
+      }
+    ],
+    "duration": 213,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Deceso del Cinabrio",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "EM",
+              "value": 18.6
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 6.2
+            },
+            {
+              "type": "HP",
+              "value": 268.9
+            }
+          ]
+        }
+      ],
+      "mora": 2259
+    }
+  },
+  {
+    "_id": "id_94453_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-12",
+    "domain": "Valle entre Montañas",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 13,
+        "name": "Chevreuse",
+        "element": "Pyro",
+        "level": 84
+      },
+      {
+        "character_id": 69,
+        "name": "Sayu",
+        "element": "Anemo",
+        "level": 85
+      },
+      {
+        "character_id": 23,
+        "name": "Dori",
+        "element": "Electro",
+        "level": 70
+      },
+      {
+        "character_id": 66,
+        "name": "Rosaria",
+        "element": "Cryo",
+        "level": 90
+      }
+    ],
+    "duration": 150,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Deceso del Cinabrio",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK",
+              "value": 15.6
+            },
+            {
+              "type": "HP",
+              "value": 268.9
+            },
+            {
+              "type": "ER%",
+              "value": 6.5
+            }
+          ]
+        },
+        {
+          "set": "Eco del Sacrificio",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT DMG%",
+              "value": 6.2
+            },
+            {
+              "type": "DEF",
+              "value": 20.8
+            },
+            {
+              "type": "DEF%",
+              "value": 5.8
+            },
+            {
+              "type": "ATK",
+              "value": 13.6
+            }
+          ]
+        }
+      ],
+      "mora": 2037
+    }
+  },
+  {
+    "_id": "id_63985_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-19",
+    "domain": "Valle de los Recuerdos",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 30,
+        "name": "Gaming",
+        "element": "Pyro",
+        "level": 3
+      },
+      {
+        "character_id": 10,
+        "name": "Candace",
+        "element": "Hydro",
+        "level": 69
+      },
+      {
+        "character_id": 65,
+        "name": "Razor",
+        "element": "Electro",
+        "level": 62
+      },
+      {
+        "character_id": 49,
+        "name": "Lan Yan",
+        "element": "Anemo",
+        "level": 58
+      }
+    ],
+    "duration": 187,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Sombra Verde Esmeralda",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "CRIT Rate%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK%",
+              "value": 5.2
+            },
+            {
+              "type": "DEF",
+              "value": 23.1
+            },
+            {
+              "type": "DEF%",
+              "value": 6.6
+            }
+          ]
+        }
+      ],
+      "mora": 2275
+    }
+  },
+  {
+    "_id": "id_54320_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-12",
+    "domain": "Muelle de Mampostería Abandonado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 29,
+        "name": "Furina",
+        "element": "Hydro",
+        "level": 83
+      },
+      {
+        "character_id": 66,
+        "name": "Rosaria",
+        "element": "Cryo",
+        "level": 90
+      },
+      {
+        "character_id": 69,
+        "name": "Sayu",
+        "element": "Anemo",
+        "level": 85
+      },
+      {
+        "character_id": 90,
+        "name": "Yaoyao",
+        "element": "Dendro",
+        "level": 69
+      }
+    ],
+    "duration": 108,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Juramento de la Noche",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT DMG%",
+              "value": 7.8
+            },
+            {
+              "type": "ER%",
+              "value": 6.5
+            },
+            {
+              "type": "ATK%",
+              "value": 4.7
+            }
+          ]
+        },
+        {
+          "set": "Juramento de la Noche",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP",
+              "value": 239.0
+            },
+            {
+              "type": "DEF",
+              "value": 20.8
+            },
+            {
+              "type": "ATK%",
+              "value": 4.1
+            }
+          ]
+        }
+      ],
+      "mora": 4482
+    }
+  },
+  {
+    "_id": "id_83727_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-19",
+    "domain": "Valle de los Recuerdos",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 87,
+        "name": "Xinyian",
+        "element": "Pyro",
+        "level": 58
+      },
+      {
+        "character_id": 23,
+        "name": "Dori",
+        "element": "Electro",
+        "level": 70
+      },
+      {
+        "character_id": 13,
+        "name": "Chevreuse",
+        "element": "Pyro",
+        "level": 84
+      },
+      {
+        "character_id": 69,
+        "name": "Sayu",
+        "element": "Anemo",
+        "level": 85
+      }
+    ],
+    "duration": 247,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Doncella Amada",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "EM",
+              "value": 16.3
+            },
+            {
+              "type": "DEF",
+              "value": 23.1
+            },
+            {
+              "type": "ER%",
+              "value": 5.8
+            }
+          ]
+        }
+      ],
+      "mora": 2479
+    }
+  },
+  {
+    "_id": "id_70812_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-19",
+    "domain": "Pico de Vindagnyr",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 23,
+        "name": "Dori",
+        "element": "Electro",
+        "level": 70
+      },
+      {
+        "character_id": 44,
+        "name": "Kirara",
+        "element": "Dendro",
+        "level": 54
+      },
+      {
+        "character_id": 87,
+        "name": "Xinyian",
+        "element": "Pyro",
+        "level": 58
+      },
+      {
+        "character_id": 13,
+        "name": "Chevreuse",
+        "element": "Pyro",
+        "level": 84
+      }
+    ],
+    "duration": 72,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Corazón de las Profundidades",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "Hydro DMG%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "EM",
+              "value": 16.3
+            },
+            {
+              "type": "DEF",
+              "value": 20.8
+            },
+            {
+              "type": "ATK%",
+              "value": 4.7
+            }
+          ]
+        },
+        {
+          "set": "Nómada del Invierno",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "EM",
+              "value": 23.3
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.0
+            },
+            {
+              "type": "HP%",
+              "value": 4.7
+            }
+          ]
+        }
+      ],
+      "mora": 2491
+    }
+  },
+  {
+    "_id": "id_91242_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-11",
+    "domain": "Pico de Vindagnyr",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 54,
+        "name": "Mika",
+        "element": "Cryo",
+        "level": 1
+      },
+      {
+        "character_id": 30,
+        "name": "Gaming",
+        "element": "Pyro",
+        "level": 3
+      },
+      {
+        "character_id": 10,
+        "name": "Candace",
+        "element": "Hydro",
+        "level": 69
+      },
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      }
+    ],
+    "duration": 93,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Nómada del Invierno",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT Rate%",
+              "value": 3.9
+            },
+            {
+              "type": "DEF%",
+              "value": 5.8
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.0
+            }
+          ]
+        },
+        {
+          "set": "Nómada del Invierno",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 20.8
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.0
+            },
+            {
+              "type": "DEF%",
+              "value": 6.6
+            }
+          ]
+        }
+      ],
+      "mora": 4912
+    }
+  },
+  {
+    "_id": "id_32855_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-04-02",
+    "domain": "Teatro Apagado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 44,
+        "name": "Kirara",
+        "element": "Dendro",
+        "level": 54
+      },
+      {
+        "character_id": 66,
+        "name": "Rosaria",
+        "element": "Cryo",
+        "level": 90
+      },
+      {
+        "character_id": 69,
+        "name": "Sayu",
+        "element": "Anemo",
+        "level": 85
+      },
+      {
+        "character_id": 29,
+        "name": "Furina",
+        "element": "Hydro",
+        "level": 83
+      }
+    ],
+    "duration": 171,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Fragmento de la Armonía Fantasiosa",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 7.3
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.5
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 6.2
+            }
+          ]
+        }
+      ],
+      "mora": 2122
+    }
+  },
+  {
+    "_id": "id_99337_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-08",
+    "domain": "Jardín Estival",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 29,
+        "name": "Furina",
+        "element": "Hydro",
+        "level": 83
+      },
+      {
+        "character_id": 44,
+        "name": "Kirara",
+        "element": "Dendro",
+        "level": 54
+      },
+      {
+        "character_id": 13,
+        "name": "Chevreuse",
+        "element": "Pyro",
+        "level": 84
+      },
+      {
+        "character_id": 87,
+        "name": "Xinyian",
+        "element": "Pyro",
+        "level": 58
+      }
+    ],
+    "duration": 270,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Domador de Truenos",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP",
+              "value": 298.8
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.5
+            }
+          ]
+        },
+        {
+          "set": "Furia del Trueno",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "CRIT Rate%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ER%",
+              "value": 6.5
+            },
+            {
+              "type": "HP%",
+              "value": 5.8
+            },
+            {
+              "type": "ATK%",
+              "value": 5.2
+            }
+          ]
+        }
+      ],
+      "mora": 2371
+    }
+  },
+  {
+    "_id": "id_87672_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-17",
+    "domain": "Aureópoli",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 23,
+        "name": "Dori",
+        "element": "Electro",
+        "level": 70
+      },
+      {
+        "character_id": 66,
+        "name": "Rosaria",
+        "element": "Cryo",
+        "level": 90
+      },
+      {
+        "character_id": 29,
+        "name": "Furina",
+        "element": "Hydro",
+        "level": 83
+      },
+      {
+        "character_id": 90,
+        "name": "Yaoyao",
+        "element": "Dendro",
+        "level": 69
+      }
+    ],
+    "duration": 74,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Épica del Pabellón del Desierto",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT Rate%",
+              "value": 2.7
+            },
+            {
+              "type": "DEF%",
+              "value": 5.8
+            },
+            {
+              "type": "HP%",
+              "value": 4.1
+            }
+          ]
+        },
+        {
+          "set": "Épica del Pabellón del Desierto",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT Rate%",
+              "value": 3.5
+            },
+            {
+              "type": "ATK%",
+              "value": 4.7
+            },
+            {
+              "type": "ATK",
+              "value": 17.5
+            }
+          ]
+        },
+        {
+          "set": "Flor Olvidada del Paraíso",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 6.6
+            },
+            {
+              "type": "HP",
+              "value": 298.8
+            },
+            {
+              "type": "EM",
+              "value": 18.6
+            }
+          ]
+        }
+      ],
+      "mora": 4298
+    }
+  },
+  {
+    "_id": "id_21549_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-03",
+    "domain": "Terminación del Pecado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 17,
+        "name": "Clorinde",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 82,
+        "name": "Xiangling",
+        "element": "Pyro",
+        "level": 64
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 70
+      },
+      {
+        "character_id": 38,
+        "name": "Kaeya",
+        "element": "Cryo",
+        "level": 73
+      }
+    ],
+    "duration": 97,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Cazador Fantasmal",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 5.8
+            },
+            {
+              "type": "HP",
+              "value": 298.8
+            },
+            {
+              "type": "ER%",
+              "value": 5.2
+            },
+            {
+              "type": "DEF",
+              "value": 16.2
+            }
+          ]
+        }
+      ],
+      "mora": 2051
+    }
+  },
+  {
+    "_id": "id_73635_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-25",
+    "domain": "Fortaleza Hierrofundido",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 70
+      },
+      {
+        "character_id": 17,
+        "name": "Clorinde",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 72
+      }
+    ],
+    "duration": 208,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Sueño de la Ninfa",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            },
+            {
+              "type": "DEF%",
+              "value": 6.6
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.9
+            }
+          ]
+        },
+        {
+          "set": "Fulgor de Vorukasha",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "Bono Curación%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 5.1
+            },
+            {
+              "type": "EM",
+              "value": 23.3
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.1
+            }
+          ]
+        }
+      ],
+      "mora": 4850
+    }
+  },
+  {
+    "_id": "id_82450_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-22",
+    "domain": "Urbe de las Cascadas",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 70
+      },
+      {
+        "character_id": 64,
+        "name": "Qiqi",
+        "element": "Cryo",
+        "level": 29
+      },
+      {
+        "character_id": 18,
+        "name": "Collei",
+        "element": "Dendro",
+        "level": 80
+      },
+      {
+        "character_id": 38,
+        "name": "Kaeya",
+        "element": "Cryo",
+        "level": 73
+      }
+    ],
+    "duration": 217,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Son de Antaño",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 18.5
+            },
+            {
+              "type": "HP%",
+              "value": 4.7
+            },
+            {
+              "type": "ATK%",
+              "value": 4.7
+            },
+            {
+              "type": "ATK",
+              "value": 13.6
+            }
+          ]
+        },
+        {
+          "set": "Son de Antaño",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "Bono Curación%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 16.2
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 2.7
+            },
+            {
+              "type": "ATK",
+              "value": 17.5
+            }
+          ]
+        }
+      ],
+      "mora": 4998
+    }
+  },
+  {
+    "_id": "id_50036_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-26",
+    "domain": "Teatro Apagado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 72
+      },
+      {
+        "character_id": 18,
+        "name": "Collei",
+        "element": "Dendro",
+        "level": 80
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 70
+      },
+      {
+        "character_id": 17,
+        "name": "Clorinde",
+        "element": "Electro",
+        "level": 60
+      }
+    ],
+    "duration": 199,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Fragmento de la Armonía Fantasiosa",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT Rate%",
+              "value": 3.5
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            },
+            {
+              "type": "HP%",
+              "value": 4.1
+            },
+            {
+              "type": "ATK%",
+              "value": 4.7
+            }
+          ]
+        }
+      ],
+      "mora": 2261
+    }
+  },
+  {
+    "_id": "id_96227_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-29",
+    "domain": "Valle de los Recuerdos",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 72
+      },
+      {
+        "character_id": 18,
+        "name": "Collei",
+        "element": "Dendro",
+        "level": 80
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      },
+      {
+        "character_id": 38,
+        "name": "Kaeya",
+        "element": "Cryo",
+        "level": 73
+      }
+    ],
+    "duration": 229,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Doncella Amada",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF%",
+              "value": 5.1
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.8
+            },
+            {
+              "type": "DEF",
+              "value": 16.2
+            }
+          ]
+        }
+      ],
+      "mora": 2299
+    }
+  },
+  {
+    "_id": "id_45921_1747848942",
+    "player_id": "id_76359_1747848942",
+    "date": "2025-03-12",
+    "domain": "Estupa Pratyekabuddha",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 72
+      },
+      {
+        "character_id": 82,
+        "name": "Xiangling",
+        "element": "Pyro",
+        "level": 64
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 64
+      },
+      {
+        "character_id": 64,
+        "name": "Qiqi",
+        "element": "Cryo",
+        "level": 29
+      }
+    ],
+    "duration": 168,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Sueños Áureos",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK%",
+              "value": 4.7
+            },
+            {
+              "type": "DEF",
+              "value": 16.2
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            }
+          ]
+        }
+      ],
+      "mora": 2028
+    }
+  },
+  {
+    "_id": "id_94009_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-30",
+    "domain": "Terminación del Pecado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 34,
+        "name": "Iansan",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 85,
+        "name": "Xilonen",
+        "element": "Geo",
+        "level": 20
+      },
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 21
+      }
+    ],
+    "duration": 272,
+    "result": "Derrota"
+  },
+  {
+    "_id": "id_74787_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-06",
+    "domain": "Santuario de los Espíritus Iridiscentes",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 52,
+        "name": "Lyney",
+        "element": "Pyro",
+        "level": 55
+      },
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 21
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 54
+      }
+    ],
+    "duration": 153,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Códice de Obsidiana",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "Pyro DMG%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 23.1
+            },
+            {
+              "type": "DEF%",
+              "value": 5.8
+            },
+            {
+              "type": "HP",
+              "value": 268.9
+            }
+          ]
+        },
+        {
+          "set": "Pergamino del Héroe de la Ciudad de las Cenizas",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ER%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP",
+              "value": 268.9
+            },
+            {
+              "type": "ATK",
+              "value": 19.4
+            },
+            {
+              "type": "ATK%",
+              "value": 4.1
+            },
+            {
+              "type": "EM",
+              "value": 18.6
+            }
+          ]
+        }
+      ],
+      "mora": 4736
+    }
+  },
+  {
+    "_id": "id_10100_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-13",
+    "domain": "Estanque Claro y Caverna de la Montaña",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 54
+      },
+      {
+        "character_id": 34,
+        "name": "Iansan",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "element": "Geo",
+        "level": 41
+      },
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      }
+    ],
+    "duration": 260,
+    "result": "Derrota"
+  },
+  {
+    "_id": "id_58443_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-04-02",
+    "domain": "Teatro Apagado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 9,
+        "name": "Barbara",
+        "element": "Hydro",
+        "level": 57
+      },
+      {
+        "character_id": 85,
+        "name": "Xilonen",
+        "element": "Geo",
+        "level": 20
+      },
+      {
+        "character_id": 34,
+        "name": "Iansan",
+        "element": "Electro",
+        "level": 60
+      },
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      }
+    ],
+    "duration": 158,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Fragmento de la Armonía Fantasiosa",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT Rate%",
+              "value": 3.1
+            },
+            {
+              "type": "HP%",
+              "value": 4.1
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 5.4
+            }
+          ]
+        }
+      ],
+      "mora": 2051
+    }
+  },
+  {
+    "_id": "id_49405_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-03",
+    "domain": "Dominio de Guyun",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 52,
+        "name": "Lyney",
+        "element": "Pyro",
+        "level": 55
+      },
+      {
+        "character_id": 9,
+        "name": "Barbara",
+        "element": "Hydro",
+        "level": 57
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "element": "Anemo",
+        "level": 21
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 54
+      }
+    ],
+    "duration": 91,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Petra Arcaica",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 5.2
+            },
+            {
+              "type": "ATK%",
+              "value": 4.7
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.1
+            },
+            {
+              "type": "EM",
+              "value": 18.6
+            }
+          ]
+        }
+      ],
+      "mora": 2438
+    }
+  },
+  {
+    "_id": "id_49801_1747848942",
+    "player_id": "id_75798_1747848942",
+    "date": "2025-03-07",
+    "domain": "Estupa Pratyekabuddha",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "element": "Anemo",
+        "level": 54
+      },
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      },
+      {
+        "character_id": 9,
+        "name": "Barbara",
+        "element": "Hydro",
+        "level": 57
+      },
+      {
+        "character_id": 52,
+        "name": "Lyney",
+        "element": "Pyro",
+        "level": 55
+      }
+    ],
+    "duration": 120,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Sueños Áureos",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP%",
+              "value": 4.1
+            },
+            {
+              "type": "ER%",
+              "value": 5.2
+            },
+            {
+              "type": "DEF",
+              "value": 18.5
+            }
+          ]
+        },
+        {
+          "set": "Sueños Áureos",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "ATK%",
+              "value": 5.8
+            },
+            {
+              "type": "ER%",
+              "value": 6.5
+            },
+            {
+              "type": "ATK",
+              "value": 19.4
+            }
+          ]
+        }
+      ],
+      "mora": 4384
+    }
+  },
+  {
+    "_id": "id_64059_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-21",
+    "domain": "Pico de Vindagnyr",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      },
+      {
+        "character_id": 22,
+        "name": "Diona",
+        "element": "Cryo",
+        "level": 51
+      },
+      {
+        "character_id": 18,
+        "name": "Collei",
+        "element": "Dendro",
+        "level": 51
+      },
+      {
+        "character_id": 86,
+        "name": "Xinqiu",
+        "element": "Hydro",
+        "level": 49
+      }
+    ],
+    "duration": 285,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Nómada del Invierno",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "EM",
+              "value": 21.0
+            },
+            {
+              "type": "HP%",
+              "value": 4.1
+            },
+            {
+              "type": "DEF",
+              "value": 18.5
+            }
+          ]
+        },
+        {
+          "set": "Corazón de las Profundidades",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "DEF",
+              "value": 23.1
+            },
+            {
+              "type": "HP%",
+              "value": 5.8
+            },
+            {
+              "type": "CRIT Rate%",
+              "value": 3.5
+            }
+          ]
+        },
+        {
+          "set": "Corazón de las Profundidades",
+          "type": "Pluma",
+          "rarity": 5,
+          "main_stat": {
+            "type": "ATK",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "HP",
+              "value": 209.1
+            },
+            {
+              "type": "ER%",
+              "value": 5.8
+            },
+            {
+              "type": "EM",
+              "value": 23.3
+            }
+          ]
+        },
+        {
+          "set": "Corazón de las Profundidades",
+          "type": "Corona",
+          "rarity": 5,
+          "main_stat": {
+            "type": "DEF%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "EM",
+              "value": 16.3
+            },
+            {
+              "type": "ATK",
+              "value": 15.6
+            },
+            {
+              "type": "HP",
+              "value": 268.9
+            },
+            {
+              "type": "HP%",
+              "value": 5.2
+            }
+          ]
+        }
+      ],
+      "mora": 4270
+    }
+  },
+  {
+    "_id": "id_19033_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-31",
+    "domain": "Dominio de Guyun",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "element": "Electro",
+        "level": 28
+      },
+      {
+        "character_id": 86,
+        "name": "Xinqiu",
+        "element": "Hydro",
+        "level": 49
+      },
+      {
+        "character_id": 89,
+        "name": "Yanfei",
+        "element": "Pyro",
+        "level": 1
+      },
+      {
+        "character_id": 49,
+        "name": "Lan Yan",
+        "element": "Anemo",
+        "level": 58
+      }
+    ],
+    "duration": 88,
+    "result": "Victoria",
+    "resin_spent": 20,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Retroceso del Meteorito",
+          "type": "Reloj",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "EM",
+              "value": 18.6
+            },
+            {
+              "type": "DEF",
+              "value": 20.8
+            },
+            {
+              "type": "ATK",
+              "value": 19.4
+            }
+          ]
+        }
+      ],
+      "mora": 2096
+    }
+  },
+  {
+    "_id": "id_64102_1747848942",
+    "player_id": "id_68770_1747848942",
+    "date": "2025-03-15",
+    "domain": "Teatro Apagado",
+    "type": "Artefactos",
+    "team": [
+      {
+        "character_id": 66,
+        "name": "Rosaria",
+        "element": "Cryo",
+        "level": 90
+      },
+      {
+        "character_id": 69,
+        "name": "Sayu",
+        "element": "Anemo",
+        "level": 85
+      },
+      {
+        "character_id": 29,
+        "name": "Furina",
+        "element": "Hydro",
+        "level": 83
+      },
+      {
+        "character_id": 44,
+        "name": "Kirara",
+        "element": "Dendro",
+        "level": 54
+      }
+    ],
+    "duration": 135,
+    "result": "Victoria",
+    "resin_spent": 40,
+    "rewards": {
+      "artifacts": [
+        {
+          "set": "Fragmento de la Armonía Fantasiosa",
+          "type": "Cáliz",
+          "rarity": 5,
+          "main_stat": {
+            "type": "Cryo DMG%",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "CRIT Rate%",
+              "value": 3.1
+            },
+            {
+              "type": "ATK%",
+              "value": 5.8
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 7.8
+            }
+          ]
+        },
+        {
+          "set": "Ensoñación Inacabada",
+          "type": "Flor",
+          "rarity": 5,
+          "main_stat": {
+            "type": "HP",
+            "value": 0
+          },
+          "sub_stats": [
+            {
+              "type": "EM",
+              "value": 23.3
+            },
+            {
+              "type": "CRIT DMG%",
+              "value": 6.2
+            },
+            {
+              "type": "ATK",
+              "value": 17.5
+            }
+          ]
+        }
+      ],
+      "mora": 4858
+    }
+  }
+]

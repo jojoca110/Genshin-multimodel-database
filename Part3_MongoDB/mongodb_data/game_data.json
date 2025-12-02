@@ -1,0 +1,5916 @@
+[
+  {
+    "_id": "id_31815_1747848942",
+    "type": "character",
+    "id": 1,
+    "name": "Albedo",
+    "title": "Character of Mondstadt",
+    "element": "Geo",
+    "weapon_type": "Mandoble",
+    "rarity": 5,
+    "region": "Mondstadt",
+    "release_date": "2024-12-17T19:35:42.664696",
+    "skills": {
+      "normal": "Tecnica de espada de Favonius- Abor",
+      "elemental": "Abiogénesis: Isotoma solar",
+      "definitiva": "Creacion: Marea tectonica"
+    },
+    "ascension_materials": [
+      "Geo Jewel",
+      "Mondstadt Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Fang of the Mountain King",
+        "artifacts": [
+          "Sueño de la Ninfa"
+        ],
+        "main_stats": {
+          "sands": "HP%",
+          "goblet": "Geo DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_59003_1747848942",
+    "type": "character",
+    "id": 2,
+    "name": "Alhacen",
+    "title": "Character of Sumeru",
+    "element": "Dendro",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "region": "Sumeru",
+    "release_date": "2024-04-26T19:35:42.664696",
+    "skills": {
+      "normal": "Metodo abductivo",
+      "elemental": "Universalidad: Emulacion teoretica",
+      "definitiva": "Enajenacion: Contriccion fenomenologica"
+    },
+    "ascension_materials": [
+      "Dendro Jewel",
+      "Sumeru Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Absolution",
+        "artifacts": [
+          "Tenacidad de la Geormada"
+        ],
+        "main_stats": {
+          "sands": "HP%",
+          "goblet": "Dendro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_45914_1747848942",
+    "type": "character",
+    "id": 3,
+    "name": "Amber",
+    "title": "Character of Mondstadt",
+    "element": "Pyro",
+    "weapon_type": "Arco",
+    "rarity": 4,
+    "region": "Mondstadt",
+    "release_date": "2024-07-25T19:35:42.664696",
+    "skills": {
+      "normal": "As de la arqueria",
+      "elemental": "Marioneta explosiva",
+      "definitiva": "Lluvia ardiente"
+    },
+    "ascension_materials": [
+      "Pyro Jewel",
+      "Mondstadt Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Silvershower Heartstrings",
+        "artifacts": [
+          "Llamas Albinas"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Pyro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_84796_1747848942",
+    "type": "character",
+    "id": 4,
+    "name": "Arataki Itto",
+    "title": "Character of Inazuma",
+    "element": "Geo",
+    "weapon_type": "Mandoble",
+    "rarity": 5,
+    "region": "Inazuma",
+    "release_date": "2024-03-19T19:35:42.664696",
+    "skills": {
+      "normal": "Heroe del combate",
+      "elemental": "Exterminio del mal: ¡Embestida taurina!",
+      "definitiva": "Rey oni maligno: ¡Itto contra todos!"
+    },
+    "ascension_materials": [
+      "Geo Jewel",
+      "Inazuma Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "The Unforged",
+        "artifacts": [
+          "Tenacidad de la Geormada"
+        ],
+        "main_stats": {
+          "sands": "HP%",
+          "goblet": "Geo DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_41108_1747848942",
+    "type": "character",
+    "id": 5,
+    "name": "Arlecchino",
+    "title": "Character of Snezhnaya",
+    "element": "Pyro",
+    "weapon_type": "Lanza",
+    "rarity": 5,
+    "region": "Snezhnaya",
+    "release_date": "2023-10-11T19:35:42.664696",
+    "skills": {
+      "normal": "Invitacion a una decapitacion",
+      "elemental": "Que todo sea cenizas",
+      "definitiva": "Ascenso lunaciago"
+    },
+    "ascension_materials": [
+      "Pyro Jewel",
+      "Snezhnaya Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Lumidouce Elegy",
+        "artifacts": [
+          "Flor Olvidada del Paraíso"
+        ],
+        "main_stats": {
+          "sands": "HP%",
+          "goblet": "Pyro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_39521_1747848942",
+    "type": "character",
+    "id": 6,
+    "name": "Baizhu",
+    "title": "Character of Liyue",
+    "element": "Dendro",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "region": "Liyue",
+    "release_date": "2024-10-12T19:35:42.664696",
+    "skills": {
+      "normal": "Acupuntura clasica",
+      "elemental": "Diagnostico universal",
+      "definitiva": "Sanacion holisitca"
+    },
+    "ascension_materials": [
+      "Dendro Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Kagura's Verity",
+        "artifacts": [
+          "Caballería Sanguinaria"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Dendro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_54541_1747848942",
+    "type": "character",
+    "id": 7,
+    "name": "Beidou",
+    "title": "Character of Liyue",
+    "element": "Electro",
+    "weapon_type": "Mandoble",
+    "rarity": 4,
+    "region": "Liyue",
+    "release_date": "2024-04-16T19:35:42.664696",
+    "skills": {
+      "normal": "Conquista del oceano",
+      "elemental": "Invocadora de mareas",
+      "definitiva": "Quebrantatormentas"
+    },
+    "ascension_materials": [
+      "Electro Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "The Unforged",
+        "artifacts": [
+          "Virtuoso Corredor de Lava"
+        ],
+        "main_stats": {
+          "sands": "HP%",
+          "goblet": "Electro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_88964_1747848942",
+    "type": "character",
+    "id": 8,
+    "name": "Bennet",
+    "title": "Character of Mondstadt",
+    "element": "Pyro",
+    "weapon_type": "Espada",
+    "rarity": 4,
+    "region": "Mondstadt",
+    "release_date": "2025-02-23T19:35:42.664696",
+    "ascension_materials": [
+      "Pyro Jewel",
+      "Mondstadt Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Primordial Jade Cutter",
+        "artifacts": [
+          "Códice de Obsidiana"
+        ],
+        "main_stats": {
+          "sands": "HP%",
+          "goblet": "Pyro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_30552_1747848942",
+    "type": "character",
+    "id": 9,
+    "name": "Barbara",
+    "title": "Character of Mondstadt",
+    "element": "Hydro",
+    "weapon_type": "Catalizador",
+    "rarity": 4,
+    "region": "Mondstadt",
+    "release_date": "2023-05-27T19:35:42.664696",
+    "skills": {
+      "normal": "Murmullo del agua",
+      "elemental": "Que empiece el concierto",
+      "definitiva": "Milagro brillante"
+    },
+    "ascension_materials": [
+      "Hydro Jewel",
+      "Mondstadt Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Everlasting Moonglow",
+        "artifacts": [
+          "Retroceso del Meteorito"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Hydro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_17214_1747848942",
+    "type": "character",
+    "id": 10,
+    "name": "Candace",
+    "title": "Character of Sumeru",
+    "element": "Hydro",
+    "weapon_type": "Lanza",
+    "rarity": 4,
+    "region": "Sumeru",
+    "release_date": "2024-03-12T19:35:42.664696",
+    "skills": {
+      "normal": "Lanza radiante- En guardia",
+      "elemental": "Rito sagrado: Garza guardiana",
+      "definitiva": "Rito sagrado: marea de aguzanieves"
+    },
+    "ascension_materials": [
+      "Hydro Jewel",
+      "Sumeru Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Staff of Homa",
+        "artifacts": [
+          "Recuerdos del Bosque"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Hydro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_60831_1747848942",
+    "type": "character",
+    "id": 11,
+    "name": "Charlotte",
+    "title": "Character of Fontaine",
+    "element": "Cryo",
+    "weapon_type": "Catalizador",
+    "rarity": 4,
+    "region": "Fontaine",
+    "release_date": "2024-05-04T19:35:42.664696",
+    "skills": {
+      "normal": "Criografia",
+      "elemental": "Enfoque: Composicion gelida",
+      "definitiva": "Encuadre: Corroboracion integral"
+    },
+    "ascension_materials": [
+      "Cryo Jewel",
+      "Fontaine Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Tome of Eternal Flow",
+        "artifacts": [
+          "Retroceso del Meteorito"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Cryo DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_37495_1747848942",
+    "type": "character",
+    "id": 12,
+    "name": "Chasca",
+    "title": "Character of Natlan",
+    "element": "Anemo",
+    "weapon_type": "Arco",
+    "rarity": 5,
+    "region": "Natlan",
+    "release_date": "2024-12-03T19:35:42.664696",
+    "skills": {
+      "normal": "Corriente plumifera",
+      "elemental": "Riendas persiguesombras",
+      "definitiva": "Asalto espectral"
+    },
+    "ascension_materials": [
+      "Anemo Jewel",
+      "Natlan Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Amo's Bow",
+        "artifacts": [
+          "Cáscara de Sueños Opulentos"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Anemo DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_20888_1747848942",
+    "type": "character",
+    "id": 13,
+    "name": "Chevreuse",
+    "title": "Character of Fontaine",
+    "element": "Pyro",
+    "weapon_type": "Lanza",
+    "rarity": 4,
+    "region": "Fontaine",
+    "release_date": "2024-08-30T19:35:42.664696",
+    "skills": {
+      "normal": "Bayoneta de vanguardia (modificada)",
+      "elemental": "Fuego rapido de proximidad e intercepcion",
+      "definitiva": "Bombardeo radial"
+    },
+    "ascension_materials": [
+      "Pyro Jewel",
+      "Fontaine Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Staff of Homa",
+        "artifacts": [
+          "Bruja Carmesí en Llamas"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Pyro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_57970_1747848942",
+    "type": "character",
+    "id": 14,
+    "name": "Chiori",
+    "title": "Character of Inazuma",
+    "element": "Geo",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "region": "Inazuma",
+    "release_date": "2024-02-25T19:35:42.664696",
+    "skills": {
+      "normal": "Tecnica tejecorazones",
+      "elemental": "Caricia de mangas",
+      "definitiva": "Filos gemelos: Desenvaine aligero"
+    },
+    "ascension_materials": [
+      "Geo Jewel",
+      "Inazuma Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Summit Shaper",
+        "artifacts": [
+          "Perla Oceánica"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Geo DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_71942_1747848942",
+    "type": "character",
+    "id": 15,
+    "name": "Chongyun",
+    "title": "Character of Liyue",
+    "element": "Cryo",
+    "weapon_type": "Mandoble",
+    "rarity": 4,
+    "region": "Liyue",
+    "release_date": "2024-05-20T19:35:42.664696",
+    "skills": {
+      "normal": "Desgracia de los demonios",
+      "elemental": "Filo espiritual: Estratos de escarcha Chonghua",
+      "definitiva": "Filo espiritual: Estrella cortanubes"
+    },
+    "ascension_materials": [
+      "Cryo Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "The Unforged",
+        "artifacts": [
+          "Murmullo del Bosque Reverberante"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Cryo DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_93815_1747848942",
+    "type": "character",
+    "id": 16,
+    "name": "Citlali",
+    "title": "Character of Natlan",
+    "element": "Cryo",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "region": "Natlan",
+    "release_date": "2025-01-21T19:35:42.664696",
+    "skills": {
+      "normal": "Espiritismo atrapasombras",
+      "elemental": "Estrella negra albaescarcha",
+      "definitiva": "Edicto multiastral"
+    },
+    "ascension_materials": [
+      "Cryo Jewel",
+      "Natlan Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Vivid Notions",
+        "artifacts": [
+          "Murmullo del Bosque Reverberante"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Cryo DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_26296_1747848942",
+    "type": "character",
+    "id": 17,
+    "name": "Clorinde",
+    "title": "Character of Fontaine",
+    "element": "Electro",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "region": "Fontaine",
+    "release_date": "2023-09-16T19:35:42.664696",
+    "skills": {
+      "normal": "Credo fantasmal",
+      "elemental": "Caza noctambula",
+      "definitiva": "Destello final"
+    },
+    "ascension_materials": [
+      "Electro Jewel",
+      "Fontaine Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Haran Geppaku Futsu",
+        "artifacts": [
+          "Retroceso del Meteorito"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Electro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_51715_1747848942",
+    "type": "character",
+    "id": 18,
+    "name": "Collei",
+    "title": "Character of Sumeru",
+    "element": "Dendro",
+    "weapon_type": "Arco",
+    "rarity": 4,
+    "region": "Sumeru",
+    "release_date": "2025-03-02T19:35:42.664696",
+    "skills": {
+      "normal": "Elogio de la arqueria",
+      "elemental": "Caricia de las flores",
+      "definitiva": "Secreto miauravilloso"
+    },
+    "ascension_materials": [
+      "Dendro Jewel",
+      "Sumeru Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Elegy for the End",
+        "artifacts": [
+          "Domador de Truenos"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Dendro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_96648_1747848942",
+    "type": "character",
+    "id": 19,
+    "name": "Cyno",
+    "title": "Character of Sumeru",
+    "element": "Electro",
+    "weapon_type": "Lanza",
+    "rarity": 5,
+    "region": "Sumeru",
+    "release_date": "2024-06-07T19:35:42.664696",
+    "skills": {
+      "normal": "Lanza de la invocacion",
+      "elemental": "Rito secreto: Guia de las almas abismales",
+      "definitiva": "Rito sagrado: Celeridad lupina"
+    },
+    "ascension_materials": [
+      "Electro Jewel",
+      "Sumeru Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Staff of the Scarlet Sands",
+        "artifacts": [
+          "Épica del Pabellón del Desierto"
+        ],
+        "main_stats": {
+          "sands": "HP%",
+          "goblet": "Electro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_11826_1747848942",
+    "type": "character",
+    "id": 20,
+    "name": "Dehya",
+    "title": "Character of Sumeru",
+    "element": "Pyro",
+    "weapon_type": "Mandoble",
+    "rarity": 5,
+    "region": "Sumeru",
+    "release_date": "2024-07-16T19:35:42.664696",
+    "skills": {
+      "normal": "Sacudida aurea",
+      "elemental": "Fundicion infernal",
+      "definitiva": "Dentellada ignivoma de la Leona"
+    },
+    "ascension_materials": [
+      "Pyro Jewel",
+      "Sumeru Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Wolf's Gravestone",
+        "artifacts": [
+          "Ensoñación Inacabada"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Pyro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_92288_1747848942",
+    "type": "character",
+    "id": 21,
+    "name": "Diluc",
+    "title": "Character of Mondstadt",
+    "element": "Pyro",
+    "weapon_type": "Mandoble",
+    "rarity": 5,
+    "region": "Mondstadt",
+    "release_date": "2024-08-19T19:35:42.664696",
+    "skills": {
+      "normal": "Espada templada",
+      "elemental": "Filo ardiente",
+      "definitiva": "Amanecer"
+    },
+    "ascension_materials": [
+      "Pyro Jewel",
+      "Mondstadt Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Wolf's Gravestone",
+        "artifacts": [
+          "Virtuoso Corredor de Lava"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Pyro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_89819_1747848942",
+    "type": "character",
+    "id": 22,
+    "name": "Diona",
+    "title": "Character of Mondstadt",
+    "element": "Cryo",
+    "weapon_type": "Arco",
+    "rarity": 4,
+    "region": "Mondstadt",
+    "release_date": "2024-01-01T19:35:42.664696",
+    "skills": {
+      "normal": "Punteria de cazador",
+      "elemental": "zarpazo helado",
+      "definitiva": "Coctel asesino"
+    },
+    "ascension_materials": [
+      "Cryo Jewel",
+      "Mondstadt Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Amo's Bow",
+        "artifacts": [
+          "Fulgor de Vurukasha"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Cryo DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_69135_1747848942",
+    "type": "character",
+    "id": 23,
+    "name": "Dori",
+    "title": "Character of Sumeru",
+    "element": "Electro",
+    "weapon_type": "Mandoble",
+    "rarity": 4,
+    "region": "Sumeru",
+    "release_date": "2023-11-20T19:35:42.664696",
+    "skills": {
+      "normal": "Danza de espadas fantasticas (modificada)",
+      "elemental": "Lampara magica: Cañonazo apaciguador",
+      "definitiva": "Meticulosidad de Alcazarzaray"
+    },
+    "ascension_materials": [
+      "Electro Jewel",
+      "Sumeru Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Skyward Pride",
+        "artifacts": [
+          "Ritual Antiguo de la Nobleza"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Electro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_80321_1747848942",
+    "type": "character",
+    "id": 24,
+    "name": "Emilie",
+    "title": "Character of Fontaine",
+    "element": "Dendro",
+    "weapon_type": "Lanza",
+    "rarity": 5,
+    "region": "Fontaine",
+    "release_date": "2023-06-25T19:35:42.664696",
+    "skills": {
+      "normal": "Lanza fantasmal (modificada)",
+      "elemental": "Coleccion de fragancias",
+      "definitiva": "Representacion perfumada"
+    },
+    "ascension_materials": [
+      "Dendro Jewel",
+      "Fontaine Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Lumidouce Elegy",
+        "artifacts": [
+          "Emblema de Destino"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Dendro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_22586_1747848942",
+    "type": "character",
+    "id": 25,
+    "name": "Eula",
+    "title": "Character of Mondstadt",
+    "element": "Cryo",
+    "weapon_type": "Mandoble",
+    "rarity": 5,
+    "region": "Mondstadt",
+    "release_date": "2024-05-12T19:35:42.664696",
+    "skills": {
+      "normal": "Tecnica de espada de Favonius- Nobleza",
+      "elemental": "Vortice helado",
+      "definitiva": "Fulgor glacial"
+    },
+    "ascension_materials": [
+      "Cryo Jewel",
+      "Mondstadt Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Fang of the Mountain King",
+        "artifacts": [
+          "Son de Antaño"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Cryo DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_62906_1747848942",
+    "type": "character",
+    "id": 26,
+    "name": "Faruzan",
+    "title": "Character of Sumeru",
+    "element": "Anemo",
+    "weapon_type": "Arco",
+    "rarity": 4,
+    "region": "Sumeru",
+    "release_date": "2023-10-29T19:35:42.664696",
+    "skills": {
+      "normal": "Disparo parto",
+      "elemental": "Cielo ventosao del Nasamjñin",
+      "definitiva": "Camino del ascenso"
+    },
+    "ascension_materials": [
+      "Anemo Jewel",
+      "Sumeru Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Silvershower Heartstrings",
+        "artifacts": [
+          "Domador de Truenos"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Anemo DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_73509_1747848942",
+    "type": "character",
+    "id": 27,
+    "name": "Fishl",
+    "title": "Character of Mondstadt",
+    "element": "Electro",
+    "weapon_type": "Arco",
+    "rarity": 4,
+    "region": "Mondstadt",
+    "release_date": "2025-03-27T19:35:42.664696",
+    "skills": {
+      "normal": "Flechas del juicio",
+      "elemental": "Vigia de la noche",
+      "definitiva": "Ilusion nocturna"
+    },
+    "ascension_materials": [
+      "Electro Jewel",
+      "Mondstadt Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Polar Star",
+        "artifacts": [
+          "Domador de Truenos"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Electro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_80799_1747848942",
+    "type": "character",
+    "id": 28,
+    "name": "Freminet",
+    "title": "Character of Fontaine",
+    "element": "Cryo",
+    "weapon_type": "Mandoble",
+    "rarity": 4,
+    "region": "Fontaine",
+    "release_date": "2025-02-23T19:35:42.664696",
+    "skills": {
+      "normal": "Espada vortiginosa",
+      "elemental": "Criopresurizacion",
+      "definitiva": "Emboscada cazasombras"
+    },
+    "ascension_materials": [
+      "Cryo Jewel",
+      "Fontaine Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Fang of the Mountain King",
+        "artifacts": [
+          "Nómada del Invierno"
+        ],
+        "main_stats": {
+          "sands": "HP%",
+          "goblet": "Cryo DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_89161_1747848942",
+    "type": "character",
+    "id": 29,
+    "name": "Furina",
+    "title": "Character of Fontaine",
+    "element": "Hydro",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "region": "Fontaine",
+    "release_date": "2023-10-04T19:35:42.664696",
+    "skills": {
+      "normal": "Convite de la solista",
+      "elemental": "Salon Solitaire",
+      "definitiva": "¡Que el mundo entero festeje!"
+    },
+    "ascension_materials": [
+      "Hydro Jewel",
+      "Fontaine Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Summit Shaper",
+        "artifacts": [
+          "Doncella Amada"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Hydro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_39299_1747848942",
+    "type": "character",
+    "id": 30,
+    "name": "Gaming",
+    "title": "Character of Liyue",
+    "element": "Pyro",
+    "weapon_type": "Mandoble",
+    "rarity": 4,
+    "region": "Liyue",
+    "release_date": "2024-08-18T19:35:42.664696",
+    "skills": {
+      "normal": "Zarpazo estelar",
+      "elemental": "Ascension bestial",
+      "definitiva": "Pirodanza del suanni"
+    },
+    "ascension_materials": [
+      "Pyro Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Wolf's Gravestone",
+        "artifacts": [
+          "Fulgor de Vurukasha"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Pyro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_25361_1747848942",
+    "type": "character",
+    "id": 31,
+    "name": "Ganyu",
+    "title": "Character of Liyue",
+    "element": "Cryo",
+    "weapon_type": "Arco",
+    "rarity": 5,
+    "region": "Liyue",
+    "release_date": "2024-10-01T19:35:42.664696",
+    "skills": {
+      "normal": "Tecnica del tiro Liutian",
+      "elemental": "Senda de Chilin",
+      "definitiva": "Diluvio celestial"
+    },
+    "ascension_materials": [
+      "Cryo Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Amo's Bow",
+        "artifacts": [
+          "Emblema de Destino"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Cryo DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_77802_1747848942",
+    "type": "character",
+    "id": 32,
+    "name": "Gorou",
+    "title": "Character of Inazuma",
+    "element": "Geo",
+    "weapon_type": "Arco",
+    "rarity": 4,
+    "region": "Inazuma",
+    "release_date": "2024-03-25T19:35:42.664696",
+    "skills": {
+      "normal": "Flecha resquebrajadora",
+      "elemental": "Defensa integral canina",
+      "definitiva": "Colmillo de la victoria"
+    },
+    "ascension_materials": [
+      "Geo Jewel",
+      "Inazuma Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Silvershower Heartstrings",
+        "artifacts": [
+          "Épica del Pabellón del Desierto"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Geo DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_20109_1747848942",
+    "type": "character",
+    "id": 33,
+    "name": "Hu Tao",
+    "title": "Character of Liyue",
+    "element": "Pyro",
+    "weapon_type": "Lanza",
+    "rarity": 5,
+    "region": "Liyue",
+    "release_date": "2023-06-29T19:35:42.664696",
+    "skills": {
+      "normal": "Tecnica de lanza de El Camino",
+      "elemental": "Guia hacia el mas alla",
+      "definitiva": "Calma de los espiritus"
+    },
+    "ascension_materials": [
+      "Pyro Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Vortex Vanquisher",
+        "artifacts": [
+          "Doncella Amada"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Pyro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_99049_1747848942",
+    "type": "character",
+    "id": 34,
+    "name": "Iansan",
+    "title": "Character of Natlan",
+    "element": "Electro",
+    "weapon_type": "Lanza",
+    "rarity": 4,
+    "region": "Natlan",
+    "release_date": "2024-02-07T19:35:42.664696",
+    "skills": {
+      "normal": "Punzada pesada",
+      "elemental": "Aceleron relampago",
+      "definitiva": "Los tres principios de la fuerza"
+    },
+    "ascension_materials": [
+      "Electro Jewel",
+      "Natlan Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Skyward Spine",
+        "artifacts": [
+          "Cazador Fantasmal"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Electro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_78785_1747848942",
+    "type": "character",
+    "id": 35,
+    "name": "Jean",
+    "title": "Character of Mondstadt",
+    "element": "Anemo",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "region": "Mondstadt",
+    "release_date": "2023-12-01T19:35:42.664696",
+    "skills": {
+      "normal": "Tecnica de espada de Favonius",
+      "elemental": "Filo de ventisca",
+      "definitiva": "Brisa de Dandelion"
+    },
+    "ascension_materials": [
+      "Anemo Jewel",
+      "Mondstadt Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Peak Patrol Song",
+        "artifacts": [
+          "Tenacidad de la Geormada"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Anemo DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_84332_1747848942",
+    "type": "character",
+    "id": 36,
+    "name": "Kachina",
+    "title": "Character of Natlan",
+    "element": "Geo",
+    "weapon_type": "Lanza",
+    "rarity": 4,
+    "region": "Natlan",
+    "release_date": "2023-06-15T19:35:42.664696",
+    "skills": {
+      "normal": "Riscomordisco",
+      "elemental": "¡Adelante, turbogirador!",
+      "definitiva": "¡Ahora voy en serio!"
+    },
+    "ascension_materials": [
+      "Geo Jewel",
+      "Natlan Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Staff of Homa",
+        "artifacts": [
+          "Corazón de las Profundidades"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Geo DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_30244_1747848942",
+    "type": "character",
+    "id": 37,
+    "name": "Kaedehara Kazuha",
+    "title": "Character of Inazuma",
+    "element": "Anemo",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "region": "Inazuma",
+    "release_date": "2025-01-16T19:35:42.664696",
+    "skills": {
+      "normal": "Tecnica de espado Garyu",
+      "elemental": "Vehemencia estremecedora",
+      "definitiva": "Filo de las diez mil hojas"
+    },
+    "ascension_materials": [
+      "Anemo Jewel",
+      "Inazuma Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Primordial Jade Cutter",
+        "artifacts": [
+          "Eco del Sacrificio"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Anemo DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_73635_1747848942",
+    "type": "character",
+    "id": 38,
+    "name": "Kaeya",
+    "title": "Character of Mondstadt",
+    "element": "Cryo",
+    "weapon_type": "Espada",
+    "rarity": 4,
+    "region": "Mondstadt",
+    "release_date": "2024-07-08T19:35:42.664696",
+    "skills": {
+      "normal": "Tecnica de espada ceremonial",
+      "elemental": "Golpe de escarcha",
+      "definitiva": "Vals gelido"
+    },
+    "ascension_materials": [
+      "Cryo Jewel",
+      "Mondstadt Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Mistsplitter Reforged",
+        "artifacts": [
+          "Sombra verde Esmeralda"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Cryo DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_80784_1747848942",
+    "type": "character",
+    "id": 39,
+    "name": "Kamisato Ayaka",
+    "title": "Character of Inazuma",
+    "element": "Hydro",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "region": "Inazuma",
+    "release_date": "2025-01-22T19:35:42.664696",
+    "skills": {
+      "normal": "Estilo Kamisato- Elegancia",
+      "elemental": "Estilo Kamisato: Flor de hielo",
+      "definitiva": "Estilo Kamisato: Senda de escarcha"
+    },
+    "ascension_materials": [
+      "Hydro Jewel",
+      "Inazuma Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Uruku Misugiri",
+        "artifacts": [
+          "Nómada del Invierno"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Hydro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_18164_1747848942",
+    "type": "character",
+    "id": 40,
+    "name": "Kamisato Ayato",
+    "title": "Character of Inazuma",
+    "element": "Hydro",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "region": "Inazuma",
+    "release_date": "2023-09-06T19:35:42.664696",
+    "skills": {
+      "normal": "Estilo Kamisato- Marobashi",
+      "elemental": "Estilo Kamisato: Belleza reflejada",
+      "definitiva": "Estilo Kamisato: Jardin acueo"
+    },
+    "ascension_materials": [
+      "Hydro Jewel",
+      "Inazuma Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Key of Khaj-Nisut",
+        "artifacts": [
+          "Domador de Truenos"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Hydro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_40283_1747848942",
+    "type": "character",
+    "id": 41,
+    "name": "Kaveh",
+    "title": "Character of Sumeru",
+    "element": "Dendro",
+    "weapon_type": "Mandoble",
+    "rarity": 4,
+    "region": "Sumeru",
+    "release_date": "2024-01-25T19:35:42.664696",
+    "skills": {
+      "normal": "Boceto esquematico",
+      "elemental": "Genio de la arquitectura",
+      "definitiva": "Boveda policromada"
+    },
+    "ascension_materials": [
+      "Dendro Jewel",
+      "Sumeru Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Veredict",
+        "artifacts": [
+          "Fulgor de Vurukasha"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Dendro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_49862_1747848942",
+    "type": "character",
+    "id": 42,
+    "name": "Keching",
+    "title": "Character of Liyue",
+    "element": "Electro",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "region": "Liyue",
+    "release_date": "2023-09-22T19:35:42.664696",
+    "skills": {
+      "normal": "Estilo Yunlai",
+      "elemental": "Retorno estelar",
+      "definitiva": "Paseo celestial"
+    },
+    "ascension_materials": [
+      "Electro Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Primordial Jade Cutter",
+        "artifacts": [
+          "Códice de Obsidiana"
+        ],
+        "main_stats": {
+          "sands": "HP%",
+          "goblet": "Electro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_48573_1747848942",
+    "type": "character",
+    "id": 43,
+    "name": "Kinich",
+    "title": "Character of Natlan",
+    "element": "Dendro",
+    "weapon_type": "Mandoble",
+    "rarity": 5,
+    "region": "Natlan",
+    "release_date": "2023-09-27T19:35:42.664696",
+    "skills": {
+      "normal": "Tecnica del sol nocturno",
+      "elemental": "Caza en suspension: Persecucion aerea",
+      "definitiva": "Alabado sea el todopoderoso Señor de los Dragones"
+    },
+    "ascension_materials": [
+      "Dendro Jewel",
+      "Natlan Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "The Unforged",
+        "artifacts": [
+          "Sueños Áureos"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Dendro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_83849_1747848942",
+    "type": "character",
+    "id": 44,
+    "name": "Kirara",
+    "title": "Character of Inazuma",
+    "element": "Dendro",
+    "weapon_type": "Espada",
+    "rarity": 4,
+    "region": "Inazuma",
+    "release_date": "2025-01-14T19:35:42.664696",
+    "skills": {
+      "normal": "Kirigami",
+      "elemental": "Nekopatada voladora",
+      "definitiva": "Tecnica secreta: Entrega sorpresa"
+    },
+    "ascension_materials": [
+      "Dendro Jewel",
+      "Inazuma Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Primordial Jade Cutter",
+        "artifacts": [
+          "Virtuoso Corredor de Lava"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Dendro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_14285_1747848942",
+    "type": "character",
+    "id": 45,
+    "name": "Klee",
+    "title": "Character of Mondstadt",
+    "element": "Pyro",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "region": "Mondstadt",
+    "release_date": "2023-06-08T19:35:42.664696",
+    "skills": {
+      "normal": "¡Buuum!",
+      "elemental": "Bomba saltarina",
+      "definitiva": "Chispas explosivas"
+    },
+    "ascension_materials": [
+      "Pyro Jewel",
+      "Mondstadt Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Starcaller's Watch",
+        "artifacts": [
+          "Recuerdos del Bosque"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Pyro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_28967_1747848942",
+    "type": "character",
+    "id": 46,
+    "name": "Kujou Sara",
+    "title": "Character of Inazuma",
+    "element": "Electro",
+    "weapon_type": "Arco",
+    "rarity": 4,
+    "region": "Inazuma",
+    "release_date": "2023-10-17T19:35:42.664696",
+    "skills": {
+      "normal": "Tecnica de arco Tengu",
+      "elemental": "Electroinvocacion Tengu",
+      "definitiva": "Aplacamiento: Camino de la luz"
+    },
+    "ascension_materials": [
+      "Electro Jewel",
+      "Inazuma Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "The First Great Magic",
+        "artifacts": [
+          "Juramento de la Noche"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Electro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_53040_1747848942",
+    "type": "character",
+    "id": 47,
+    "name": "Kuki Shinobi",
+    "title": "Character of Inazuma",
+    "element": "Electro",
+    "weapon_type": "Espada",
+    "rarity": 4,
+    "region": "Inazuma",
+    "release_date": "2024-09-12T19:35:42.664696",
+    "ascension_materials": [
+      "Electro Jewel",
+      "Inazuma Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Absolution",
+        "artifacts": [
+          "Deceso del Cinabrio"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Electro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_71315_1747848942",
+    "type": "character",
+    "id": 48,
+    "name": "Laila",
+    "title": "Character of Sumeru",
+    "element": "Cryo",
+    "weapon_type": "Espada",
+    "rarity": 4,
+    "region": "Sumeru",
+    "release_date": "2024-08-09T19:35:42.664696",
+    "skills": {
+      "normal": "Senda radiante",
+      "elemental": "Noche solemne",
+      "definitiva": "Sueño acunaestrellas"
+    },
+    "ascension_materials": [
+      "Cryo Jewel",
+      "Sumeru Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Freedom-Sworn",
+        "artifacts": [
+          "Fragmento de la Armonía Fantasiosa"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Cryo DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_23415_1747848942",
+    "type": "character",
+    "id": 49,
+    "name": "Lan Yan",
+    "title": "Character of Liyue",
+    "element": "Anemo",
+    "weapon_type": "Catalizador",
+    "rarity": 4,
+    "region": "Liyue",
+    "release_date": "2023-09-04T19:35:42.664696",
+    "skills": {
+      "normal": "Faisan de agua",
+      "elemental": "Danza briznafenix",
+      "definitiva": "Aurora lunar"
+    },
+    "ascension_materials": [
+      "Anemo Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Lost Prayer to the Sacred Winds",
+        "artifacts": [
+          "Réquiem del Corredor"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Anemo DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_20620_1747848942",
+    "type": "character",
+    "id": 50,
+    "name": "Lisa",
+    "title": "Character of Mondstadt",
+    "element": "Electro",
+    "weapon_type": "Catalizador",
+    "rarity": 4,
+    "region": "Mondstadt",
+    "release_date": "2024-01-20T19:35:42.664696",
+    "skills": {
+      "normal": "Toque de relampago",
+      "elemental": "Arco violeta",
+      "definitiva": "Rayo de la rosa"
+    },
+    "ascension_materials": [
+      "Electro Jewel",
+      "Mondstadt Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Tome of Eternal Flow",
+        "artifacts": [
+          "Retroceso del Meteorito"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Electro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_69638_1747848942",
+    "type": "character",
+    "id": 51,
+    "name": "Lynette",
+    "title": "Character of Fontaine",
+    "element": "Anemo",
+    "weapon_type": "Espada",
+    "rarity": 4,
+    "region": "Fontaine",
+    "release_date": "2024-12-01T19:35:42.664696",
+    "skills": {
+      "normal": "Estocada veloz",
+      "elemental": "Ahora me ves...",
+      "definitiva": "Truco: Desvio de atencion"
+    },
+    "ascension_materials": [
+      "Anemo Jewel",
+      "Fontaine Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Light of Foliar Incision",
+        "artifacts": [
+          "Juramento de la Noche"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Anemo DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_19113_1747848942",
+    "type": "character",
+    "id": 52,
+    "name": "Lyney",
+    "title": "Character of Fontaine",
+    "element": "Pyro",
+    "weapon_type": "Arco",
+    "rarity": 5,
+    "region": "Fontaine",
+    "release_date": "2023-10-25T19:35:42.664696",
+    "skills": {
+      "normal": "Adivina la carta",
+      "elemental": "Luces del desconcierto",
+      "definitiva": "Numero final: Desfile prodigioso"
+    },
+    "ascension_materials": [
+      "Pyro Jewel",
+      "Fontaine Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "The First Great Magic",
+        "artifacts": [
+          "Bruja Carmesí en Llamas"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Pyro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_41387_1747848942",
+    "type": "character",
+    "id": 53,
+    "name": "Mavuika",
+    "title": "Character of Natlan",
+    "element": "Pyro",
+    "weapon_type": "Mandoble",
+    "rarity": 5,
+    "region": "Natlan",
+    "release_date": "2024-03-20T19:35:42.664696",
+    "skills": {
+      "normal": "Fuego tejedestinos",
+      "elemental": "Denominacion",
+      "definitiva": "Infierno celestial"
+    },
+    "ascension_materials": [
+      "Pyro Jewel",
+      "Natlan Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Song of Broken Pines",
+        "artifacts": [
+          "Doncella Amada"
+        ],
+        "main_stats": {
+          "sands": "HP%",
+          "goblet": "Pyro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_85021_1747848942",
+    "type": "character",
+    "id": 54,
+    "name": "Mika",
+    "title": "Character of Mondstadt",
+    "element": "Cryo",
+    "weapon_type": "Lanza",
+    "rarity": 4,
+    "region": "Mondstadt",
+    "release_date": "2023-10-30T19:35:42.664696",
+    "skills": {
+      "normal": "Lanza de Favonius- Punta afilada",
+      "elemental": "Vortice hieloastral",
+      "definitiva": "Himno plumiceleste"
+    },
+    "ascension_materials": [
+      "Cryo Jewel",
+      "Mondstadt Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Crimson Moon's Semblance",
+        "artifacts": [
+          "Fragmento de la Armonía Fantasiosa"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Cryo DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_81328_1747848942",
+    "type": "character",
+    "id": 55,
+    "name": "Mona",
+    "title": "Character of Mondstadt",
+    "element": "Hydro",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "region": "Mondstadt",
+    "release_date": "2025-01-23T19:35:42.664696",
+    "skills": {
+      "normal": "Destino revelado",
+      "elemental": "Espejismo del agua",
+      "definitiva": "Orbita divina"
+    },
+    "ascension_materials": [
+      "Hydro Jewel",
+      "Mondstadt Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "jadefall's Splendor",
+        "artifacts": [
+          "Perla Oceánica"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Hydro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_76576_1747848942",
+    "type": "character",
+    "id": 56,
+    "name": "Mualani",
+    "title": "Character of Natlan",
+    "element": "Hydro",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "region": "Natlan",
+    "release_date": "2023-07-17T19:35:42.664696",
+    "skills": {
+      "normal": "Refrescamiento",
+      "elemental": "Escualosurf rompeolas",
+      "definitiva": "Misil acuaexplosivo"
+    },
+    "ascension_materials": [
+      "Hydro Jewel",
+      "Natlan Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Lost Prayer to the Sacred Winds",
+        "artifacts": [
+          "Corazón de las Profundidades"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Hydro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_16346_1747848942",
+    "type": "character",
+    "id": 57,
+    "name": "Nahida",
+    "title": "Character of Sumeru",
+    "element": "Dendro",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "region": "Sumeru",
+    "release_date": "2023-09-30T19:35:42.664696",
+    "skills": {
+      "normal": "Akara",
+      "elemental": "Omnisciencia",
+      "definitiva": "Corazon ilusorio"
+    },
+    "ascension_materials": [
+      "Dendro Jewel",
+      "Sumeru Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "A Thousand Floating Dreams",
+        "artifacts": [
+          "Fragmento de la Armonía Fantasiosa"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Dendro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_27338_1747848942",
+    "type": "character",
+    "id": 58,
+    "name": "Navia",
+    "title": "Character of Fontaine",
+    "element": "Geo",
+    "weapon_type": "Mandoble",
+    "rarity": 5,
+    "region": "Fontaine",
+    "release_date": "2023-08-15T19:35:42.664696",
+    "skills": {
+      "normal": "Declinacion directa",
+      "elemental": "Etiqueta vidriopirica",
+      "definitiva": "Aluvion artillero"
+    },
+    "ascension_materials": [
+      "Geo Jewel",
+      "Fontaine Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Skyward Pride",
+        "artifacts": [
+          "Fulgor de Vurukasha"
+        ],
+        "main_stats": {
+          "sands": "HP%",
+          "goblet": "Geo DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_81143_1747848942",
+    "type": "character",
+    "id": 59,
+    "name": "Neuvillette",
+    "title": "Character of Fontaine",
+    "element": "Hydro",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "region": "Fontaine",
+    "release_date": "2025-03-25T19:35:42.664696",
+    "skills": {
+      "normal": "Remanso acuatico",
+      "elemental": "Plañido del resarcimiento",
+      "definitiva": "Retorno mareal"
+    },
+    "ascension_materials": [
+      "Hydro Jewel",
+      "Fontaine Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Kagura's Verity",
+        "artifacts": [
+          "Domador de Truenos"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Hydro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_34412_1747848942",
+    "type": "character",
+    "id": 60,
+    "name": "Nilou",
+    "title": "Character of Sumeru",
+    "element": "Hydro",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "region": "Sumeru",
+    "release_date": "2024-09-20T19:35:42.664696",
+    "skills": {
+      "normal": "Danza de la media luna",
+      "elemental": "Danza de los siete reinos",
+      "definitiva": "Danza del loto: Manantial onirico"
+    },
+    "ascension_materials": [
+      "Hydro Jewel",
+      "Sumeru Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Skyward Blade",
+        "artifacts": [
+          "Cáscara de Sueños Opulentos"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Hydro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_25659_1747848942",
+    "type": "character",
+    "id": 61,
+    "name": "Ninguang",
+    "title": "Character of Liyue",
+    "element": "Geo",
+    "weapon_type": "Catalizador",
+    "rarity": 4,
+    "region": "Liyue",
+    "release_date": "2024-09-24T19:35:42.664696",
+    "skills": {
+      "normal": "Lanzamiento centelleante",
+      "elemental": "Pantalla de jade",
+      "definitiva": "Devastaestrellas"
+    },
+    "ascension_materials": [
+      "Geo Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "A Thousand Floating Dreams",
+        "artifacts": [
+          "Sueños Áureos"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Geo DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_20568_1747848942",
+    "type": "character",
+    "id": 62,
+    "name": "Noelle",
+    "title": "Character of Mondstadt",
+    "element": "Geo",
+    "weapon_type": "Mandoble",
+    "rarity": 4,
+    "region": "Mondstadt",
+    "release_date": "2025-03-14T19:35:42.664696",
+    "skills": {
+      "normal": "Tecnica de espada de Favonius- Criada",
+      "elemental": "Guardianes del corazon",
+      "definitiva": "Hora de limpiar"
+    },
+    "ascension_materials": [
+      "Geo Jewel",
+      "Mondstadt Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Wolf's Gravestone",
+        "artifacts": [
+          "Tenacidad de la Geormada"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Geo DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_21567_1747848942",
+    "type": "character",
+    "id": 63,
+    "name": "Ororon",
+    "title": "Character of Natlan",
+    "element": "Electro",
+    "weapon_type": "Arco",
+    "rarity": 4,
+    "region": "Natlan",
+    "release_date": "2025-01-06T19:35:42.664696",
+    "skills": {
+      "normal": "Flecha albergaespiritus",
+      "elemental": "Amaparo de la noche",
+      "definitiva": "Eco de la oscuridad"
+    },
+    "ascension_materials": [
+      "Electro Jewel",
+      "Natlan Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Hunter's Path",
+        "artifacts": [
+          "Furia del Trueno"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Electro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_60811_1747848942",
+    "type": "character",
+    "id": 64,
+    "name": "Qiqi",
+    "title": "Character of Liyue",
+    "element": "Cryo",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "region": "Liyue",
+    "release_date": "2024-05-10T19:35:42.664696",
+    "skills": {
+      "normal": "Tecnica de espada antigua",
+      "elemental": "magia Adeptus: Heraldo de la escarcha",
+      "definitiva": "Magia Adeptus: Preservadora de la fortuna"
+    },
+    "ascension_materials": [
+      "Cryo Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Uruku Misugiri",
+        "artifacts": [
+          "Emblema de Destino"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Cryo DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_11874_1747848942",
+    "type": "character",
+    "id": 65,
+    "name": "Razor",
+    "title": "Character of Mondstadt",
+    "element": "Electro",
+    "weapon_type": "Mandoble",
+    "rarity": 4,
+    "region": "Mondstadt",
+    "release_date": "2023-11-10T19:35:42.664696",
+    "skills": {
+      "normal": "Colmillo de acero",
+      "elemental": "Garra y trueno",
+      "definitiva": "Colmillo relampago"
+    },
+    "ascension_materials": [
+      "Electro Jewel",
+      "Mondstadt Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Redhorn Stonethresher",
+        "artifacts": [
+          "Eco del Sacrificio"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Electro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_33788_1747848942",
+    "type": "character",
+    "id": 66,
+    "name": "Rosaria",
+    "title": "Character of Mondstadt",
+    "element": "Cryo",
+    "weapon_type": "Lanza",
+    "rarity": 4,
+    "region": "Mondstadt",
+    "release_date": "2023-08-21T19:35:42.664696",
+    "skills": {
+      "normal": "lanza eclesiastica",
+      "elemental": "Confesion improninciable",
+      "definitiva": "Extremauncion"
+    },
+    "ascension_materials": [
+      "Cryo Jewel",
+      "Mondstadt Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Lumidouce Elegy",
+        "artifacts": [
+          "Códice de Obsidiana"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Cryo DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_14451_1747848942",
+    "type": "character",
+    "id": 67,
+    "name": "Sacarosa",
+    "title": "Character of Mondstadt",
+    "element": "Anemo",
+    "weapon_type": "Catalizador",
+    "rarity": 4,
+    "region": "Mondstadt",
+    "release_date": "2024-12-12T19:35:42.664696",
+    "skills": {
+      "normal": "Creacion del Espiritu del Viento",
+      "elemental": "Creacion del espiritu del viento: Experimento 6308",
+      "definitiva": "Creacion del espiritu del viento prohibida: Isomorfo 75 tipo II"
+    },
+    "ascension_materials": [
+      "Anemo Jewel",
+      "Mondstadt Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "A Thousand Floating Dreams",
+        "artifacts": [
+          "Sueños Áureos"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Anemo DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_71000_1747848942",
+    "type": "character",
+    "id": 68,
+    "name": "Sangonomiya Kokomi",
+    "title": "Character of Inazuma",
+    "element": "Hydro",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "region": "Inazuma",
+    "release_date": "2023-08-15T19:35:42.664696",
+    "skills": {
+      "normal": "La forma del agua",
+      "elemental": "Juramento de la medusa",
+      "definitiva": "Encarnacion de las nereidas"
+    },
+    "ascension_materials": [
+      "Hydro Jewel",
+      "Inazuma Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Tome of Eternal Flow",
+        "artifacts": [
+          "Caballería Sanguinaria"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Hydro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_12828_1747848942",
+    "type": "character",
+    "id": 69,
+    "name": "Sayu",
+    "title": "Character of Inazuma",
+    "element": "Anemo",
+    "weapon_type": "Mandoble",
+    "rarity": 4,
+    "region": "Inazuma",
+    "release_date": "2024-08-16T19:35:42.664696",
+    "skills": {
+      "normal": "Sable ninja de Los Ocelos",
+      "elemental": "Tecnica '¡Yujuuu!': Colision de viento",
+      "definitiva": "Tecnica '¡Yujuuu!': Frenesi tejon"
+    },
+    "ascension_materials": [
+      "Anemo Jewel",
+      "Inazuma Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Skyward Pride",
+        "artifacts": [
+          "Fulgor de Vurukasha"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Anemo DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_37026_1747848942",
+    "type": "character",
+    "id": 70,
+    "name": "Sethos",
+    "title": "Character of Sumeru",
+    "element": "Electro",
+    "weapon_type": "Arco",
+    "rarity": 4,
+    "region": "Sumeru",
+    "release_date": "2023-05-25T19:35:42.664696",
+    "skills": {
+      "normal": "Arqueria de carrizo regia",
+      "elemental": "Rito ancestral: Rugido atronarena",
+      "definitiva": "Rito secreto: Luz perforasombras"
+    },
+    "ascension_materials": [
+      "Electro Jewel",
+      "Sumeru Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Polar Star",
+        "artifacts": [
+          "Juramento de la Noche"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Electro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_84840_1747848942",
+    "type": "character",
+    "id": 71,
+    "name": "Shenhe",
+    "title": "Character of Liyue",
+    "element": "Cryo",
+    "weapon_type": "Lanza",
+    "rarity": 5,
+    "region": "Liyue",
+    "release_date": "2023-09-02T19:35:42.664696",
+    "skills": {
+      "normal": "Perforaestrellas",
+      "elemental": "Espiritu exorcizador",
+      "definitiva": "Encantamiento de la damisela divina"
+    },
+    "ascension_materials": [
+      "Cryo Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Staff of the Scarlet Sands",
+        "artifacts": [
+          "Virtuoso Corredor de Lava"
+        ],
+        "main_stats": {
+          "sands": "HP%",
+          "goblet": "Cryo DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_98279_1747848942",
+    "type": "character",
+    "id": 72,
+    "name": "Shikanoin Heizou",
+    "title": "Character of Inazuma",
+    "element": "Anemo",
+    "weapon_type": "Catalizador",
+    "rarity": 4,
+    "region": "Inazuma",
+    "release_date": "2023-09-21T19:35:42.664696",
+    "skills": {
+      "normal": "Artes marciales Fudou",
+      "elemental": "Pueñetazo cardiaco",
+      "definitiva": "Parada huracanada"
+    },
+    "ascension_materials": [
+      "Anemo Jewel",
+      "Inazuma Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Vivid Notions",
+        "artifacts": [
+          "Pergamino del Héroe de la Ciudad de las Cenizas"
+        ],
+        "main_stats": {
+          "sands": "HP%",
+          "goblet": "Anemo DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_26751_1747848942",
+    "type": "character",
+    "id": 73,
+    "name": "Shogun Raiden",
+    "title": "Character of Inazuma",
+    "element": "Electro",
+    "weapon_type": "Lanza",
+    "rarity": 5,
+    "region": "Inazuma",
+    "release_date": "2023-11-01T19:35:42.664696",
+    "skills": {
+      "normal": "Estilo Genryuu",
+      "elemental": "trascendencia: Presagio maligno",
+      "definitiva": "tecnica secreta: Verdad onirica"
+    },
+    "ascension_materials": [
+      "Electro Jewel",
+      "Inazuma Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Vortex Vanquisher",
+        "artifacts": [
+          "Corazón de las Profundidades"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Electro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_87019_1747848942",
+    "type": "character",
+    "id": 74,
+    "name": "Sigewinne",
+    "title": "Character of Fontaine",
+    "element": "Hydro",
+    "weapon_type": "Arco",
+    "rarity": 5,
+    "region": "Fontaine",
+    "release_date": "2025-03-13T19:35:42.664696",
+    "skills": {
+      "normal": "Terapia dirigida",
+      "elemental": "Hidroterapia de rebote",
+      "definitiva": "Inyeccion de bondad sobresaturada"
+    },
+    "ascension_materials": [
+      "Hydro Jewel",
+      "Fontaine Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Amo's Bow",
+        "artifacts": [
+          "Son de Antaño"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Hydro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_71568_1747848942",
+    "type": "character",
+    "id": 75,
+    "name": "Tartaglia",
+    "title": "Character of Snezhnaya",
+    "element": "Hydro",
+    "weapon_type": "Arco",
+    "rarity": 5,
+    "region": "Snezhnaya",
+    "release_date": "2023-09-22T19:35:42.665694",
+    "skills": {
+      "normal": "Torrente cortante",
+      "elemental": "Legado del mal: Olas furiosas",
+      "definitiva": "Caos: Obliteracion"
+    },
+    "ascension_materials": [
+      "Hydro Jewel",
+      "Snezhnaya Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "The First Great Magic",
+        "artifacts": [
+          "Caballería Sanguinaria"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Hydro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_94351_1747848942",
+    "type": "character",
+    "id": 76,
+    "name": "Thoma",
+    "title": "Character of Mondstadt",
+    "element": "Pyro",
+    "weapon_type": "Lanza",
+    "rarity": 4,
+    "region": "Mondstadt",
+    "release_date": "2024-10-03T19:35:42.665694",
+    "skills": {
+      "normal": "Lanza devastadora",
+      "elemental": "Bendicion incandescente",
+      "definitiva": "Armadura calcinante"
+    },
+    "ascension_materials": [
+      "Pyro Jewel",
+      "Mondstadt Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Crimson Moon's Semblance",
+        "artifacts": [
+          "Réquiem del Corredor"
+        ],
+        "main_stats": {
+          "sands": "HP%",
+          "goblet": "Pyro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_75287_1747848942",
+    "type": "character",
+    "id": 77,
+    "name": "Tignari",
+    "title": "Character of Sumeru",
+    "element": "Dendro",
+    "weapon_type": "Arco",
+    "rarity": 5,
+    "region": "Sumeru",
+    "release_date": "2024-12-03T19:35:42.665694",
+    "skills": {
+      "normal": "Khanda rompebarreras",
+      "elemental": "Frutos del vijñana",
+      "definitiva": "Flecha enredadora artificial"
+    },
+    "ascension_materials": [
+      "Dendro Jewel",
+      "Sumeru Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "The First Great Magic",
+        "artifacts": [
+          "Son de Antaño"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Dendro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_45203_1747848942",
+    "type": "character",
+    "id": 78,
+    "name": "Trotamundos",
+    "title": "Character of Inazuma",
+    "element": "Anemo",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "region": "Inazuma",
+    "release_date": "2025-01-07T19:35:42.665694",
+    "skills": {
+      "normal": "Ondeo de estandartes",
+      "elemental": "Ilustracion emplumada: Balada del viento",
+      "definitiva": "Kyougen: Cinco actos"
+    },
+    "ascension_materials": [
+      "Anemo Jewel",
+      "Inazuma Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Sunny Morning Sleep-In",
+        "artifacts": [
+          "Reminiscencia de la Purificación"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Anemo DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_65603_1747848942",
+    "type": "character",
+    "id": 79,
+    "name": "Varesa",
+    "title": "Character of Natlan",
+    "element": "Electro",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "region": "Natlan",
+    "release_date": "2023-06-16T19:35:42.665694",
+    "skills": {
+      "normal": "¡Usa la cabeza!",
+      "elemental": "Salto del arcoiris nocturno",
+      "definitiva": "¡Descenso fulgurante!"
+    },
+    "ascension_materials": [
+      "Electro Jewel",
+      "Natlan Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "jadefall's Splendor",
+        "artifacts": [
+          "Sueño de la Ninfa"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Electro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_48022_1747848942",
+    "type": "character",
+    "id": 80,
+    "name": "Venti",
+    "title": "Character of Mondstadt",
+    "element": "Anemo",
+    "weapon_type": "Arco",
+    "rarity": 5,
+    "region": "Mondstadt",
+    "release_date": "2024-01-08T19:35:42.665694",
+    "skills": {
+      "normal": "Punteria divina",
+      "elemental": "Sonata celestial",
+      "definitiva": "Gran Oda del Viento"
+    },
+    "ascension_materials": [
+      "Anemo Jewel",
+      "Mondstadt Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Elegy for the End",
+        "artifacts": [
+          "Cazador Fantasmal"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Anemo DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_65283_1747848942",
+    "type": "character",
+    "id": 81,
+    "name": "Wriothesley",
+    "title": "Character of Fontaine",
+    "element": "Cryo",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "region": "Fontaine",
+    "release_date": "2023-12-04T19:35:42.665694",
+    "skills": {
+      "normal": "Combo glaciodemoledor",
+      "elemental": "Envite ateridor",
+      "definitiva": "Devoracion aureosombria"
+    },
+    "ascension_materials": [
+      "Cryo Jewel",
+      "Fontaine Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Vivid Notions",
+        "artifacts": [
+          "Cáscara de Sueños Opulentos"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Cryo DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_54567_1747848942",
+    "type": "character",
+    "id": 82,
+    "name": "Xiangling",
+    "title": "Character of Liyue",
+    "element": "Pyro",
+    "weapon_type": "Lanza",
+    "rarity": 4,
+    "region": "Liyue",
+    "release_date": "2024-11-26T19:35:42.665694",
+    "ascension_materials": [
+      "Pyro Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Skyward Spine",
+        "artifacts": [
+          "Murmullo del Bosque Reverberante"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Pyro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_26227_1747848942",
+    "type": "character",
+    "id": 83,
+    "name": "Xianyun",
+    "title": "Character of Liyue",
+    "element": "Anemo",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "region": "Liyue",
+    "release_date": "2023-06-06T19:35:42.665694",
+    "skills": {
+      "normal": "Palabra vientofloral",
+      "elemental": "Grulla del celaje",
+      "definitiva": "Estrellas del crepusculo"
+    },
+    "ascension_materials": [
+      "Anemo Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Skyward Atlas",
+        "artifacts": [
+          "Eco del Sacrificio"
+        ],
+        "main_stats": {
+          "sands": "HP%",
+          "goblet": "Anemo DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_69938_1747848942",
+    "type": "character",
+    "id": 84,
+    "name": "Xiao",
+    "title": "Character of Liyue",
+    "element": "Anemo",
+    "weapon_type": "Lanza",
+    "rarity": 5,
+    "region": "Liyue",
+    "release_date": "2024-10-23T19:35:42.665694",
+    "skills": {
+      "normal": "Impulso de torbellino",
+      "elemental": "Ciclon de viento lemniscatico",
+      "definitiva": "Azote de todos los males"
+    },
+    "ascension_materials": [
+      "Anemo Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Engulfing Lightning",
+        "artifacts": [
+          "Eco del Sacrificio"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Anemo DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_23269_1747848942",
+    "type": "character",
+    "id": 85,
+    "name": "Xilonen",
+    "title": "Character of Natlan",
+    "element": "Geo",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "region": "Natlan",
+    "release_date": "2023-10-04T19:35:42.665694",
+    "skills": {
+      "normal": "Caceria de Ehecatl",
+      "elemental": "Mezcla de la yohual",
+      "definitiva": "¡Al ritmo del ocelote!"
+    },
+    "ascension_materials": [
+      "Geo Jewel",
+      "Natlan Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Summit Shaper",
+        "artifacts": [
+          "Ensoñación Inacabada"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Geo DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_32090_1747848942",
+    "type": "character",
+    "id": 86,
+    "name": "Xinqiu",
+    "title": "Character of Liyue",
+    "element": "Hydro",
+    "weapon_type": "Espada",
+    "rarity": 4,
+    "region": "Liyue",
+    "release_date": "2024-08-11T19:35:42.665694",
+    "ascension_materials": [
+      "Hydro Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Light of Foliar Incision",
+        "artifacts": [
+          "Furia del Trueno"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Hydro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_92989_1747848942",
+    "type": "character",
+    "id": 87,
+    "name": "Xinyian",
+    "title": "Character of Liyue",
+    "element": "Pyro",
+    "weapon_type": "Mandoble",
+    "rarity": 4,
+    "region": "Liyue",
+    "release_date": "2024-07-08T19:35:42.665694",
+    "ascension_materials": [
+      "Pyro Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Veredict",
+        "artifacts": [
+          "Cáscara de Sueños Opulentos"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Pyro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_72393_1747848942",
+    "type": "character",
+    "id": 88,
+    "name": "Yae Miko",
+    "title": "Character of Inazuma",
+    "element": "Electro",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "region": "Inazuma",
+    "release_date": "2025-03-03T19:35:42.665694",
+    "skills": {
+      "normal": "kitsune devorapecados",
+      "elemental": "Maleficio yako: Cerezo kitsune aniquilador",
+      "definitiva": "Tecnica secreta suprema: Encarnacion de Kitsune Celestial"
+    },
+    "ascension_materials": [
+      "Electro Jewel",
+      "Inazuma Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "jadefall's Splendor",
+        "artifacts": [
+          "Réquiem del Corredor"
+        ],
+        "main_stats": {
+          "sands": "HP%",
+          "goblet": "Electro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_22884_1747848942",
+    "type": "character",
+    "id": 89,
+    "name": "Yanfei",
+    "title": "Character of Liyue",
+    "element": "Pyro",
+    "weapon_type": "Catalizador",
+    "rarity": 4,
+    "region": "Liyue",
+    "release_date": "2023-07-01T19:35:42.665694",
+    "skills": {
+      "normal": "Sello igneo",
+      "elemental": "Trato cerrado",
+      "definitiva": "Contrato vinculante"
+    },
+    "ascension_materials": [
+      "Pyro Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Vivid Notions",
+        "artifacts": [
+          "Juramento de la Noche"
+        ],
+        "main_stats": {
+          "sands": "ATK%",
+          "goblet": "Pyro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_30663_1747848942",
+    "type": "character",
+    "id": 90,
+    "name": "Yaoyao",
+    "title": "Character of Liyue",
+    "element": "Dendro",
+    "weapon_type": "Lanza",
+    "rarity": 4,
+    "region": "Liyue",
+    "release_date": "2023-11-28T19:35:42.665694",
+    "skills": {
+      "normal": "Giralanza",
+      "elemental": "Rabanal de las nubes",
+      "definitiva": "Jadestello fugaz"
+    },
+    "ascension_materials": [
+      "Dendro Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Skyward Spine",
+        "artifacts": [
+          "Doncella Amada"
+        ],
+        "main_stats": {
+          "sands": "HP%",
+          "goblet": "Dendro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_21792_1747848942",
+    "type": "character",
+    "id": 91,
+    "name": "Yelan",
+    "title": "Character of Liyue",
+    "element": "Hydro",
+    "weapon_type": "Arco",
+    "rarity": 5,
+    "region": "Liyue",
+    "release_date": "2024-10-21T19:35:42.665694",
+    "skills": {
+      "normal": "Flecha subrepticia",
+      "elemental": "Atadura salvavidas",
+      "definitiva": "Dado clarividente"
+    },
+    "ascension_materials": [
+      "Hydro Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "The First Great Magic",
+        "artifacts": [
+          "Bruja Carmesí en Llamas"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Hydro DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_43128_1747848942",
+    "type": "character",
+    "id": 92,
+    "name": "Yoimiya",
+    "title": "Character of Inazuma",
+    "element": "Pyro",
+    "weapon_type": "Arco",
+    "rarity": 5,
+    "region": "Inazuma",
+    "release_date": "2024-11-26T19:35:42.665694",
+    "skills": {
+      "normal": "Pirotecnia",
+      "elemental": "Danza de la polvora",
+      "definitiva": "Saxifraaga de oro"
+    },
+    "ascension_materials": [
+      "Pyro Jewel",
+      "Inazuma Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Elegy for the End",
+        "artifacts": [
+          "Compañía Dorada"
+        ],
+        "main_stats": {
+          "sands": "HP%",
+          "goblet": "Pyro DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_10287_1747848942",
+    "type": "character",
+    "id": 93,
+    "name": "Yumemizuki Mizuki",
+    "title": "Character of Inazuma",
+    "element": "Anemo",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "region": "Inazuma",
+    "release_date": "2024-04-27T19:35:42.665694",
+    "skills": {
+      "normal": "Corazon puro, sueños puros",
+      "elemental": "Peregrinaje de Aisa Utamakura",
+      "definitiva": "Terapia del manantial de Anraku"
+    },
+    "ascension_materials": [
+      "Anemo Jewel",
+      "Inazuma Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Skyward Atlas",
+        "artifacts": [
+          "Ensoñación Inacabada"
+        ],
+        "main_stats": {
+          "sands": "HP%",
+          "goblet": "Anemo DMG Bonus",
+          "circlet": "CRIT Rate"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_67457_1747848942",
+    "type": "character",
+    "id": 94,
+    "name": "Yun Jin",
+    "title": "Character of Liyue",
+    "element": "Geo",
+    "weapon_type": "Lanza",
+    "rarity": 4,
+    "region": "Liyue",
+    "release_date": "2024-08-29T19:35:42.665694",
+    "skills": {
+      "normal": "Caricia de las nubes",
+      "elemental": "Disipadora de nimbos",
+      "definitiva": "Estandarte romperrocas"
+    },
+    "ascension_materials": [
+      "Geo Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Crimson Moon's Semblance",
+        "artifacts": [
+          "Furia del Trueno"
+        ],
+        "main_stats": {
+          "sands": "EM",
+          "goblet": "Geo DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_54164_1747848942",
+    "type": "character",
+    "id": 95,
+    "name": "Zhongli",
+    "title": "Character of Liyue",
+    "element": "Geo",
+    "weapon_type": "Lanza",
+    "rarity": 5,
+    "region": "Liyue",
+    "release_date": "2024-06-20T19:35:42.665694",
+    "skills": {
+      "normal": "Lluvia petrea",
+      "elemental": "Dominus lapidis",
+      "definitiva": "Lluvia estelar"
+    },
+    "ascension_materials": [
+      "Geo Jewel",
+      "Liyue Local Specialty",
+      "Common Enemy Drop"
+    ],
+    "recommended_builds": [
+      {
+        "weapon": "Crimson Moon's Semblance",
+        "artifacts": [
+          "Pergamino del Héroe de la Ciudad de las Cenizas"
+        ],
+        "main_stats": {
+          "sands": "ER%",
+          "goblet": "Geo DMG Bonus",
+          "circlet": "CRIT DMG"
+        },
+        "sub_stats": [
+          "CRIT Rate",
+          "CRIT DMG",
+          "ATK%",
+          "ER%"
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "id_81171_1747848942",
+    "type": "weapon",
+    "id": 1,
+    "name": "A Thousand Blazing Suns",
+    "weapon_type": "Mandoble",
+    "rarity": 5,
+    "base_atk_1": 49.0,
+    "base_atk_90": 741.0,
+    "secondary_stat_type": "CRIT Rate%",
+    "secondary_stat_1": 2.4,
+    "secondary_stat_90": 11.0,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_42678_1747848942",
+    "type": "weapon",
+    "id": 2,
+    "name": "A Thousand Floating Dreams",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "base_atk_1": 44.0,
+    "base_atk_90": 265.0,
+    "secondary_stat_type": "EM",
+    "secondary_stat_1": 58.0,
+    "secondary_stat_90": 265.0,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_82459_1747848942",
+    "type": "weapon",
+    "id": 3,
+    "name": "Absolution",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "base_atk_1": 48.0,
+    "base_atk_90": 674.0,
+    "secondary_stat_type": "CRIT DMG%",
+    "secondary_stat_1": 9.6,
+    "secondary_stat_90": 44.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_52768_1747848942",
+    "type": "weapon",
+    "id": 4,
+    "name": "Amo's Bow",
+    "weapon_type": "Arco",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "ATK%",
+    "secondary_stat_1": 10.8,
+    "secondary_stat_90": 49.6,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_93448_1747848942",
+    "type": "weapon",
+    "id": 5,
+    "name": "Aqua Simiulacra",
+    "weapon_type": "Arco",
+    "rarity": 5,
+    "base_atk_1": 44.0,
+    "base_atk_90": 542.0,
+    "secondary_stat_type": "CRIT DMG%",
+    "secondary_stat_1": 19.2,
+    "secondary_stat_90": 88.2,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_11598_1747848942",
+    "type": "weapon",
+    "id": 6,
+    "name": "Aquila Favonia",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "base_atk_1": 48.0,
+    "base_atk_90": 674.0,
+    "secondary_stat_type": "Daño Físico%",
+    "secondary_stat_1": 9.0,
+    "secondary_stat_90": 41.3,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_79779_1747848942",
+    "type": "weapon",
+    "id": 7,
+    "name": "Astral Vulture's Crimson Plumage",
+    "weapon_type": "Arco",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "CRIT DMG%",
+    "secondary_stat_1": 14.4,
+    "secondary_stat_90": 66.2,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_60974_1747848942",
+    "type": "weapon",
+    "id": 8,
+    "name": "Beacon of the Reed Sea",
+    "weapon_type": "Mandoble",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "CRIT Rate%",
+    "secondary_stat_1": 7.2,
+    "secondary_stat_90": 33.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_69615_1747848942",
+    "type": "weapon",
+    "id": 9,
+    "name": "Calamity Queller",
+    "weapon_type": "Lanza",
+    "rarity": 5,
+    "base_atk_1": 49.0,
+    "base_atk_90": 741.0,
+    "secondary_stat_type": "ATK%",
+    "secondary_stat_1": 3.6,
+    "secondary_stat_90": 16.5,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_57642_1747848942",
+    "type": "weapon",
+    "id": 10,
+    "name": "Cashflow Supervision",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "base_atk_1": 48.0,
+    "base_atk_90": 674.0,
+    "secondary_stat_type": "CRIT Rate%",
+    "secondary_stat_1": 4.8,
+    "secondary_stat_90": 22.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_46619_1747848942",
+    "type": "weapon",
+    "id": 11,
+    "name": "Crane's Echoing Call",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "base_atk_1": 49.0,
+    "base_atk_90": 741.0,
+    "secondary_stat_type": "ATK%",
+    "secondary_stat_1": 3.6,
+    "secondary_stat_90": 16.5,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_42124_1747848942",
+    "type": "weapon",
+    "id": 12,
+    "name": "Crimson Moon's Semblance",
+    "weapon_type": "Lanza",
+    "rarity": 5,
+    "base_atk_1": 48.0,
+    "base_atk_90": 674.0,
+    "secondary_stat_type": "CRIT Rate%",
+    "secondary_stat_1": 4.8,
+    "secondary_stat_90": 22.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_53479_1747848942",
+    "type": "weapon",
+    "id": 13,
+    "name": "Elegy for the End",
+    "weapon_type": "Arco",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "ER%",
+    "secondary_stat_1": 12.0,
+    "secondary_stat_90": 55.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_15580_1747848942",
+    "type": "weapon",
+    "id": 14,
+    "name": "Engulfing Lightning",
+    "weapon_type": "Lanza",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "ER%",
+    "secondary_stat_1": 12.0,
+    "secondary_stat_90": 55.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_95319_1747848942",
+    "type": "weapon",
+    "id": 15,
+    "name": "Everlasting Moonglow",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "HP%",
+    "secondary_stat_1": 10.8,
+    "secondary_stat_90": 49.6,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_93200_1747848942",
+    "type": "weapon",
+    "id": 16,
+    "name": "Fang of the Mountain King",
+    "weapon_type": "Mandoble",
+    "rarity": 5,
+    "base_atk_1": 49.0,
+    "base_atk_90": 741.0,
+    "secondary_stat_type": "CRIT Rate%",
+    "secondary_stat_1": 2.4,
+    "secondary_stat_90": 11.0,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_25637_1747848942",
+    "type": "weapon",
+    "id": 17,
+    "name": "Freedom-Sworn",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "EM",
+    "secondary_stat_1": 43.0,
+    "secondary_stat_90": 198.0,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_63339_1747848942",
+    "type": "weapon",
+    "id": 18,
+    "name": "Haran Geppaku Futsu",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "CRIT Rate%",
+    "secondary_stat_1": 7.2,
+    "secondary_stat_90": 33.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_84242_1747848942",
+    "type": "weapon",
+    "id": 19,
+    "name": "Hunter's Path",
+    "weapon_type": "Arco",
+    "rarity": 5,
+    "base_atk_1": 44.0,
+    "base_atk_90": 542.0,
+    "secondary_stat_type": "CRIT Rate%",
+    "secondary_stat_1": 9.6,
+    "secondary_stat_90": 44.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_45404_1747848942",
+    "type": "weapon",
+    "id": 20,
+    "name": "jadefall's Splendor",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "HP%",
+    "secondary_stat_1": 10.8,
+    "secondary_stat_90": 49.6,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_30393_1747848942",
+    "type": "weapon",
+    "id": 21,
+    "name": "Kagura's Verity",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "CRIT DMG%",
+    "secondary_stat_1": 14.4,
+    "secondary_stat_90": 66.2,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_17699_1747848942",
+    "type": "weapon",
+    "id": 22,
+    "name": "Key of Khaj-Nisut",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "base_atk_1": 44.0,
+    "base_atk_90": 542.0,
+    "secondary_stat_type": "HP%",
+    "secondary_stat_1": 14.4,
+    "secondary_stat_90": 66.2,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_58219_1747848942",
+    "type": "weapon",
+    "id": 23,
+    "name": "Light of Foliar Incision",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "base_atk_1": 44.0,
+    "base_atk_90": 542.0,
+    "secondary_stat_type": "CRIT DMG%",
+    "secondary_stat_1": 19.2,
+    "secondary_stat_90": 88.2,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_84700_1747848942",
+    "type": "weapon",
+    "id": 24,
+    "name": "Lost Prayer to the Sacred Winds",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "CRIT Rate%",
+    "secondary_stat_1": 7.2,
+    "secondary_stat_90": 33.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_61798_1747848942",
+    "type": "weapon",
+    "id": 25,
+    "name": "Lumidouce Elegy",
+    "weapon_type": "Lanza",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "CRIT Rate%",
+    "secondary_stat_1": 7.2,
+    "secondary_stat_90": 33.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_65302_1747848942",
+    "type": "weapon",
+    "id": 26,
+    "name": "Memory of Dust",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "ATK%",
+    "secondary_stat_1": 10.8,
+    "secondary_stat_90": 49.6,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_52065_1747848942",
+    "type": "weapon",
+    "id": 27,
+    "name": "Mistsplitter Reforged",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "base_atk_1": 48.0,
+    "base_atk_90": 674.0,
+    "secondary_stat_type": "CRIT DMG%",
+    "secondary_stat_1": 9.6,
+    "secondary_stat_90": 44.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_19824_1747848942",
+    "type": "weapon",
+    "id": 28,
+    "name": "Peak Patrol Song",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "base_atk_1": 44.0,
+    "base_atk_90": 542.0,
+    "secondary_stat_type": "DEF%",
+    "secondary_stat_1": 16.0,
+    "secondary_stat_90": 82.7,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_13881_1747848942",
+    "type": "weapon",
+    "id": 29,
+    "name": "Polar Star",
+    "weapon_type": "Arco",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "CRIT Rate%",
+    "secondary_stat_1": 7.2,
+    "secondary_stat_90": 33.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_30671_1747848942",
+    "type": "weapon",
+    "id": 30,
+    "name": "Primordial Jade Cutter",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "base_atk_1": 44.0,
+    "base_atk_90": 542.0,
+    "secondary_stat_type": "CRIT Rate%",
+    "secondary_stat_1": 9.6,
+    "secondary_stat_90": 44.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_90711_1747848942",
+    "type": "weapon",
+    "id": 31,
+    "name": "Primordial Jade Winged-Spear",
+    "weapon_type": "Lanza",
+    "rarity": 5,
+    "base_atk_1": 48.0,
+    "base_atk_90": 674.0,
+    "secondary_stat_type": "CRIT Rate%",
+    "secondary_stat_1": 4.8,
+    "secondary_stat_90": 22.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_13921_1747848942",
+    "type": "weapon",
+    "id": 32,
+    "name": "Redhorn Stonethresher",
+    "weapon_type": "Mandoble",
+    "rarity": 5,
+    "base_atk_1": 44.0,
+    "base_atk_90": 542.0,
+    "secondary_stat_type": "CRIT DMG%",
+    "secondary_stat_1": 19.2,
+    "secondary_stat_90": 88.2,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_32389_1747848942",
+    "type": "weapon",
+    "id": 33,
+    "name": "Silvershower Heartstrings",
+    "weapon_type": "Arco",
+    "rarity": 5,
+    "base_atk_1": 44.0,
+    "base_atk_90": 542.0,
+    "secondary_stat_type": "HP%",
+    "secondary_stat_1": 14.4,
+    "secondary_stat_90": 66.2,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_13636_1747848942",
+    "type": "weapon",
+    "id": 34,
+    "name": "Skyward Atlas",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "base_atk_1": 48.0,
+    "base_atk_90": 674.0,
+    "secondary_stat_type": "ATK%",
+    "secondary_stat_1": 7.2,
+    "secondary_stat_90": 33.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_67707_1747848942",
+    "type": "weapon",
+    "id": 35,
+    "name": "Skyward Blade",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "ER%",
+    "secondary_stat_1": 12.0,
+    "secondary_stat_90": 55.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_25779_1747848942",
+    "type": "weapon",
+    "id": 36,
+    "name": "Skyward Harp",
+    "weapon_type": "Arco",
+    "rarity": 5,
+    "base_atk_1": 48.0,
+    "base_atk_90": 674.0,
+    "secondary_stat_type": "CRIT Rate%",
+    "secondary_stat_1": 4.8,
+    "secondary_stat_90": 22.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_83041_1747848942",
+    "type": "weapon",
+    "id": 37,
+    "name": "Skyward Pride",
+    "weapon_type": "Mandoble",
+    "rarity": 5,
+    "base_atk_1": 48.0,
+    "base_atk_90": 674.0,
+    "secondary_stat_type": "ER%",
+    "secondary_stat_1": 8.0,
+    "secondary_stat_90": 36.8,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_67386_1747848942",
+    "type": "weapon",
+    "id": 38,
+    "name": "Skyward Spine",
+    "weapon_type": "Lanza",
+    "rarity": 5,
+    "base_atk_1": 48.0,
+    "base_atk_90": 674.0,
+    "secondary_stat_type": "ER%",
+    "secondary_stat_1": 8.0,
+    "secondary_stat_90": 36.8,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_47534_1747848942",
+    "type": "weapon",
+    "id": 39,
+    "name": "Song of Broken Pines",
+    "weapon_type": "Mandoble",
+    "rarity": 5,
+    "base_atk_1": 49.0,
+    "base_atk_90": 741.0,
+    "secondary_stat_type": "Daño Físico%",
+    "secondary_stat_1": 4.5,
+    "secondary_stat_90": 20.7,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_19588_1747848942",
+    "type": "weapon",
+    "id": 40,
+    "name": "Splendor of Tranquil Waters",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "base_atk_1": 44.0,
+    "base_atk_90": 542.0,
+    "secondary_stat_type": "CRIT DMG%",
+    "secondary_stat_1": 19.2,
+    "secondary_stat_90": 88.2,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_74227_1747848942",
+    "type": "weapon",
+    "id": 41,
+    "name": "Staff of Homa",
+    "weapon_type": "Lanza",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "CRIT DMG%",
+    "secondary_stat_1": 14.4,
+    "secondary_stat_90": 66.2,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_18688_1747848942",
+    "type": "weapon",
+    "id": 42,
+    "name": "Staff of the Scarlet Sands",
+    "weapon_type": "Lanza",
+    "rarity": 5,
+    "base_atk_1": 44.0,
+    "base_atk_90": 542.0,
+    "secondary_stat_type": "CRIT Rate%",
+    "secondary_stat_1": 9.6,
+    "secondary_stat_90": 44.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_20658_1747848942",
+    "type": "weapon",
+    "id": 43,
+    "name": "Starcaller's Watch",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "base_atk_1": 44.0,
+    "base_atk_90": 542.0,
+    "secondary_stat_type": "EM",
+    "secondary_stat_1": 58.0,
+    "secondary_stat_90": 265.0,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_36371_1747848942",
+    "type": "weapon",
+    "id": 44,
+    "name": "Summit Shaper",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "ATK%",
+    "secondary_stat_1": 10.8,
+    "secondary_stat_90": 49.6,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_31369_1747848942",
+    "type": "weapon",
+    "id": 45,
+    "name": "Sunny Morning Sleep-In",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "base_atk_1": 44.0,
+    "base_atk_90": 542.0,
+    "secondary_stat_type": "EM",
+    "secondary_stat_1": 58.0,
+    "secondary_stat_90": 265.0,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_68506_1747848942",
+    "type": "weapon",
+    "id": 46,
+    "name": "Surf's Up",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "base_atk_1": 44.0,
+    "base_atk_90": 542.0,
+    "secondary_stat_type": "CRIT DMG%",
+    "secondary_stat_1": 19.2,
+    "secondary_stat_90": 88.2,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_29268_1747848942",
+    "type": "weapon",
+    "id": 47,
+    "name": "The First Great Magic",
+    "weapon_type": "Arco",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "CRIT DMG%",
+    "secondary_stat_1": 14.4,
+    "secondary_stat_90": 66.2,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_10272_1747848942",
+    "type": "weapon",
+    "id": 48,
+    "name": "The Unforged",
+    "weapon_type": "Mandoble",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "ATK%",
+    "secondary_stat_1": 10.8,
+    "secondary_stat_90": 49.6,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_23268_1747848942",
+    "type": "weapon",
+    "id": 49,
+    "name": "Thrundering Pulse",
+    "weapon_type": "Arco",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "CRIT DMG%",
+    "secondary_stat_1": 14.4,
+    "secondary_stat_90": 66.2,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_22527_1747848942",
+    "type": "weapon",
+    "id": 50,
+    "name": "Tome of Eternal Flow",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "base_atk_1": 44.0,
+    "base_atk_90": 542.0,
+    "secondary_stat_type": "CRIT DMG%",
+    "secondary_stat_1": 19.2,
+    "secondary_stat_90": 88.2,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_24877_1747848942",
+    "type": "weapon",
+    "id": 51,
+    "name": "Tulaytullah's Rememberance",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "base_atk_1": 48.0,
+    "base_atk_90": 674.0,
+    "secondary_stat_type": "CRIT DMG%",
+    "secondary_stat_1": 9.6,
+    "secondary_stat_90": 44.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_73702_1747848942",
+    "type": "weapon",
+    "id": 52,
+    "name": "Uruku Misugiri",
+    "weapon_type": "Espada",
+    "rarity": 5,
+    "base_atk_1": 44.0,
+    "base_atk_90": 542.0,
+    "secondary_stat_type": "CRIT DMG%",
+    "secondary_stat_1": 19.2,
+    "secondary_stat_90": 88.2,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_66058_1747848942",
+    "type": "weapon",
+    "id": 53,
+    "name": "Veredict",
+    "weapon_type": "Mandoble",
+    "rarity": 5,
+    "base_atk_1": 48.0,
+    "base_atk_90": 674.0,
+    "secondary_stat_type": "CRIT Rate%",
+    "secondary_stat_1": 4.8,
+    "secondary_stat_90": 22.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_90921_1747848942",
+    "type": "weapon",
+    "id": 54,
+    "name": "Vivid Notions",
+    "weapon_type": "Catalizador",
+    "rarity": 5,
+    "base_atk_1": 48.0,
+    "base_atk_90": 674.0,
+    "secondary_stat_type": "CRIT DMG%",
+    "secondary_stat_1": 9.6,
+    "secondary_stat_90": 44.1,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_72628_1747848942",
+    "type": "weapon",
+    "id": 55,
+    "name": "Vortex Vanquisher",
+    "weapon_type": "Lanza",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "ATK%",
+    "secondary_stat_1": 10.8,
+    "secondary_stat_90": 49.6,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_13178_1747848942",
+    "type": "weapon",
+    "id": 56,
+    "name": "Wolf's Gravestone",
+    "weapon_type": "Mandoble",
+    "rarity": 5,
+    "base_atk_1": 46.0,
+    "base_atk_90": 608.0,
+    "secondary_stat_type": "ATK%",
+    "secondary_stat_1": 10.8,
+    "secondary_stat_90": 49.6,
+    "obtain_method": "Gacha"
+  },
+  {
+    "_id": "id_31316_1747848942",
+    "type": "artifact_set",
+    "id": 1,
+    "name": "Ritual Antiguo de la Nobleza",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Flor Real"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Pluma Real"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Reloj de Bolsillo Real"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "urna Plateada Real"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Mascara Real"
+      }
+    ],
+    "bonus_2pc": "Daño de Habilidad Definitiva +20%",
+    "bonus_4pc": "Después de lanzar una Habilidad Definitiva, aumenta el ATQ de todos los miembros del equipo en un 20% durante 12s. Este efecto no puede acumularse.",
+    "recommended_for": [
+      "Chasca",
+      "Arataki Itto",
+      "Yae Miko"
+    ]
+  },
+  {
+    "_id": "id_57384_1747848942",
+    "type": "artifact_set",
+    "id": 2,
+    "name": "Caballería Sanguinaria",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Corazon de Hierro Sanguinario"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Pluma Oscura Sanguinaria"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Reloj del Caballero"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Cáliz del Caballero Sanguinario"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Mascara de Hierro Sanguinaria"
+      }
+    ],
+    "bonus_2pc": "Daño Fisico +25%",
+    "bonus_4pc": "Derrotar a un enemigo hace que no consumas Aguante al lanzar un Ataque Cargado, y que el daño de Ataque Cargado aumente en un 50% durante 10 s.",
+    "recommended_for": [
+      "Iansan",
+      "Xinyian",
+      "Noelle"
+    ]
+  },
+  {
+    "_id": "id_54693_1747848942",
+    "type": "artifact_set",
+    "id": 3,
+    "name": "Doncella Amada",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Corazón Distante de la Doncella"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Recuerdos de la Doncella"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Juventud Pasaje de la Docella"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Pasatiempo de la Docella"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Belleza Desvanecida de la Doncella"
+      }
+    ],
+    "bonus_2pc": "Aumenta en un 15% la curación realizada",
+    "bonus_4pc": "El uso de una Habilidad Elemental o Definitiva aumenta en un 20% la curación recibida de todos los miembros del equipo durante 10 s.",
+    "recommended_for": [
+      "Albedo",
+      "Xiangling",
+      "Iansan"
+    ]
+  },
+  {
+    "_id": "id_92266_1747848942",
+    "type": "artifact_set",
+    "id": 4,
+    "name": "Sombra verde Esmeralda",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Recuerdo de Flores Verde Esmeralda"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Pluma de la Cazadora Verde Esmeralda"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Serenidad de la Cazadora Verde Esmeralda"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Cantimplura de la Cazadora Verde Esmeralda"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Sombrero de la Cazadora Verde Esmeralda"
+      }
+    ],
+    "bonus_2pc": "Bono de Daño Anemo +15%",
+    "bonus_4pc": "Aumenta el daño de Torbellino en un 60%. Dependiendo del tipo elemental que tenga, disminuye la RES Elemental correspondiente del enemigo en un 40% durante 10 s.",
+    "recommended_for": [
+      "Trotamundos",
+      "Venti",
+      "Chasca"
+    ]
+  },
+  {
+    "_id": "id_69719_1747848942",
+    "type": "artifact_set",
+    "id": 5,
+    "name": "Petra Arcaica",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Flor del Acantilado Agrietado"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Pluma de la Cordillera Escarpada"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Relog de Sol de jade Sempiterno"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Cáliz del Escutor de Montañas"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Máscara de Basalto Inerte"
+      }
+    ],
+    "bonus_2pc": "Bono de Daño Geo +15%",
+    "bonus_4pc": "Al obtener un cristal creado a través de la reacción de Cristalización, todos los miembros del equipo obtienen durante 10 s un 35% de Bono de Daño Elemental del elemento que causó dicha reacción. Solo se puede obtener un tipo de Bono de Daño Elemental a la vez.",
+    "recommended_for": [
+      "Chiori",
+      "Kachina",
+      "Noelle"
+    ]
+  },
+  {
+    "_id": "id_57287_1747848942",
+    "type": "artifact_set",
+    "id": 6,
+    "name": "Retroceso del Meteorito",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Flor de la Noche de Verano"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Gran Final de la Noche de Verano"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Reloj de la Noche de Verano"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Globo de Agua de la Noche de Verano"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Máscara de la Noche de Verano"
+      }
+    ],
+    "bonus_2pc": "Protección de Escudo +35%",
+    "bonus_4pc": "Los Ataque Normales y Cargados obtienen un 40% de daño adicional mientras estés bajo la protección de un escudo.",
+    "recommended_for": [
+      "Xilonen",
+      "Tartaglia",
+      "Nahida"
+    ]
+  },
+  {
+    "_id": "id_51532_1747848942",
+    "type": "artifact_set",
+    "id": 7,
+    "name": "Domador de Truenos",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Corazón del Domador de Truenos"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Pluma del Domador de Truenos"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Tiempo del Domador de Truenos"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Cáliz del Domador de Truenos"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Corona del Domador de Truenos"
+      }
+    ],
+    "bonus_2pc": "Aumenta la RES Electro un 40%",
+    "bonus_4pc": "Aumenta el daño contra enemigos afectados por Electro un 35%",
+    "recommended_for": [
+      "Clorinde",
+      "Lisa",
+      "Dori"
+    ]
+  },
+  {
+    "_id": "id_37917_1747848942",
+    "type": "artifact_set",
+    "id": 8,
+    "name": "Furia del Trueno",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Misericordia del Pájaro del Trueno"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Superviviente de la Catátrofe"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Reloj de Arena del Trueno"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Presagio de la Tormenta"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Corona del Invocador de Truenos"
+      }
+    ],
+    "bonus_2pc": "Bono de Daño Electro +15%",
+    "bonus_4pc": "Aumenta en un 40% el daño infligido por Sobrecarga, Electrocargado, Superconductor y Sobreflorecimiento, y aumenta en un 20% el bono de daño generado por Intensificación. Al causar una de estas reacciones o una reacción de Aceleración, el TdE de la Habilidad Elemental se reduce en 1 s. Solo puede ocurrir una vez cada 0.8 s.",
+    "recommended_for": [
+      "Varesa",
+      "Iansan",
+      "Yae Miko"
+    ]
+  },
+  {
+    "_id": "id_82173_1747848942",
+    "type": "artifact_set",
+    "id": 9,
+    "name": "Virtuoso Corredor de Lava",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Determinación del Corredor de Lava"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Liberación del Corredor de Lava"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Tormento del Corredor de Lava"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Despertar del Corredor de Lava"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Sabiduría del Corredor de Lava"
+      }
+    ],
+    "bonus_2pc": "Res Pyro +40%",
+    "bonus_4pc": "Aumenta en un 35% el daño contra los enemigos afectados por Pyro.",
+    "recommended_for": [
+      "Diluc",
+      "Xiangling",
+      "Chevreuse"
+    ]
+  },
+  {
+    "_id": "id_19281_1747848942",
+    "type": "artifact_set",
+    "id": 10,
+    "name": "Bruja Carmesí en Llamas",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Flor en Llamas de la Bruja"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Pluma Ardiente de la Bruja"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Fin de los Tiempos de la Bruja"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Llama del Corazón de la Bruja"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Sombrero Abrasador de la Bruja"
+      }
+    ],
+    "bonus_2pc": "Bono de Daño Pyro +15%",
+    "bonus_4pc": "Aumenta el daño causado por Sobrecarga, Quemadura y Crepitar en un 40%, y el de Vaporización y Derretido en un 15%. El uso de una Habilidad Elemental aumenta los efectos del conjunto de 2 piezas en un 50% durante 10 s. Puede acumularse hasta un máximo de 3 veces.",
+    "recommended_for": [
+      "Chevreuse",
+      "Gaming",
+      "Xinyian"
+    ]
+  },
+  {
+    "_id": "id_96708_1747848942",
+    "type": "artifact_set",
+    "id": 11,
+    "name": "Nómada del Invierno",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Anhelo de la Ventisca"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Obstinación Perforahielos"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Retorno a las Tierras del Hielo"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Orgullo del Invierno"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Eco de la Escarcha"
+      }
+    ],
+    "bonus_2pc": "Bono de Daño Cryo +15%",
+    "bonus_4pc": "Aumenta en un 20% la Prob. CRIT contra los enemigos afectados por Cryo. Si el enemigo está Congelado, la Prob. CRIT aumentará en un 20% adicional.",
+    "recommended_for": [
+      "Chongyun",
+      "Charlotte",
+      "Wriothesley"
+    ]
+  },
+  {
+    "_id": "id_14495_1747848942",
+    "type": "artifact_set",
+    "id": 12,
+    "name": "Corazón de las Profundidades",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Broche Dorado"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Vrisa de los Recuerdos"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Brújula de Colbre Resistente"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Cáliz de las Profundidades"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Gorro del Capitán Manchado de Vino"
+      }
+    ],
+    "bonus_2pc": "Bono de Daño Hydro +15%",
+    "bonus_4pc": "Tras usar la Habilidad Elemental, aumenta el daño de Ataque Normal y Ataque Cargado en un 30% durante 15 s.",
+    "recommended_for": [
+      "Xinqiu",
+      "Yelan",
+      "Mona"
+    ]
+  },
+  {
+    "_id": "id_54690_1747848942",
+    "type": "artifact_set",
+    "id": 13,
+    "name": "Tenacidad de la Geormada",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Flor del Honor"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Pluma de Guerra Ceremonial"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Reloj de Sol de Oricalco"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Copa del Juramento"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Yelmo Vetusto del General"
+      }
+    ],
+    "bonus_2pc": "Vida +20%",
+    "bonus_4pc": "Cuando una Habilidad Elemental golpea a un enemigo, el ATQ de todos los personajes del equipo cercanos aumenta en un 20% y su Protección de Escudo aumenta en un 30% durante 3 . Este efecto puede tener lugar cada 0.5 s y se activa incluso cuando el personaje que lleva equipado este conjunto de artefactos está en tu equipo pero no en combate.",
+    "recommended_for": [
+      "Eula",
+      "Razor",
+      "Sangonomiya Kokomi"
+    ]
+  },
+  {
+    "_id": "id_39710_1747848942",
+    "type": "artifact_set",
+    "id": 14,
+    "name": "Llamas Albinas",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Flor Inmaculada"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Pluma del Doctor Sabio"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Momento de Cese"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Cáliz de la Transcendencia"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Máscara de la Burla"
+      }
+    ],
+    "bonus_2pc": "Daño Físico +25%",
+    "bonus_4pc": "Al atacar a un enemigo con una Habilidad Elemental, el ATQ aumenta en un 9% durante 7 s. Este efecto puede acumularse hasta 2 veces y activarse cada 0.3 s. Al alcanzar 2 acumulaciones, el efecto de dos piezas del conjunto aumenta en un 100% veces.",
+    "recommended_for": [
+      "Noelle",
+      "Xinyian",
+      "Sacarosa"
+    ]
+  },
+  {
+    "_id": "id_87443_1747848942",
+    "type": "artifact_set",
+    "id": 15,
+    "name": "Reminiscencia de la Purificación",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Flor del Entrelazamiento"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Flecha de la Nostalgia"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Reloj de la Transitoriedad"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Corazón de la Esperanza"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Máscara de la Mutabilidad"
+      }
+    ],
+    "bonus_2pc": "ATQ +18%",
+    "bonus_4pc": "Si el personaje tiene 15 pts. de Energía Elemental o más, perderá 15 pts. al realizar una Habilidad Elemental y el daño infligido con los Ataques Normales, Cargados y Descendentes aumentará en un 50% durante 10 s. Este efecto no puede activarse más de una vez simultáneamente.",
+    "recommended_for": [
+      "Diluc",
+      "Chiori",
+      "Keching"
+    ]
+  },
+  {
+    "_id": "id_34255_1747848942",
+    "type": "artifact_set",
+    "id": 16,
+    "name": "Emblema de Destino",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Guardamano del Honor"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Pluma de la Laceración"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Inrou de la Tempestad"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Cáliz Escarlata"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Casco Ornamentado"
+      }
+    ],
+    "bonus_2pc": "Recarga de Energía +20%",
+    "bonus_4pc": "Aumenta el daño infligido con la Habilidad Definitiva en una cantidad equivalente al 25% de la Recarga de Energía. Se puede obtener un aumento del 75% como máximo.",
+    "recommended_for": [
+      "Furina",
+      "Albedo",
+      "Kaveh"
+    ]
+  },
+  {
+    "_id": "id_36842_1747848942",
+    "type": "artifact_set",
+    "id": 17,
+    "name": "Cáscara de Sueños Opulentos",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "era del Esplendor"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Pluma de la Opulencia"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Canto de la Vida"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Calabaza del Despertar"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Sombrero del Trotamundos"
+      }
+    ],
+    "bonus_2pc": "DEF +30%",
+    "bonus_4pc": "El personaje que equipe este conjunto de artefactos obtendrá el efecto de 'curiosidad' en las siguientes circunstancias: al golpear a un enemigo con un ataque Geo, obtiene una carga, lo cual solo puede ocurrir una vez cada 0.3 s; mientras está en tu equipo pero no en combate, obtiene una carga cada 3 s. Este efecto puede acumularse hasta 4 veces, y cada carga aumenta en un 6% la DEF y otorga un 6% de Bono de Daño Geo. Si en 6 s no obtiene una carga de curiosidad, el personaje perderá una acumulación.",
+    "recommended_for": [
+      "Albedo",
+      "Xilonen",
+      "Chiori"
+    ]
+  },
+  {
+    "_id": "id_10187_1747848942",
+    "type": "artifact_set",
+    "id": 18,
+    "name": "Perla Oceánica",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Flor marina"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Pluma del Palacio de las Profundidades"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Cauri de ña Despedida"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Jaula de Perlas"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Corona de Watatsumi"
+      }
+    ],
+    "bonus_2pc": "Bono de Curación +15%",
+    "bonus_4pc": "Cuando el personaje que equipa este conjunto de artefactos cura a otro, crea el efecto de 'burbuja marina' durante 3 s, el cual registra la cantidad de Vida regenerada (incluida la regenerada por encima del 100%). Tras ello, la burbuja marina estalla e inflige contra los enemigos cercanos un daño basado en el 90% de la cantidad regenerada. Este daño se calcula de manera similar al de las reacciones de Electrocargado, Superconductor, etc., pero no varía en función de la Maestría Elemental, el nivel del personaje o el bono de daño de las reacciones. Solo se puede crear una burbuja marina cada 3.5 s, la cual solo puede registrar un máximo de 30 000 pts. de Vida regenerada, incluyendo la regenerada por encima del 100%. Además, solo puede existir una burbuja marina en tu equipo al mismo tiempo. Cuando el personaje que equipa este conjunto de artefactos está en el equipo pero no en combate, también podrá activar este efecto.",
+    "recommended_for": [
+      "Sethos",
+      "Beidou",
+      "Dori"
+    ]
+  },
+  {
+    "_id": "id_23355_1747848942",
+    "type": "artifact_set",
+    "id": 19,
+    "name": "Deceso del Cinabrio",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Flor de la Vitalidad"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Pluma del Resplandor"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Reliquia Solar"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Grabación del Contrato"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Máscara Atronadora"
+      }
+    ],
+    "bonus_2pc": "ATQ +18%",
+    "bonus_4pc": "Al usar la Habilidad Definitiva, obtienes el efecto de 'destello emergente' durante 16 segundos, el cual aumenta el ATQ en un 8% y, además, hace que cada vez que el personaje pierda Vida, su ATQ aumente en un 10% adicional. Este efecto solo puede aumentar el ATQ un máximo de 4 veces de esta manera y activarse una vez cada 0.8 s. Los efectos de destello emergente se disiparán si el personaje es retirado de combate. Si el personaje vuelve a usar la Habilidad Definitiva mientras dicho efecto está activo, el destello emergente original también se disipará.",
+    "recommended_for": [
+      "Kamisato Ayaka",
+      "Venti",
+      "Tartaglia"
+    ]
+  },
+  {
+    "_id": "id_23188_1747848942",
+    "type": "artifact_set",
+    "id": 20,
+    "name": "Eco del Sacrificio",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Flor Aromaespíritu"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Hoja de Jade"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Símbolo Ceremonial"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Taza de la Fuente"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Aretes Torrenciales"
+      }
+    ],
+    "bonus_2pc": "ATQ +18%",
+    "bonus_4pc": "Al golpear a un enemigo con un Ataque Normal, hay una probabilidad del 36% de activar el efecto de 'ritual del valle', el cual aumenta el Daño de Ataque Normal en una cantidad equivalente al 70% del ATQ. Este efecto se anula 0.05 segundos después de infligir daño con un Ataque Normal. Si dicho ataque no activa ritual del valle, la probabilidad de activarlo con el siguiente golpe de Ataque Normal aumenta en un 20%. Esta activación solo puede ocurrir una vez cada 0.2 segundos.",
+    "recommended_for": [
+      "Kaeya",
+      "Xinyian",
+      "Freminet"
+    ]
+  },
+  {
+    "_id": "id_45129_1747848942",
+    "type": "artifact_set",
+    "id": 21,
+    "name": "Recuerdos del Bosque",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Visitante del Laberinto"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Sabio de la Espesura"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Fenecimiento de la Sabiduría"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Lámpara del Exilio"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Corona Láurea"
+      }
+    ],
+    "bonus_2pc": "Bono de Daño Dendro +15%",
+    "bonus_4pc": "Tras golpear a un enemigo con una Habilidad Elemental o Definitiva, la RES Dendro de dicho enemigo se reduce en un 30% durante 8 segundos. Este efecto se puede activar incluso cuando el personaje que lleva este conjunto equipado está en tu equipo pero no en combate.",
+    "recommended_for": [
+      "Emilie",
+      "Kinich",
+      "Kirara"
+    ]
+  },
+  {
+    "_id": "id_58477_1747848942",
+    "type": "artifact_set",
+    "id": 22,
+    "name": "Sueños Áureos",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Flor de Metal Onírica"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Pluma del Jusgamiento"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Tiempos Dorados"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Festín Final"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Reminiscencia del Rey del Desierto"
+      }
+    ],
+    "bonus_2pc": "Maestría Elemental +80 pts",
+    "bonus_4pc": "Tras causar una Reacción Elemental, el personaje que lleve equipado este conjunto obtiene durante 8 segundos los siguientes fortalecimientos en función de los tipos elementales de los miembros del equipo: por cada personaje del mismo tipo elemental que el portador de este conjunto, el ATQ aumenta en un 14%; por cada personaje de tipo elemental distinto al portador de este conjunto, la Maestría Elemental aumenta en 50 pts. Cada uno de estos efectos se calcula para un máximo de 3 personajes. Este efecto solo se puede activar una vez cada 8 segundos, y se activará incluso cuando el personaje que lleva este conjunto equipado esté en tu equipo pero no en combate.",
+    "recommended_for": [
+      "Iansan",
+      "Gorou",
+      "Yanfei"
+    ]
+  },
+  {
+    "_id": "id_21669_1747848942",
+    "type": "artifact_set",
+    "id": 23,
+    "name": "Épica del Pabellón del Desierto",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Inicios de la Capital de los Reyes"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Fin de los Reinos Dorados"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Reloj del Extravío"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Salvaguardia del Sueño Embriagador"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Legado del Heredero del Desierto"
+      }
+    ],
+    "bonus_2pc": "Bono de Daño Anemo +15%",
+    "bonus_4pc": "Tras golpear a un enemigo con un Ataque Cargado, la Vel. de Ataque Normal del personaje aumenta en un 10%, y el daño de Ataque Normal, Cargado y Descendente aumenta en un 40% durante 15 s.",
+    "recommended_for": [
+      "Yumemizuki Mizuki",
+      "Lan Yan",
+      "Xiao"
+    ]
+  },
+  {
+    "_id": "id_44740_1747848942",
+    "type": "artifact_set",
+    "id": 24,
+    "name": "Flor Olvidada del Paraíso",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Esplendor de la Dama Luna"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Festín del Marchitamiento"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Tiempo Estancado"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Frasco Mágico del la Confidencia"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Corona de Amastista"
+      }
+    ],
+    "bonus_2pc": "Maestría Elemental +80 pts",
+    "bonus_4pc": "Aumenta en un 40% el daño que inflige el portador de este conjunto con las reacciones de Florecimiento, Sobreflorecimiento y Crepitar. Además, cuando el portador de este conjunto causa alguna de estas reacciones, el bono anterior aumenta en un 25%. Este efecto dura 10 s, puede acumularse hasta 4 veces y ocurrir una vez por segundo. Puede activarse incluso cuando el portador del conjunto está en tu equipo pero no en combate.",
+    "recommended_for": [
+      "Kamisato Ayato",
+      "Ororon",
+      "Trotamundos"
+    ]
+  },
+  {
+    "_id": "id_19410_1747848942",
+    "type": "artifact_set",
+    "id": 25,
+    "name": "Sueño de la Ninfa",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Flor del Periplo"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Pluma del Brujo Maléfico"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Asiduidad de las Ninfas"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Fiesta del Té de la Valentía"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Monóculo del Dragón Protervo"
+      }
+    ],
+    "bonus_2pc": "Bono de daño Hydro +15%",
+    "bonus_4pc": "Tras golpear a un enemigo con un Ataque Normal, Cargado o Descendente o una Habilidad Elemental o Definitiva, se genera 1 carga de “reflejo de la ninfa” durante 8 s. Con 1/2/3 o más cargas, el ATQ aumenta en un 7/16/25% y el Bono de Daño Hydro aumenta en un 4/9/15%. Las cargas de reflejo de la ninfa creadas con un Ataque Normal, Cargado o Descendente o con la Habilidad Elemental o Definitiva son independientes entre sí.",
+    "recommended_for": [
+      "Sangonomiya Kokomi",
+      "Furina",
+      "Barbara"
+    ]
+  },
+  {
+    "_id": "id_11883_1747848942",
+    "type": "artifact_set",
+    "id": 26,
+    "name": "Fulgor de Vurukasha",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Estambre Primordial de la Jvarena"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Pluma Cromática"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Marchitamiento de Antaño"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Festín del Júbilo Inconmensurable"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Corazón Refulgente de la Jvarena"
+      }
+    ],
+    "bonus_2pc": "Vida +20%",
+    "bonus_4pc": "El daño de la Habilidad Elemental y Definitiva aumenta en un 10%. Cuando el portador de este artefacto recibe daño, el incremento de daño anteriormente mencionado aumenta en un 80% durante 5 s. Este efecto puede acumularse hasta 5 veces, cada acumulación se calcula de manera independiente y se puede activar incluso cuando el portador está en tu equipo pero no en combate.",
+    "recommended_for": [
+      "Navia",
+      "Xiangling",
+      "Kamisato Ayato"
+    ]
+  },
+  {
+    "_id": "id_30723_1747848942",
+    "type": "artifact_set",
+    "id": 27,
+    "name": "Cazador Fantasmal",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Broche Floral del Cazador"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Obertura Mestra"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Reloj del Veredicto"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Licorera del Olvido"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Semblante del Veterano"
+      }
+    ],
+    "bonus_2pc": "Daño de Atque Normal y Cargado +15%",
+    "bonus_4pc": "Cuando la Vida del personaje aumenta o disminuye, la Prob. CRIT aumenta en un 12%. Este efecto dura 5 s y puede acumularse hasta 3 veces.",
+    "recommended_for": [
+      "Yoimiya",
+      "Freminet",
+      "Clorinde"
+    ]
+  },
+  {
+    "_id": "id_32313_1747848942",
+    "type": "artifact_set",
+    "id": 28,
+    "name": "Compañía Dorada",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Variación del Ave Dorada"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Pluma del Ave Dorada"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Preludio de la Era Dorada"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Clamor de la Noche Dorada"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Condecoración de la Compañía Dorada"
+      }
+    ],
+    "bonus_2pc": "Daño de Habilidad Elemental +20%",
+    "bonus_4pc": "Aumenta en un 20% el daño infligido con la Habilidad Elemental. Además, cuando el personaje está en tu equipo pero no en combate, el daño de dicha habilidad aumenta en un 20% adicional. Este efecto se anula 2 s después de entrar en el campo de batalla.",
+    "recommended_for": [
+      "Kuki Shinobi",
+      "Candace",
+      "Bennet"
+    ]
+  },
+  {
+    "_id": "id_14195_1747848942",
+    "type": "artifact_set",
+    "id": 29,
+    "name": "Fragmento de la Armonía Fantasiosa",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Preludio de la Sinfonía Armónica"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Nocturno del Mar de Antaño"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Gran Burla del Giro del Destino"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Rapsodia del Icor Derramado"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Vals Fantasioso de la Ruina"
+      }
+    ],
+    "bonus_2pc": "ATQ +18%",
+    "bonus_4pc": "Cuando el valor de un pacto vital aumenta o disminuye, el daño que inflige el personaje aumenta en un 18%. Este efecto dura 6s y puede acumularse hasta 3 veces.",
+    "recommended_for": [
+      "Lisa",
+      "Hu Tao",
+      "Yaoyao"
+    ]
+  },
+  {
+    "_id": "id_71459_1747848942",
+    "type": "artifact_set",
+    "id": 30,
+    "name": "Ensoñación Inacabada",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Flor Secreta Rutilante"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Cola Esmeralda Descolorida"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Momento de Aprehensión"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Jarra del Gran Plan"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Corona Descoronada"
+      }
+    ],
+    "bonus_2pc": "ATQ +18%",
+    "bonus_4pc": "3s después de salir de combate, el daño infligido aumenta en un 50%. Si estando en combate han pasado más de 6s sin que haya ningún enemigo cercano quemado, dicho aumento de daño irá disminuyendo en un 10% por segundo, hasta llegar al 0%. Si hay algún enemigo cercano quemado, el daño infligido aumenta en un 10% por segundo, hasta llegar al 50%. Estos efectos se pueden activar incluso cuando el personaje que lleva equipado este conjunto de artefactos está en tu equipo pero no en uso.",
+    "recommended_for": [
+      "Beidou",
+      "Mona",
+      "Amber"
+    ]
+  },
+  {
+    "_id": "id_41197_1747848942",
+    "type": "artifact_set",
+    "id": 31,
+    "name": "Murmullo del Bosque Reverberante",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Flor Ornamental de la Abnegación"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Pluma de la Sinceridad"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Reloj de Arena de la Fidelidad"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Tintero de la Vehemencia"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Sombrero del Afecto"
+      }
+    ],
+    "bonus_2pc": "ATQ +18%",
+    "bonus_4pc": "Tras usar la Habilidad Elemental, el personaje obtiene un 20% de Bono de Daño Geo durante 10 s. Si está protegido por un escudo creado mediante la reacción de Cristalización, el Bono de Daño Geo aumenta adicionalmente en un 150%. Este aumento adicional se eliminará 1 s después de perder el escudo creado mediante Cristalización.",
+    "recommended_for": [
+      "Ninguang",
+      "Noelle",
+      "Arataki Itto"
+    ]
+  },
+  {
+    "_id": "id_46657_1747848942",
+    "type": "artifact_set",
+    "id": 32,
+    "name": "Son de Antaño",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Juramento Olvidado de Antaño"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Remembranza Fugaz de Antaño"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Tañido de Antaño"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Sueño Prometido de Antaño"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Poema Legado de Antaño"
+      }
+    ],
+    "bonus_2pc": "Bono de Curación +15%",
+    "bonus_4pc": "Cuando el portador de este conjunto realiza una curación, crea el efecto de “añoranza” durante 6 s, el cual registra la cantidad de Vida recuperada (incluyendo el exceso de curación).Al terminar la duración, el efecto de añoranza se convierte en el de 'marea de antaño', de manera que cuando tu personaje en uso golpea a un enemigo con un Ataque Normal, Cargado o Descendente o con su Habilidad Elemental o Definitiva, el daño que inflige dicho personaje aumenta en una cantidad equivalente al 8% de la cantidad de Vida recuperada y registrada por añoranza. El efecto de marea de antaño se elimina tras activarse 5 veces o después de 10 s. Por su parte, el efecto de añoranza solo puede registrar un máximo de 15 000 pts. de Vida recuperada y solo puede existir uno al mismo tiempo, pero puede registrar la Vida recuperada por varios portadores de este conjunto. Este efecto se puede activar incluso cuando el portador está en tu equipo pero no en uso.",
+    "recommended_for": [
+      "Xiangling",
+      "Kirara",
+      "Yanfei"
+    ]
+  },
+  {
+    "_id": "id_99022_1747848942",
+    "type": "artifact_set",
+    "id": 33,
+    "name": "Códice de Obsidiana",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Anhelo Xenogénico"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Raíz de la Médula Espiritual"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Mito del Reino de la Noche"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Tentempié de la Disputa"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Corona de los Santos"
+      }
+    ],
+    "bonus_2pc": "Cuando el portador de este conjunto está en uso y en el estado de bendición noctámbula, el daño que inflige aumenta en un 15%.",
+    "bonus_4pc": "Cuando el portador de este conjunto consume 1 pt. de noctambulismo mientras está en uso, su Prob. CRIT aumenta en un 40% durante 6 s. Este efecto solo se puede activar una vez cada 1 s.",
+    "recommended_for": [
+      "Tignari",
+      "Tartaglia",
+      "Neuvillette"
+    ]
+  },
+  {
+    "_id": "id_16561_1747848942",
+    "type": "artifact_set",
+    "id": 34,
+    "name": "Pergamino del Héroe de la Ciudad de las Cenizas",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Talismán del Domador de Bestias"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Distintivo de los Patrullamontañas"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Reloj de Sol Dorado de la Mistagoga"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Cáliz en Garra del Erudito Itinerante"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Máscara Emplumada del Gerrero Maligno"
+      }
+    ],
+    "bonus_2pc": "Cuando un personaje cercano del equipo causa una explosión noctámbula, el portador de este conjunto recupera 6 pts. de Energía Elemental.",
+    "bonus_4pc": "Cuando el portador de este conjunto causa una Reacción Elemental relacionada con su tipo elemental, los Bonos de Daño Elemental relacionados con esa Reacción Elemental de todos los personajes cercanos del equipo aumentan en un 12% durante 15 s. Si el portador de este conjunto está en el estado de bendición noctámbula cuando se activa este efecto, los Bonos de Daño Elemental relacionados con esa Reacción Elemental de dichos personajes aumentan en un 28% adicional durante 20 s. Estos efectos se pueden activar incluso cuando el portador está en tu equipo pero no en uso. Los bonos de daño otorgados por este conjunto de artefactos no se pueden acumular con los de otro conjunto del mismo tipo.",
+    "recommended_for": [
+      "Mualani",
+      "Kujou Sara",
+      "Furina"
+    ]
+  },
+  {
+    "_id": "id_28479_1747848942",
+    "type": "artifact_set",
+    "id": 35,
+    "name": "Réquiem del Corredor",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Canción Reverberante del Corredor"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Promesa Perdurable del Corredor"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Momento Olvidado del Corredor"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Gran Banquete del Corredor"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Corona Perdida del Corredor"
+      }
+    ],
+    "bonus_2pc": "Bono de Daño Cryo +15%",
+    "bonus_4pc": "Cuando el portador de este conjunto tiene 0 pts. de Energía Elemental, tanto el daño de su Ataque Normal como el de su Habilidad Definitiva aumentan en un 60%. Cuando dicho portador inflige daño con su Ataque Normal, el aumento de daño de la Habilidad Definitiva se anulará durante 6 s. Después de que el portador inflija daño con su Habilidad Definitiva, el aumento de daño del Ataque Normal anteriormente mencionado se anulará durante 6 s. Este efecto puede activarse incluso cuando el personaje que lleva este conjunto está en tu equipo pero no en uso.",
+    "recommended_for": [
+      "Chongyun",
+      "Laila",
+      "Charlotte"
+    ]
+  },
+  {
+    "_id": "id_15757_1747848942",
+    "type": "artifact_set",
+    "id": 36,
+    "name": "Juramento de la Noche",
+    "pieces": [
+      {
+        "type": "Flor de la Vida",
+        "name": "Juramento del Lamparero"
+      },
+      {
+        "type": "Pluma de la Muerte",
+        "name": "Pluma del Ruiseñor"
+      },
+      {
+        "type": "Reloj del Eon",
+        "name": "Campana Fúnebre del Inmortal"
+      },
+      {
+        "type": "Caliz de Eonothem",
+        "name": "Cuerno Insonoro"
+      },
+      {
+        "type": "Tiara de Logos",
+        "name": "Morrión Contaminado"
+      }
+    ],
+    "bonus_2pc": "Aumenta en un 25% el daño del Ataque Descendente.",
+    "bonus_4pc": "Cuando el portador de este conjunto golpea a un enemigo con un Ataque Descendente/Ataque Cargado/Habilidad Elemental, obtiene 1/2/2 cargas de 'resplandor eterno'. Los Ataques Descendentes, Ataques Cargados o Habilidades Elementales pueden activar este efecto una vez por segundo de forma independiente. Resplandor eterno: el daño de los Ataques Descendentes aumenta en un 15% durante 6 s. Este efecto puede acumularse hasta 5 veces y la duración de cada acumulación se calcula de manera independiente.",
+    "recommended_for": [
+      "Lan Yan",
+      "Candace",
+      "Mualani"
+    ]
+  }
+]

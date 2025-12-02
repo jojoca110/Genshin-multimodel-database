@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <!-- Definición del elemento raíz -->
+  <xs:element name="sets_artefactos">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="set" type="setType" minOccurs="1" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <!-- Tipo para el elemento set -->
+  <xs:complexType name="setType">
+    <xs:sequence>
+      <xs:element name="nombre" type="xs:string"/>
+      <xs:element name="bonus_2piezas" type="xs:string"/>
+      <xs:element name="bonus_4piezas" type="xs:string"/>
+      <xs:element name="piezas" type="piezasType"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <!-- Tipo para el elemento piezas -->
+  <xs:complexType name="piezasType">
+    <xs:sequence>
+      <xs:element name="pieza" type="piezaType" minOccurs="1" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Tipo para el elemento pieza -->
+  <xs:complexType name="piezaType">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="tipo" use="required">
+          <xs:simpleType>
+            <xs:restriction base="xs:string">
+              <xs:enumeration value="Flor de la Vida"/>
+              <xs:enumeration value="Pluma de la Muerte"/>
+              <xs:enumeration value="Reloj del Eon"/>
+              <xs:enumeration value="Caliz de Eonothem"/>
+              <xs:enumeration value="Tiara de Logos"/>
+            </xs:restriction>
+          </xs:simpleType>
+        </xs:attribute>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+</xs:schema>

@@ -1,0 +1,9 @@
+<!ELEMENT jugadores (jugador+)>
+<!ELEMENT jugador (nombre_usuario, nivel, mundo_nivel, fecha_registro, ultima_conexion)>
+<!ATTLIST jugador id CDATA #REQUIRED>
+
+<!ELEMENT nombre_usuario (#PCDATA)>
+<!ELEMENT nivel (#PCDATA)>
+<!ELEMENT mundo_nivel (#PCDATA)>
+<!ELEMENT fecha_registro (#PCDATA)>
+<!ELEMENT ultima_conexion (#PCDATA)>

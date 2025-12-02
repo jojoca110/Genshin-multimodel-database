@@ -1,0 +1,273 @@
+[
+  {
+    "_id": "id_22703_1747848942",
+    "player_id": "id_76359_1747848942",
+    "username": "TravelerMain",
+    "total_combats": 44,
+    "victories": 44,
+    "defeats": 0,
+    "total_resin_used": 1340,
+    "total_duration": 7537,
+    "avg_duration": 171.3,
+    "domain_preferences": [
+      {
+        "domain": "Teatro Apagado",
+        "visits": 7
+      },
+      {
+        "domain": "Corte de la Hibernación",
+        "visits": 4
+      },
+      {
+        "domain": "Valle de los Recuerdos",
+        "visits": 4
+      },
+      {
+        "domain": "Fortaleza Hierrofundido",
+        "visits": 3
+      },
+      {
+        "domain": "Estanque Claro y Caverna de la Montaña",
+        "visits": 3
+      }
+    ],
+    "character_usage": [
+      {
+        "character_id": 94,
+        "name": "Yun Jin",
+        "combats": 25
+      },
+      {
+        "character_id": 17,
+        "name": "Clorinde",
+        "combats": 19
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "combats": 19
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "combats": 17
+      },
+      {
+        "character_id": 18,
+        "name": "Collei",
+        "combats": 16
+      }
+    ],
+    "resources_earned": {
+      "artifacts": 83,
+      "mora": 151704,
+      "artifacts_by_set": {
+        "Son de Antaño": 3,
+        "Perla Oceánica": 4,
+        "Sueño de la Ninfa": 5,
+        "Ritual Antiguo de la Nobleza": 5,
+        "Réquiem del Corredor": 5,
+        "Deceso del Cinabrio": 1,
+        "Eco del Sacrificio": 4,
+        "Bruja Carmesí en Llamas": 3,
+        "Llamas Albinas": 4,
+        "Retroceso del Meteorito": 3,
+        "Nómada del Invierno": 2,
+        "Petra Arcaica": 2,
+        "Épica del Pabellón del Desierto": 2,
+        "Juramento de la Noche": 2,
+        "Virtuoso Corredor de Lava": 1,
+        "Sombra Verde Esmeralda": 3,
+        "Doncella Amada": 5,
+        "Caballería Sanguinaria": 3,
+        "Ensoñación Inacabada": 3,
+        "Fragmento de la Armonía Fantasiosa": 5,
+        "Pergamino del Héroe de la Ciudad de las Cenizas": 1,
+        "Códice de Obsidiana": 3,
+        "Emblema del Destino": 3,
+        "Reminiscencia de la Purificación": 1,
+        "Cáscara de Sueños Opulentos": 3,
+        "Tenacidad de la Geoarmada": 1,
+        "Flor Olvidada del Paraíso": 1,
+        "Sueños Áureos": 2,
+        "Recuerdos del Bosque": 1,
+        "Cazador Fantasmal": 1,
+        "Fulgor de Vorukasha": 1
+      }
+    }
+  },
+  {
+    "_id": "id_57083_1747848942",
+    "player_id": "id_75798_1747848942",
+    "username": "PaimonLover",
+    "total_combats": 30,
+    "victories": 25,
+    "defeats": 5,
+    "total_resin_used": 780,
+    "total_duration": 5342,
+    "avg_duration": 178.07,
+    "domain_preferences": [
+      {
+        "domain": "Corte de la Hibernación",
+        "visits": 4
+      },
+      {
+        "domain": "Aureópoli",
+        "visits": 3
+      },
+      {
+        "domain": "Terminación del Pecado",
+        "visits": 3
+      },
+      {
+        "domain": "Estanque Claro y Caverna de la Montaña",
+        "visits": 2
+      },
+      {
+        "domain": "Dominio de Guyun",
+        "visits": 2
+      }
+    ],
+    "character_usage": [
+      {
+        "character_id": 27,
+        "name": "Fishl",
+        "combats": 17
+      },
+      {
+        "character_id": 93,
+        "name": "Yumemizuki Mizuki",
+        "combats": 17
+      },
+      {
+        "character_id": 9,
+        "name": "Barbara",
+        "combats": 17
+      },
+      {
+        "character_id": 72,
+        "name": "Shikanoin Heizou",
+        "combats": 16
+      },
+      {
+        "character_id": 85,
+        "name": "Xilonen",
+        "combats": 14
+      }
+    ],
+    "resources_earned": {
+      "artifacts": 49,
+      "mora": 87515,
+      "artifacts_by_set": {
+        "Retroceso del Meteorito": 1,
+        "Cáscara de Sueños Opulentos": 4,
+        "Sombra Verde Esmeralda": 3,
+        "Reminiscencia de la Purificación": 1,
+        "Fulgor de Vorukasha": 4,
+        "Perla Oceánica": 3,
+        "Épica del Pabellón del Desierto": 3,
+        "Flor Olvidada del Paraíso": 1,
+        "Domador de Truenos": 3,
+        "Furia del Trueno": 2,
+        "Doncella Amada": 1,
+        "Códice de Obsidiana": 4,
+        "Eco del Sacrificio": 2,
+        "Deceso del Cinabrio": 2,
+        "Compañía Dorada": 4,
+        "Cazador Fantasmal": 1,
+        "Réquiem del Corredor": 1,
+        "Tenacidad de la Geoarmada": 2,
+        "Llamas Albinas": 2,
+        "Pergamino del Héroe de la Ciudad de las Cenizas": 1,
+        "Fragmento de la Armonía Fantasiosa": 1,
+        "Petra Arcaica": 1,
+        "Sueños Áureos": 2
+      }
+    }
+  },
+  {
+    "_id": "id_95709_1747848942",
+    "player_id": "id_68770_1747848942",
+    "username": "RexLapis",
+    "total_combats": 26,
+    "victories": 25,
+    "defeats": 1,
+    "total_resin_used": 740,
+    "total_duration": 4006,
+    "avg_duration": 154.08,
+    "domain_preferences": [
+      {
+        "domain": "Pico de Vindagnyr",
+        "visits": 6
+      },
+      {
+        "domain": "Teatro Apagado",
+        "visits": 4
+      },
+      {
+        "domain": "Valle entre Montañas",
+        "visits": 3
+      },
+      {
+        "domain": "Fortaleza Hierrofundido",
+        "visits": 3
+      },
+      {
+        "domain": "Jardín Estival",
+        "visits": 2
+      }
+    ],
+    "character_usage": [
+      {
+        "character_id": 29,
+        "name": "Furina",
+        "combats": 12
+      },
+      {
+        "character_id": 44,
+        "name": "Kirara",
+        "combats": 11
+      },
+      {
+        "character_id": 66,
+        "name": "Rosaria",
+        "combats": 11
+      },
+      {
+        "character_id": 23,
+        "name": "Dori",
+        "combats": 9
+      },
+      {
+        "character_id": 13,
+        "name": "Chevreuse",
+        "combats": 8
+      }
+    ],
+    "resources_earned": {
+      "artifacts": 47,
+      "mora": 85320,
+      "artifacts_by_set": {
+        "Eco del Sacrificio": 2,
+        "Deceso del Cinabrio": 3,
+        "Códice de Obsidiana": 2,
+        "Fulgor de Vorukasha": 3,
+        "Sueño de la Ninfa": 5,
+        "Corazón de las Profundidades": 7,
+        "Ensoñación Inacabada": 2,
+        "Fragmento de la Armonía Fantasiosa": 4,
+        "Reminiscencia de la Purificación": 2,
+        "Nómada del Invierno": 6,
+        "Murmullo del Bosque Reverberante": 1,
+        "Sombra Verde Esmeralda": 1,
+        "Juramento de la Noche": 2,
+        "Doncella Amada": 1,
+        "Domador de Truenos": 1,
+        "Furia del Trueno": 1,
+        "Épica del Pabellón del Desierto": 2,
+        "Flor Olvidada del Paraíso": 1,
+        "Retroceso del Meteorito": 1
+      }
+    }
+  }
+]

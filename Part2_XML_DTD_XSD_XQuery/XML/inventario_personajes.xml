@@ -1,0 +1,2851 @@
+<?xml version="1.0" ?>
+<inventario_personajes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                xsi:noNamespaceSchemaLocation="inventario_personajes.xsd">
+  <jugador id="1" nombre="TravelerMain">
+    <personajes>
+      <personaje id="1">
+        <id_personaje>19</id_personaje>
+        <nombre>Cyno</nombre>
+        <elemento>Electro</elemento>
+        <rareza>5</rareza>
+        <nivel>23</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>1</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>2</constelaciones>
+        <arma_equipada id="8">
+          <nombre>Crimson Moon's Semblance</nombre>
+          <nivel>2</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="14">
+            <nombre>Flor de Domador de Truenos</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">4.1</stat>
+              <stat tipo="ATK%">9.3</stat>
+              <stat tipo="EM">55.9</stat>
+              <stat tipo="ER%">5.8</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="12">
+            <nombre>Pluma de Doncella Amada</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF%">6.6</stat>
+              <stat tipo="CRIT DMG%">13.2</stat>
+              <stat tipo="HP%">11.0</stat>
+              <stat tipo="ATK%">9.3</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="30">
+            <nombre>Reloj de Domador de Truenos</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">53.2</stat>
+              <stat tipo="ATK">31.1</stat>
+              <stat tipo="ER%">4.5</stat>
+              <stat tipo="HP">478.0</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="54">
+            <nombre>Caliz de Domador de Truenos</nombre>
+            <nivel>0</nivel>
+            <stat_principal tipo="Electro DMG%">Electro DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">4.7</stat>
+              <stat tipo="ATK">13.6</stat>
+              <stat tipo="DEF%">6.6</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="7">
+            <nombre>Corona de Petra Arcaica</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">13.6</stat>
+              <stat tipo="HP">478.0</stat>
+              <stat tipo="ER%">5.2</stat>
+              <stat tipo="CRIT DMG%">14.8</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="2">
+        <id_personaje>17</id_personaje>
+        <nombre>Clorinde</nombre>
+        <elemento>Electro</elemento>
+        <rareza>5</rareza>
+        <nivel>60</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>2</elemental>
+          <definitiva>4</definitiva>
+        </talentos>
+        <constelaciones>0</constelaciones>
+        <arma_equipada id="4">
+          <nombre>Haran Geppaku Futsu</nombre>
+          <nivel>58</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="10">
+            <nombre>Flor de Deceso del Cinabrio</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF%">5.1</stat>
+              <stat tipo="ATK%">4.1</stat>
+              <stat tipo="CRIT DMG%">7.0</stat>
+              <stat tipo="EM">16.3</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="68">
+            <nombre>Pluma de Deceso del Cinabrio</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF%">12.4</stat>
+              <stat tipo="ER%">5.2</stat>
+              <stat tipo="HP%">11.1</stat>
+              <stat tipo="EM">16.3</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="47">
+            <nombre>Reloj de Retroceso del Meteorito</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF%">12.4</stat>
+              <stat tipo="ATK">15.6</stat>
+              <stat tipo="ATK%">15.8</stat>
+              <stat tipo="DEF">16.2</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="57">
+            <nombre>Caliz de Deceso del Cinabrio</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="Pyro DMG%">Pyro DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">50.9</stat>
+              <stat tipo="DEF%">5.1</stat>
+              <stat tipo="EM">16.3</stat>
+              <stat tipo="ATK%">11.1</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="34">
+            <nombre>Corona de Virtuoso Corredor de Lava</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">8.2</stat>
+              <stat tipo="DEF">41.6</stat>
+              <stat tipo="EM">46.6</stat>
+              <stat tipo="ER%">4.5</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="3">
+        <id_personaje>93</id_personaje>
+        <nombre>Yumemizuki Mizuki</nombre>
+        <elemento>Anemo</elemento>
+        <rareza>5</rareza>
+        <nivel>70</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>6</elemental>
+          <definitiva>4</definitiva>
+        </talentos>
+        <constelaciones>0</constelaciones>
+        <arma_equipada id="5">
+          <nombre>Memory of Dust</nombre>
+          <nivel>90</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="64">
+            <nombre>Flor de Ensoñación Inacabada</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK%">15.7</stat>
+              <stat tipo="ATK">52.4</stat>
+              <stat tipo="HP%">4.7</stat>
+              <stat tipo="CRIT DMG%">5.4</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="58">
+            <nombre>Pluma de Juramento de la Noche</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT DMG%">7.0</stat>
+              <stat tipo="CRIT Rate%">2.7</stat>
+              <stat tipo="HP%">9.9</stat>
+              <stat tipo="DEF%">7.3</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="60">
+            <nombre>Reloj de Ensoñación Inacabada</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="ER%">ER%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP">209.1</stat>
+              <stat tipo="HP%">5.2</stat>
+              <stat tipo="CRIT Rate%">3.9</stat>
+              <stat tipo="ATK%">5.2</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="20">
+            <nombre>Caliz de Murmullo del Bosque Reverberante</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">8.8</stat>
+              <stat tipo="ATK%">8.8</stat>
+              <stat tipo="ER%">6.5</stat>
+              <stat tipo="DEF">37.0</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="26">
+            <nombre>Corona de Ensoñación Inacabada</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="CRIT Rate%">CRIT Rate%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP">209.1</stat>
+              <stat tipo="DEF">16.2</stat>
+              <stat tipo="HP%">10.5</stat>
+              <stat tipo="DEF%">5.8</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="4">
+        <id_personaje>64</id_personaje>
+        <nombre>Qiqi</nombre>
+        <elemento>Cryo</elemento>
+        <rareza>5</rareza>
+        <nivel>29</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>1</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>1</constelaciones>
+        <arma_equipada id="1">
+          <nombre>Primordial Jade Cutter</nombre>
+          <nivel>58</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="16">
+            <nombre>Flor de Petra Arcaica</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT Rate%">2.7</stat>
+              <stat tipo="CRIT DMG%">13.2</stat>
+              <stat tipo="DEF%">5.8</stat>
+              <stat tipo="ATK">33.0</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="38">
+            <nombre>Pluma de Furia del Trueno</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">4.1</stat>
+              <stat tipo="ER%">6.5</stat>
+              <stat tipo="CRIT DMG%">5.4</stat>
+              <stat tipo="CRIT Rate%">2.7</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="28">
+            <nombre>Reloj de Retroceso del Meteorito</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="ER%">ER%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP">239.0</stat>
+              <stat tipo="DEF%">16.0</stat>
+              <stat tipo="CRIT DMG%">6.2</stat>
+              <stat tipo="CRIT Rate%">7.4</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="5">
+            <nombre>Caliz de Petra Arcaica</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">4.1</stat>
+              <stat tipo="ATK">56.3</stat>
+              <stat tipo="HP">268.9</stat>
+              <stat tipo="CRIT Rate%">3.9</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="4">
+            <nombre>Corona de Furia del Trueno</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">13.6</stat>
+              <stat tipo="HP%">5.8</stat>
+              <stat tipo="DEF">37.0</stat>
+              <stat tipo="HP">268.9</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="5">
+        <id_personaje>41</id_personaje>
+        <nombre>Kaveh</nombre>
+        <elemento>Dendro</elemento>
+        <rareza>4</rareza>
+        <nivel>24</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>1</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>3</constelaciones>
+        <artefactos_equipados>
+          <flor id="23">
+            <nombre>Flor de Virtuoso Corredor de Lava</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">9.3</stat>
+              <stat tipo="EM">83.9</stat>
+              <stat tipo="CRIT Rate%">3.5</stat>
+              <stat tipo="ER%">4.5</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="39">
+            <nombre>Pluma de Ritual Antiguo de la Nobleza</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK%">5.8</stat>
+              <stat tipo="CRIT Rate%">5.8</stat>
+              <stat tipo="EM">41.9</stat>
+              <stat tipo="HP%">5.8</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="45">
+            <nombre>Reloj de Perla Oceánica</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">39.6</stat>
+              <stat tipo="ER%">11.0</stat>
+              <stat tipo="HP">478.0</stat>
+              <stat tipo="ATK">33.0</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="44">
+            <nombre>Caliz de Sombra verde Esmeralda</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF%">26.3</stat>
+              <stat tipo="CRIT Rate%">3.5</stat>
+              <stat tipo="HP">298.8</stat>
+              <stat tipo="ATK">15.6</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="19">
+            <nombre>Corona de Ritual Antiguo de la Nobleza</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF%">5.8</stat>
+              <stat tipo="ATK">13.6</stat>
+              <stat tipo="ATK%">5.2</stat>
+              <stat tipo="CRIT Rate%">3.1</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="6">
+        <id_personaje>18</id_personaje>
+        <nombre>Collei</nombre>
+        <elemento>Dendro</elemento>
+        <rareza>4</rareza>
+        <nivel>80</nivel>
+        <talentos>
+          <normal>2</normal>
+          <elemental>5</elemental>
+          <definitiva>5</definitiva>
+        </talentos>
+        <constelaciones>5</constelaciones>
+        <arma_equipada id="2">
+          <nombre>Aqua Simiulacra</nombre>
+          <nivel>75</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="56">
+            <nombre>Flor de Pergamino del Héroe de la Ciudad de las Cenizas</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">54.5</stat>
+              <stat tipo="ER%">10.3</stat>
+              <stat tipo="EM">18.6</stat>
+              <stat tipo="HP%">9.9</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="41">
+            <nombre>Pluma de Son de Antaño</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">5.2</stat>
+              <stat tipo="CRIT DMG%">7.8</stat>
+              <stat tipo="HP">746.9</stat>
+              <stat tipo="EM">23.3</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="42">
+            <nombre>Reloj de Emblema de Destino</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="ER%">ER%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">19.4</stat>
+              <stat tipo="ATK%">8.8</stat>
+              <stat tipo="CRIT Rate%">7.4</stat>
+              <stat tipo="DEF">16.2</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="24">
+            <nombre>Caliz de Son de Antaño</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="Hydro DMG%">Hydro DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">5.2</stat>
+              <stat tipo="ER%">6.5</stat>
+              <stat tipo="DEF%">20.5</stat>
+              <stat tipo="ATK">15.6</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="52">
+            <nombre>Corona de Son de Antaño</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP">298.8</stat>
+              <stat tipo="ATK%">5.8</stat>
+              <stat tipo="CRIT Rate%">6.2</stat>
+              <stat tipo="CRIT DMG%">25.6</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="7">
+        <id_personaje>67</id_personaje>
+        <nombre>Sacarosa</nombre>
+        <elemento>Anemo</elemento>
+        <rareza>4</rareza>
+        <nivel>8</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>1</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>0</constelaciones>
+        <arma_equipada id="6">
+          <nombre>Surf's Up</nombre>
+          <nivel>43</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="1">
+            <nombre>Flor de Juramento de la Noche</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF%">5.1</stat>
+              <stat tipo="DEF">16.2</stat>
+              <stat tipo="HP%">9.9</stat>
+              <stat tipo="CRIT Rate%">13.2</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="11">
+            <nombre>Pluma de Cazador Fantasmal</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT DMG%">17.8</stat>
+              <stat tipo="EM">21.0</stat>
+              <stat tipo="ATK%">4.7</stat>
+              <stat tipo="HP">567.7</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="35">
+            <nombre>Reloj de Flor Olvidada del Paraíso</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">18.6</stat>
+              <stat tipo="CRIT Rate%">3.9</stat>
+              <stat tipo="HP%">5.8</stat>
+              <stat tipo="DEF">39.3</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="46">
+            <nombre>Caliz de Perla Oceánica</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="Anemo DMG%">Anemo DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">5.2</stat>
+              <stat tipo="ATK">38.8</stat>
+              <stat tipo="CRIT Rate%">7.4</stat>
+              <stat tipo="DEF">34.7</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="6">
+            <nombre>Corona de Juramento de la Noche</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">19.4</stat>
+              <stat tipo="DEF%">7.3</stat>
+              <stat tipo="ATK%">5.2</stat>
+              <stat tipo="CRIT Rate%">3.1</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="8">
+        <id_personaje>82</id_personaje>
+        <nombre>Xiangling</nombre>
+        <elemento>Pyro</elemento>
+        <rareza>4</rareza>
+        <nivel>64</nivel>
+        <talentos>
+          <normal>2</normal>
+          <elemental>2</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>3</constelaciones>
+        <arma_equipada id="9">
+          <nombre>Engulfing Lightning</nombre>
+          <nivel>76</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="17">
+            <nombre>Flor de Virtuoso Corredor de Lava</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT DMG%">5.4</stat>
+              <stat tipo="DEF">20.8</stat>
+              <stat tipo="ER%">12.3</stat>
+              <stat tipo="HP%">9.9</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="49">
+            <nombre>Pluma de Fragmento de la Armonía Fantasiosa</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">5.8</stat>
+              <stat tipo="DEF">20.8</stat>
+              <stat tipo="CRIT Rate%">2.7</stat>
+              <stat tipo="EM">74.5</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="27">
+            <nombre>Reloj de Tenacidad de la Geormada</nombre>
+            <nivel>0</nivel>
+            <stat_principal tipo="EM">EM</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT Rate%">2.7</stat>
+              <stat tipo="DEF">18.5</stat>
+              <stat tipo="ER%">5.8</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="50">
+            <nombre>Caliz de Códice de Obsidiana</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">9.9</stat>
+              <stat tipo="CRIT Rate%">6.6</stat>
+              <stat tipo="ATK">19.4</stat>
+              <stat tipo="CRIT DMG%">15.6</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="51">
+            <nombre>Corona de Virtuoso Corredor de Lava</nombre>
+            <nivel>0</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK%">4.1</stat>
+              <stat tipo="EM">18.6</stat>
+              <stat tipo="DEF%">7.3</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="9">
+        <id_personaje>38</id_personaje>
+        <nombre>Kaeya</nombre>
+        <elemento>Cryo</elemento>
+        <rareza>4</rareza>
+        <nivel>73</nivel>
+        <talentos>
+          <normal>3</normal>
+          <elemental>1</elemental>
+          <definitiva>6</definitiva>
+        </talentos>
+        <constelaciones>2</constelaciones>
+        <artefactos_equipados>
+          <flor id="55">
+            <nombre>Flor de Fulgor de Vurukasha</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK%">21.0</stat>
+              <stat tipo="DEF%">5.1</stat>
+              <stat tipo="DEF">18.5</stat>
+              <stat tipo="ATK">15.6</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="33">
+            <nombre>Pluma de Caballería Sanguinaria</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ER%">12.3</stat>
+              <stat tipo="CRIT Rate%">3.1</stat>
+              <stat tipo="EM">46.6</stat>
+              <stat tipo="HP%">9.4</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="43">
+            <nombre>Reloj de Fragmento de la Armonía Fantasiosa</nombre>
+            <nivel>0</nivel>
+            <stat_principal tipo="EM">EM</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP">209.1</stat>
+              <stat tipo="DEF%">6.6</stat>
+              <stat tipo="ATK">19.4</stat>
+              <stat tipo="HP%">4.7</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="66">
+            <nombre>Caliz de Retroceso del Meteorito</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="Físico DMG%">Físico DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF%">11.7</stat>
+              <stat tipo="ATK%">5.8</stat>
+              <stat tipo="HP">268.9</stat>
+              <stat tipo="ATK">38.8</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="22">
+            <nombre>Corona de Retroceso del Meteorito</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="CRIT Rate%">CRIT Rate%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">15.6</stat>
+              <stat tipo="ER%">6.5</stat>
+              <stat tipo="CRIT DMG%">7.8</stat>
+              <stat tipo="HP">268.9</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="10">
+        <id_personaje>11</id_personaje>
+        <nombre>Charlotte</nombre>
+        <elemento>Cryo</elemento>
+        <rareza>4</rareza>
+        <nivel>10</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>1</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>3</constelaciones>
+        <arma_equipada id="7">
+          <nombre>Everlasting Moonglow</nombre>
+          <nivel>57</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="40">
+            <nombre>Flor de Eco del Sacrificio</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">5.8</stat>
+              <stat tipo="ATK">35.0</stat>
+              <stat tipo="ER%">11.0</stat>
+              <stat tipo="ATK%">16.2</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="61">
+            <nombre>Pluma de Emblema de Destino</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">16.2</stat>
+              <stat tipo="DEF%">16.0</stat>
+              <stat tipo="HP">268.9</stat>
+              <stat tipo="CRIT Rate%">6.6</stat>
+            </stats_secundarios>
+          </pluma>
+          <caliz id="8">
+            <nombre>Caliz de Réquiem del Corredor</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">35.0</stat>
+              <stat tipo="DEF%">5.8</stat>
+              <stat tipo="EM">46.6</stat>
+              <stat tipo="HP">268.9</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="9">
+            <nombre>Corona de Cazador Fantasmal</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT DMG%">26.4</stat>
+              <stat tipo="DEF">16.2</stat>
+              <stat tipo="ER%">9.7</stat>
+              <stat tipo="EM">21.0</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="11">
+        <id_personaje>86</id_personaje>
+        <nombre>Xinqiu</nombre>
+        <elemento>Hydro</elemento>
+        <rareza>4</rareza>
+        <nivel>57</nivel>
+        <talentos>
+          <normal>2</normal>
+          <elemental>1</elemental>
+          <definitiva>2</definitiva>
+        </talentos>
+        <constelaciones>1</constelaciones>
+        <artefactos_equipados>
+          <flor id="2">
+            <nombre>Flor de Domador de Truenos</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">21.0</stat>
+              <stat tipo="HP%">11.0</stat>
+              <stat tipo="CRIT DMG%">6.2</stat>
+              <stat tipo="ATK%">5.8</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="25">
+            <nombre>Pluma de Emblema de Destino</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">9.4</stat>
+              <stat tipo="CRIT Rate%">3.9</stat>
+              <stat tipo="DEF">18.5</stat>
+              <stat tipo="ATK%">4.7</stat>
+            </stats_secundarios>
+          </pluma>
+          <caliz id="65">
+            <nombre>Caliz de Deceso del Cinabrio</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="EM">EM</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">19.4</stat>
+              <stat tipo="CRIT DMG%">13.2</stat>
+              <stat tipo="HP%">11.0</stat>
+              <stat tipo="DEF%">7.3</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="3">
+            <nombre>Corona de Compañía Dorada</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT Rate%">3.5</stat>
+              <stat tipo="EM">21.0</stat>
+              <stat tipo="DEF">20.8</stat>
+              <stat tipo="CRIT DMG%">35.8</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="12">
+        <id_personaje>94</id_personaje>
+        <nombre>Yun Jin</nombre>
+        <elemento>Geo</elemento>
+        <rareza>4</rareza>
+        <nivel>64</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>1</elemental>
+          <definitiva>3</definitiva>
+        </talentos>
+        <constelaciones>5</constelaciones>
+        <arma_equipada id="10">
+          <nombre>Crimson Moon's Semblance</nombre>
+          <nivel>55</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="48">
+            <nombre>Flor de Petra Arcaica</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">20.8</stat>
+              <stat tipo="CRIT DMG%">14.0</stat>
+              <stat tipo="ATK%">4.7</stat>
+              <stat tipo="EM">34.9</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="13">
+            <nombre>Pluma de Ritual Antiguo de la Nobleza</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">18.6</stat>
+              <stat tipo="DEF">20.8</stat>
+              <stat tipo="ATK%">4.1</stat>
+              <stat tipo="DEF%">5.8</stat>
+            </stats_secundarios>
+          </pluma>
+          <caliz id="36">
+            <nombre>Caliz de Doncella Amada</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="Geo DMG%">Geo DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT DMG%">7.8</stat>
+              <stat tipo="ATK%">4.7</stat>
+              <stat tipo="EM">18.6</stat>
+              <stat tipo="HP%">4.7</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="67">
+            <nombre>Corona de Reminiscencia de la Purificación</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="CRIT DMG%">CRIT DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">10.5</stat>
+              <stat tipo="HP">507.9</stat>
+              <stat tipo="DEF%">11.6</stat>
+              <stat tipo="ATK">52.5</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="13">
+        <id_personaje>72</id_personaje>
+        <nombre>Shikanoin Heizou</nombre>
+        <elemento>Anemo</elemento>
+        <rareza>4</rareza>
+        <nivel>72</nivel>
+        <talentos>
+          <normal>6</normal>
+          <elemental>5</elemental>
+          <definitiva>3</definitiva>
+        </talentos>
+        <constelaciones>1</constelaciones>
+        <artefactos_equipados>
+          <flor id="31">
+            <nombre>Flor de Caballería Sanguinaria</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT DMG%">11.6</stat>
+              <stat tipo="HP%">4.7</stat>
+              <stat tipo="DEF%">10.2</stat>
+              <stat tipo="EM">23.3</stat>
+            </stats_secundarios>
+          </flor>
+          <corona id="15">
+            <nombre>Corona de Corazón de las Profundidades</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="CRIT DMG%">CRIT DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">19.4</stat>
+              <stat tipo="CRIT Rate%">3.1</stat>
+              <stat tipo="DEF">23.1</stat>
+              <stat tipo="HP%">15.8</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="14">
+        <id_personaje>70</id_personaje>
+        <nombre>Sethos</nombre>
+        <elemento>Electro</elemento>
+        <rareza>4</rareza>
+        <nivel>40</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>1</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>1</constelaciones>
+        <arma_equipada id="3">
+          <nombre>Aqua Simiulacra</nombre>
+          <nivel>90</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="18">
+            <nombre>Flor de Fulgor de Vurukasha</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">15.6</stat>
+              <stat tipo="EM">23.3</stat>
+              <stat tipo="DEF">20.8</stat>
+              <stat tipo="HP%">5.8</stat>
+            </stats_secundarios>
+          </flor>
+          <corona id="59">
+            <nombre>Corona de Tenacidad de la Geormada</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">4.7</stat>
+              <stat tipo="CRIT Rate%">2.7</stat>
+              <stat tipo="ER%">12.3</stat>
+              <stat tipo="DEF">20.8</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+    </personajes>
+  </jugador>
+  <jugador id="2" nombre="PaimonLover">
+    <personajes>
+      <personaje id="1">
+        <id_personaje>52</id_personaje>
+        <nombre>Lyney</nombre>
+        <elemento>Pyro</elemento>
+        <rareza>5</rareza>
+        <nivel>55</nivel>
+        <talentos>
+          <normal>2</normal>
+          <elemental>2</elemental>
+          <definitiva>2</definitiva>
+        </talentos>
+        <constelaciones>0</constelaciones>
+        <arma_equipada id="7">
+          <nombre>Skyward Harp</nombre>
+          <nivel>83</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="34">
+            <nombre>Flor de Sueño de la Ninfa</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK%">4.7</stat>
+              <stat tipo="ER%">5.8</stat>
+              <stat tipo="DEF">44.0</stat>
+              <stat tipo="EM">35.0</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="9">
+            <nombre>Pluma de Deceso del Cinabrio</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ER%">5.8</stat>
+              <stat tipo="DEF">20.8</stat>
+              <stat tipo="ATK%">14.7</stat>
+              <stat tipo="EM">51.2</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="36">
+            <nombre>Reloj de Sueño de la Ninfa</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF%">6.6</stat>
+              <stat tipo="DEF">18.5</stat>
+              <stat tipo="CRIT Rate%">10.5</stat>
+              <stat tipo="CRIT DMG%">14.0</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="5">
+            <nombre>Caliz de Sueño de la Ninfa</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT Rate%">5.8</stat>
+              <stat tipo="DEF%">14.6</stat>
+              <stat tipo="HP">448.1</stat>
+              <stat tipo="CRIT DMG%">14.8</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="11">
+            <nombre>Corona de Deceso del Cinabrio</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="Bono Curación%">Bono Curación%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT Rate%">2.7</stat>
+              <stat tipo="ER%">14.2</stat>
+              <stat tipo="DEF%">19.0</stat>
+              <stat tipo="CRIT DMG%">7.0</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="2">
+        <id_personaje>85</id_personaje>
+        <nombre>Xilonen</nombre>
+        <elemento>Geo</elemento>
+        <rareza>5</rareza>
+        <nivel>20</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>1</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>0</constelaciones>
+        <arma_equipada id="2">
+          <nombre>Peak Patrol Song</nombre>
+          <nivel>45</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="10">
+            <nombre>Flor de Ensoñación Inacabada</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT Rate%">3.5</stat>
+              <stat tipo="HP%">11.0</stat>
+              <stat tipo="CRIT DMG%">20.2</stat>
+              <stat tipo="ATK%">9.9</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="46">
+            <nombre>Pluma de Tenacidad de la Geormada</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">14.5</stat>
+              <stat tipo="DEF">16.2</stat>
+              <stat tipo="ATK%">14.6</stat>
+              <stat tipo="ER%">6.5</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="40">
+            <nombre>Reloj de Deceso del Cinabrio</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">62.9</stat>
+              <stat tipo="DEF">16.2</stat>
+              <stat tipo="ATK">52.5</stat>
+              <stat tipo="CRIT Rate%">3.1</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="30">
+            <nombre>Caliz de Sombra verde Esmeralda</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="Cryo DMG%">Cryo DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">39.3</stat>
+              <stat tipo="HP">507.9</stat>
+              <stat tipo="DEF%">7.3</stat>
+              <stat tipo="CRIT DMG%">12.4</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="16">
+            <nombre>Corona de Sombra verde Esmeralda</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP">567.7</stat>
+              <stat tipo="DEF%">10.9</stat>
+              <stat tipo="EM">55.9</stat>
+              <stat tipo="CRIT Rate%">3.1</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="3">
+        <id_personaje>93</id_personaje>
+        <nombre>Yumemizuki Mizuki</nombre>
+        <elemento>Anemo</elemento>
+        <rareza>5</rareza>
+        <nivel>54</nivel>
+        <talentos>
+          <normal>2</normal>
+          <elemental>1</elemental>
+          <definitiva>2</definitiva>
+        </talentos>
+        <constelaciones>1</constelaciones>
+        <arma_equipada id="15">
+          <nombre>Skyward Atlas</nombre>
+          <nivel>20</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="43">
+            <nombre>Flor de Emblema de Destino</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">4.7</stat>
+              <stat tipo="ATK">33.0</stat>
+              <stat tipo="DEF">20.8</stat>
+              <stat tipo="CRIT DMG%">7.0</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="2">
+            <nombre>Pluma de Llamas Albinas</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">4.7</stat>
+              <stat tipo="DEF%">5.8</stat>
+              <stat tipo="DEF">20.8</stat>
+              <stat tipo="EM">23.3</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="32">
+            <nombre>Reloj de Sueños Áureos</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">23.3</stat>
+              <stat tipo="CRIT DMG%">14.0</stat>
+              <stat tipo="HP">448.1</stat>
+              <stat tipo="DEF">39.3</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="25">
+            <nombre>Caliz de Caballería Sanguinaria</nombre>
+            <nivel>0</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">4.7</stat>
+              <stat tipo="ATK">17.5</stat>
+              <stat tipo="EM">18.6</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="1">
+            <nombre>Corona de Caballería Sanguinaria</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">18.6</stat>
+              <stat tipo="CRIT Rate%">3.1</stat>
+              <stat tipo="HP%">4.7</stat>
+              <stat tipo="ATK">17.5</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="4">
+        <id_personaje>9</id_personaje>
+        <nombre>Barbara</nombre>
+        <elemento>Hydro</elemento>
+        <rareza>4</rareza>
+        <nivel>57</nivel>
+        <talentos>
+          <normal>2</normal>
+          <elemental>1</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>0</constelaciones>
+        <arma_equipada id="13">
+          <nombre>Kagura's Verity</nombre>
+          <nivel>1</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="3">
+            <nombre>Flor de Recuerdos del Bosque</nombre>
+            <nivel>0</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">13.6</stat>
+              <stat tipo="ER%">4.5</stat>
+              <stat tipo="DEF%">7.3</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="23">
+            <nombre>Pluma de Fragmento de la Armonía Fantasiosa</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">4.1</stat>
+              <stat tipo="HP">209.1</stat>
+              <stat tipo="EM">23.3</stat>
+              <stat tipo="CRIT DMG%">7.8</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="45">
+            <nombre>Reloj de Furia del Trueno</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ER%">5.8</stat>
+              <stat tipo="DEF%">12.4</stat>
+              <stat tipo="HP">209.1</stat>
+              <stat tipo="CRIT Rate%">7.0</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="37">
+            <nombre>Caliz de Recuerdos del Bosque</nombre>
+            <nivel>0</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF%">7.3</stat>
+              <stat tipo="CRIT Rate%">3.9</stat>
+              <stat tipo="DEF">18.5</stat>
+              <stat tipo="ATK%">4.1</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="12">
+            <nombre>Corona de Corazón de las Profundidades</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">23.1</stat>
+              <stat tipo="HP">478.0</stat>
+              <stat tipo="CRIT DMG%">13.2</stat>
+              <stat tipo="EM">65.3</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="5">
+        <id_personaje>27</id_personaje>
+        <nombre>Fishl</nombre>
+        <elemento>Electro</elemento>
+        <rareza>4</rareza>
+        <nivel>28</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>1</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>4</constelaciones>
+        <arma_equipada id="6">
+          <nombre>The First Great Magic</nombre>
+          <nivel>55</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="24">
+            <nombre>Flor de Son de Antaño</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">33.1</stat>
+              <stat tipo="HP%">5.2</stat>
+              <stat tipo="ER%">5.2</stat>
+              <stat tipo="CRIT Rate%">3.1</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="41">
+            <nombre>Pluma de Emblema de Destino</nombre>
+            <nivel>0</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">5.2</stat>
+              <stat tipo="ATK%">4.7</stat>
+              <stat tipo="DEF%">6.6</stat>
+              <stat tipo="DEF">16.2</stat>
+            </stats_secundarios>
+          </pluma>
+          <caliz id="26">
+            <nombre>Caliz de Perla Oceánica</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT DMG%">12.4</stat>
+              <stat tipo="ATK%">5.8</stat>
+              <stat tipo="HP">985.9</stat>
+              <stat tipo="CRIT Rate%">2.7</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="19">
+            <nombre>Corona de Son de Antaño</nombre>
+            <nivel>0</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">4.1</stat>
+              <stat tipo="CRIT Rate%">3.9</stat>
+              <stat tipo="ATK%">5.8</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="6">
+        <id_personaje>94</id_personaje>
+        <nombre>Yun Jin</nombre>
+        <elemento>Geo</elemento>
+        <rareza>4</rareza>
+        <nivel>41</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>1</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>1</constelaciones>
+        <arma_equipada id="11">
+          <nombre>Staff of the Scarlet Sands</nombre>
+          <nivel>51</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="7">
+            <nombre>Flor de Retroceso del Meteorito</nombre>
+            <nivel>0</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">20.8</stat>
+              <stat tipo="CRIT Rate%">3.9</stat>
+              <stat tipo="CRIT DMG%">7.8</stat>
+            </stats_secundarios>
+          </flor>
+          <caliz id="4">
+            <nombre>Caliz de Virtuoso Corredor de Lava</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="Cryo DMG%">Cryo DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">20.4</stat>
+              <stat tipo="HP">298.8</stat>
+              <stat tipo="ATK">36.9</stat>
+              <stat tipo="CRIT DMG%">13.2</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="20">
+            <nombre>Corona de Pergamino del Héroe de la Ciudad de las Cenizas</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT DMG%">13.2</stat>
+              <stat tipo="HP">268.9</stat>
+              <stat tipo="CRIT Rate%">2.7</stat>
+              <stat tipo="EM">16.3</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="7">
+        <id_personaje>63</id_personaje>
+        <nombre>Ororon</nombre>
+        <elemento>Electro</elemento>
+        <rareza>4</rareza>
+        <nivel>10</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>1</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>3</constelaciones>
+        <artefactos_equipados>
+          <flor id="33">
+            <nombre>Flor de Domador de Truenos</nombre>
+            <nivel>0</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK%">4.7</stat>
+              <stat tipo="ATK">19.4</stat>
+              <stat tipo="CRIT DMG%">5.4</stat>
+            </stats_secundarios>
+          </flor>
+          <caliz id="42">
+            <nombre>Caliz de Réquiem del Corredor</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="Dendro DMG%">Dendro DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ER%">4.5</stat>
+              <stat tipo="DEF">34.7</stat>
+              <stat tipo="EM">21.0</stat>
+              <stat tipo="ATK%">4.1</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="44">
+            <nombre>Corona de Nómada del Invierno</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">31.2</stat>
+              <stat tipo="CRIT DMG%">15.6</stat>
+              <stat tipo="DEF">20.8</stat>
+              <stat tipo="ATK%">9.9</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="8">
+        <id_personaje>34</id_personaje>
+        <nombre>Iansan</nombre>
+        <elemento>Electro</elemento>
+        <rareza>4</rareza>
+        <nivel>60</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>3</elemental>
+          <definitiva>3</definitiva>
+        </talentos>
+        <constelaciones>0</constelaciones>
+        <arma_equipada id="5">
+          <nombre>Lumidouce Elegy</nombre>
+          <nivel>79</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <caliz id="6">
+            <nombre>Caliz de Sueño de la Ninfa</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">16.3</stat>
+              <stat tipo="HP%">10.5</stat>
+              <stat tipo="HP">209.1</stat>
+              <stat tipo="CRIT Rate%">3.5</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="39">
+            <nombre>Corona de Doncella Amada</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">18.6</stat>
+              <stat tipo="ATK">13.6</stat>
+              <stat tipo="HP">478.0</stat>
+              <stat tipo="CRIT Rate%">12.0</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="9">
+        <id_personaje>72</id_personaje>
+        <nombre>Shikanoin Heizou</nombre>
+        <elemento>Anemo</elemento>
+        <rareza>4</rareza>
+        <nivel>21</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>1</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>1</constelaciones>
+        <arma_equipada id="16">
+          <nombre>A Thousand Floating Dreams</nombre>
+          <nivel>57</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <caliz id="8">
+            <nombre>Caliz de Corazón de las Profundidades</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="Anemo DMG%">Anemo DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">36.9</stat>
+              <stat tipo="HP">298.8</stat>
+              <stat tipo="CRIT Rate%">3.5</stat>
+              <stat tipo="EM">23.3</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="18">
+            <nombre>Corona de Sombra verde Esmeralda</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">39.6</stat>
+              <stat tipo="CRIT Rate%">3.1</stat>
+              <stat tipo="HP%">10.5</stat>
+              <stat tipo="DEF">69.3</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+    </personajes>
+  </jugador>
+  <jugador id="3" nombre="RexLapis">
+    <personajes>
+      <personaje id="1">
+        <id_personaje>29</id_personaje>
+        <nombre>Furina</nombre>
+        <elemento>Hydro</elemento>
+        <rareza>5</rareza>
+        <nivel>83</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>2</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>0</constelaciones>
+        <arma_equipada id="18">
+          <nombre>Peak Patrol Song</nombre>
+          <nivel>15</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="1">
+            <nombre>Flor de Fragmento de la Armonía Fantasiosa</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">16.3</stat>
+              <stat tipo="CRIT Rate%">9.7</stat>
+              <stat tipo="ER%">12.3</stat>
+              <stat tipo="CRIT DMG%">12.4</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="43">
+            <nombre>Pluma de Fragmento de la Armonía Fantasiosa</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">39.6</stat>
+              <stat tipo="HP%">9.3</stat>
+              <stat tipo="CRIT DMG%">15.6</stat>
+              <stat tipo="DEF">18.5</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="26">
+            <nombre>Reloj de Ritual Antiguo de la Nobleza</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">35.0</stat>
+              <stat tipo="HP">268.9</stat>
+              <stat tipo="ATK%">8.8</stat>
+              <stat tipo="ER%">11.7</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="46">
+            <nombre>Caliz de Fragmento de la Armonía Fantasiosa</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="Físico DMG%">Físico DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT Rate%">6.2</stat>
+              <stat tipo="ER%">4.5</stat>
+              <stat tipo="HP">956.0</stat>
+              <stat tipo="HP%">10.5</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="22">
+            <nombre>Corona de Fragmento de la Armonía Fantasiosa</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP">717.0</stat>
+              <stat tipo="CRIT DMG%">20.2</stat>
+              <stat tipo="EM">18.6</stat>
+              <stat tipo="HP%">5.8</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="2">
+        <id_personaje>27</id_personaje>
+        <nombre>Fishl</nombre>
+        <elemento>Electro</elemento>
+        <rareza>4</rareza>
+        <nivel>28</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>1</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>0</constelaciones>
+        <arma_equipada id="4">
+          <nombre>Skyward Harp</nombre>
+          <nivel>17</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="67">
+            <nombre>Flor de Son de Antaño</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">5.2</stat>
+              <stat tipo="EM">16.3</stat>
+              <stat tipo="DEF%">12.4</stat>
+              <stat tipo="DEF">41.6</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="92">
+            <nombre>Pluma de Deceso del Cinabrio</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT Rate%">10.9</stat>
+              <stat tipo="HP">268.9</stat>
+              <stat tipo="CRIT DMG%">14.0</stat>
+              <stat tipo="DEF">41.6</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="4">
+            <nombre>Reloj de Deceso del Cinabrio</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">23.1</stat>
+              <stat tipo="ER%">6.5</stat>
+              <stat tipo="DEF%">6.6</stat>
+              <stat tipo="CRIT Rate%">10.9</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="29">
+            <nombre>Caliz de Deceso del Cinabrio</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ER%">11.6</stat>
+              <stat tipo="CRIT DMG%">6.2</stat>
+              <stat tipo="HP">537.8</stat>
+              <stat tipo="EM">18.6</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="71">
+            <nombre>Corona de Deceso del Cinabrio</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">18.6</stat>
+              <stat tipo="CRIT DMG%">12.4</stat>
+              <stat tipo="ATK">31.2</stat>
+              <stat tipo="DEF%">13.1</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="3">
+        <id_personaje>87</id_personaje>
+        <nombre>Xinyian</nombre>
+        <elemento>Pyro</elemento>
+        <rareza>4</rareza>
+        <nivel>58</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>1</elemental>
+          <definitiva>2</definitiva>
+        </talentos>
+        <constelaciones>0</constelaciones>
+        <arma_equipada id="3">
+          <nombre>A Thousand Blazing Suns</nombre>
+          <nivel>73</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="36">
+            <nombre>Flor de Cáscara de Sueños Opulentos</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">21.0</stat>
+              <stat tipo="DEF%">18.2</stat>
+              <stat tipo="CRIT DMG%">6.2</stat>
+              <stat tipo="ATK%">14.0</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="94">
+            <nombre>Pluma de Cáscara de Sueños Opulentos</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK%">4.7</stat>
+              <stat tipo="CRIT DMG%">5.4</stat>
+              <stat tipo="HP%">5.8</stat>
+              <stat tipo="DEF%">5.8</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="21">
+            <nombre>Reloj de Cáscara de Sueños Opulentos</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">39.3</stat>
+              <stat tipo="HP%">11.0</stat>
+              <stat tipo="ATK%">11.1</stat>
+              <stat tipo="ATK">33.0</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="7">
+            <nombre>Caliz de Cáscara de Sueños Opulentos</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="Anemo DMG%">Anemo DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT Rate%">3.9</stat>
+              <stat tipo="ER%">4.5</stat>
+              <stat tipo="DEF%">13.1</stat>
+              <stat tipo="HP%">4.1</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="74">
+            <nombre>Corona de Petra Arcaica</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="CRIT DMG%">CRIT DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">17.5</stat>
+              <stat tipo="HP">507.9</stat>
+              <stat tipo="DEF%">13.1</stat>
+              <stat tipo="HP%">15.7</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="4">
+        <id_personaje>44</id_personaje>
+        <nombre>Kirara</nombre>
+        <elemento>Dendro</elemento>
+        <rareza>4</rareza>
+        <nivel>54</nivel>
+        <talentos>
+          <normal>2</normal>
+          <elemental>1</elemental>
+          <definitiva>2</definitiva>
+        </talentos>
+        <constelaciones>5</constelaciones>
+        <arma_equipada id="16">
+          <nombre>Light of Foliar Incision</nombre>
+          <nivel>55</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="10">
+            <nombre>Flor de Sueños Áureos</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">16.3</stat>
+              <stat tipo="DEF%">18.2</stat>
+              <stat tipo="HP%">14.1</stat>
+              <stat tipo="DEF">20.8</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="53">
+            <nombre>Pluma de Sueños Áureos</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT Rate%">6.6</stat>
+              <stat tipo="DEF">18.5</stat>
+              <stat tipo="HP">209.1</stat>
+              <stat tipo="ATK%">5.2</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="69">
+            <nombre>Reloj de Sueños Áureos</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">39.3</stat>
+              <stat tipo="HP">209.1</stat>
+              <stat tipo="CRIT DMG%">7.0</stat>
+              <stat tipo="ATK">15.6</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="86">
+            <nombre>Caliz de Sueños Áureos</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="Físico DMG%">Físico DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT Rate%">3.9</stat>
+              <stat tipo="ER%">12.3</stat>
+              <stat tipo="ATK">48.7</stat>
+              <stat tipo="HP">298.8</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="13">
+            <nombre>Corona de Corazón de las Profundidades</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">18.1</stat>
+              <stat tipo="CRIT Rate%">3.1</stat>
+              <stat tipo="CRIT DMG%">14.0</stat>
+              <stat tipo="DEF%">10.9</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="5">
+        <id_personaje>23</id_personaje>
+        <nombre>Dori</nombre>
+        <elemento>Electro</elemento>
+        <rareza>4</rareza>
+        <nivel>70</nivel>
+        <talentos>
+          <normal>5</normal>
+          <elemental>3</elemental>
+          <definitiva>6</definitiva>
+        </talentos>
+        <constelaciones>2</constelaciones>
+        <arma_equipada id="9">
+          <nombre>Wolf's Gravestone</nombre>
+          <nivel>90</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="39">
+            <nombre>Flor de Ritual Antiguo de la Nobleza</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">16.2</stat>
+              <stat tipo="EM">39.6</stat>
+              <stat tipo="ATK%">10.4</stat>
+              <stat tipo="ATK">48.6</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="44">
+            <nombre>Pluma de Ritual Antiguo de la Nobleza</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT Rate%">3.5</stat>
+              <stat tipo="HP">448.1</stat>
+              <stat tipo="DEF%">13.2</stat>
+              <stat tipo="HP%">8.8</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="78">
+            <nombre>Reloj de Pergamino del Héroe de la Ciudad de las Cenizas</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK%">8.2</stat>
+              <stat tipo="CRIT DMG%">19.4</stat>
+              <stat tipo="DEF%">18.2</stat>
+              <stat tipo="DEF">16.2</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="59">
+            <nombre>Caliz de Ritual Antiguo de la Nobleza</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="Pyro DMG%">Pyro DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">44.3</stat>
+              <stat tipo="ATK">19.4</stat>
+              <stat tipo="HP">537.8</stat>
+              <stat tipo="ER%">9.0</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="50">
+            <nombre>Corona de Pergamino del Héroe de la Ciudad de las Cenizas</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK%">5.2</stat>
+              <stat tipo="EM">21.0</stat>
+              <stat tipo="CRIT DMG%">6.2</stat>
+              <stat tipo="CRIT Rate%">10.1</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="6">
+        <id_personaje>22</id_personaje>
+        <nombre>Diona</nombre>
+        <elemento>Cryo</elemento>
+        <rareza>4</rareza>
+        <nivel>51</nivel>
+        <talentos>
+          <normal>2</normal>
+          <elemental>1</elemental>
+          <definitiva>2</definitiva>
+        </talentos>
+        <constelaciones>0</constelaciones>
+        <arma_equipada id="6">
+          <nombre>Thrundering Pulse</nombre>
+          <nivel>24</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="34">
+            <nombre>Flor de Flor Olvidada del Paraíso</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">29.2</stat>
+              <stat tipo="ER%">12.3</stat>
+              <stat tipo="DEF">67.2</stat>
+              <stat tipo="HP%">11.0</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="8">
+            <nombre>Pluma de Sueño de la Ninfa</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">80.9</stat>
+              <stat tipo="ER%">11.7</stat>
+              <stat tipo="ATK%">4.1</stat>
+              <stat tipo="HP%">4.1</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="31">
+            <nombre>Reloj de Son de Antaño</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">13.4</stat>
+              <stat tipo="CRIT Rate%">7.4</stat>
+              <stat tipo="DEF">16.2</stat>
+              <stat tipo="EM">23.3</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="75">
+            <nombre>Caliz de Sueño de la Ninfa</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">16.2</stat>
+              <stat tipo="ATK%">10.5</stat>
+              <stat tipo="HP">717.0</stat>
+              <stat tipo="EM">39.6</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="9">
+            <nombre>Corona de Son de Antaño</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK%">5.2</stat>
+              <stat tipo="HP">298.8</stat>
+              <stat tipo="CRIT Rate%">6.6</stat>
+              <stat tipo="DEF">18.5</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="7">
+        <id_personaje>89</id_personaje>
+        <nombre>Yanfei</nombre>
+        <elemento>Pyro</elemento>
+        <rareza>4</rareza>
+        <nivel>1</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>1</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>0</constelaciones>
+        <arma_equipada id="20">
+          <nombre>Crane's Echoing Call</nombre>
+          <nivel>6</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="51">
+            <nombre>Flor de Recuerdos del Bosque</nombre>
+            <nivel>0</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">19.4</stat>
+              <stat tipo="ATK%">4.1</stat>
+              <stat tipo="CRIT Rate%">3.1</stat>
+              <stat tipo="DEF">18.5</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="55">
+            <nombre>Pluma de Épica del Pabellón del Desierto</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF%">16.0</stat>
+              <stat tipo="CRIT Rate%">7.4</stat>
+              <stat tipo="EM">39.6</stat>
+              <stat tipo="HP%">4.1</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="42">
+            <nombre>Reloj de Épica del Pabellón del Desierto</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF%">6.6</stat>
+              <stat tipo="EM">39.6</stat>
+              <stat tipo="HP">567.6</stat>
+              <stat tipo="ER%">16.1</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="23">
+            <nombre>Caliz de Épica del Pabellón del Desierto</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="Geo DMG%">Geo DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">17.5</stat>
+              <stat tipo="DEF">20.8</stat>
+              <stat tipo="ATK%">11.1</stat>
+              <stat tipo="CRIT DMG%">5.4</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="6">
+            <nombre>Corona de Épica del Pabellón del Desierto</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">18.5</stat>
+              <stat tipo="ATK">13.6</stat>
+              <stat tipo="HP%">12.9</stat>
+              <stat tipo="CRIT DMG%">15.6</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="8">
+        <id_personaje>30</id_personaje>
+        <nombre>Gaming</nombre>
+        <elemento>Pyro</elemento>
+        <rareza>4</rareza>
+        <nivel>3</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>1</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>4</constelaciones>
+        <arma_equipada id="13">
+          <nombre>Redhorn Stonethresher</nombre>
+          <nivel>80</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="38">
+            <nombre>Flor de Fulgor de Vurukasha</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">5.8</stat>
+              <stat tipo="DEF">16.2</stat>
+              <stat tipo="EM">21.0</stat>
+              <stat tipo="CRIT Rate%">3.9</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="19">
+            <nombre>Pluma de Fulgor de Vurukasha</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT DMG%">14.0</stat>
+              <stat tipo="HP%">19.3</stat>
+              <stat tipo="ATK%">5.8</stat>
+              <stat tipo="ER%">4.5</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="25">
+            <nombre>Reloj de Domador de Truenos</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">16.3</stat>
+              <stat tipo="ATK%">5.8</stat>
+              <stat tipo="HP%">5.2</stat>
+              <stat tipo="HP">209.1</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="52">
+            <nombre>Caliz de Fulgor de Vurukasha</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="Pyro DMG%">Pyro DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ER%">5.8</stat>
+              <stat tipo="CRIT DMG%">13.2</stat>
+              <stat tipo="HP%">4.7</stat>
+              <stat tipo="DEF%">7.3</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="95">
+            <nombre>Corona de Petra Arcaica</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT DMG%">6.2</stat>
+              <stat tipo="HP">717.0</stat>
+              <stat tipo="ATK%">11.0</stat>
+              <stat tipo="ER%">14.2</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="9">
+        <id_personaje>54</id_personaje>
+        <nombre>Mika</nombre>
+        <elemento>Cryo</elemento>
+        <rareza>4</rareza>
+        <nivel>1</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>1</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>0</constelaciones>
+        <arma_equipada id="10">
+          <nombre>Skyward Spine</nombre>
+          <nivel>2</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="64">
+            <nombre>Flor de Juramento de la Noche</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">4.1</stat>
+              <stat tipo="ER%">6.5</stat>
+              <stat tipo="DEF">18.5</stat>
+              <stat tipo="ATK">31.1</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="2">
+            <nombre>Pluma de Juramento de la Noche</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">39.3</stat>
+              <stat tipo="DEF%">12.4</stat>
+              <stat tipo="HP%">10.5</stat>
+              <stat tipo="CRIT DMG%">7.8</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="33">
+            <nombre>Reloj de Recuerdos del Bosque</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="EM">EM</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">17.5</stat>
+              <stat tipo="CRIT Rate%">3.9</stat>
+              <stat tipo="ER%">11.0</stat>
+              <stat tipo="HP">448.1</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="82">
+            <nombre>Caliz de Recuerdos del Bosque</nombre>
+            <nivel>0</nivel>
+            <stat_principal tipo="Electro DMG%">Electro DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF%">5.1</stat>
+              <stat tipo="CRIT Rate%">3.9</stat>
+              <stat tipo="HP">268.9</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="11">
+            <nombre>Corona de Juramento de la Noche</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT Rate%">9.7</stat>
+              <stat tipo="CRIT DMG%">7.0</stat>
+              <stat tipo="EM">21.0</stat>
+              <stat tipo="DEF%">7.3</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="10">
+        <id_personaje>18</id_personaje>
+        <nombre>Collei</nombre>
+        <elemento>Dendro</elemento>
+        <rareza>4</rareza>
+        <nivel>51</nivel>
+        <talentos>
+          <normal>2</normal>
+          <elemental>1</elemental>
+          <definitiva>2</definitiva>
+        </talentos>
+        <constelaciones>0</constelaciones>
+        <arma_equipada id="7">
+          <nombre>Silvershower Heartstrings</nombre>
+          <nivel>54</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="99">
+            <nombre>Flor de Sombra verde Esmeralda</nombre>
+            <nivel>0</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ER%">5.2</stat>
+              <stat tipo="DEF">20.8</stat>
+              <stat tipo="CRIT DMG%">6.2</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="96">
+            <nombre>Pluma de Retroceso del Meteorito</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT DMG%">7.8</stat>
+              <stat tipo="ATK%">9.4</stat>
+              <stat tipo="EM">51.2</stat>
+              <stat tipo="CRIT Rate%">6.6</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="18">
+            <nombre>Reloj de Sombra verde Esmeralda</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">4.1</stat>
+              <stat tipo="ATK%">11.1</stat>
+              <stat tipo="EM">23.3</stat>
+              <stat tipo="CRIT Rate%">2.7</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="88">
+            <nombre>Caliz de Sombra verde Esmeralda</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="Dendro DMG%">Dendro DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">19.4</stat>
+              <stat tipo="CRIT Rate%">10.5</stat>
+              <stat tipo="DEF%">11.7</stat>
+              <stat tipo="DEF">64.8</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="97">
+            <nombre>Corona de Emblema de Destino</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT Rate%">10.5</stat>
+              <stat tipo="CRIT DMG%">10.8</stat>
+              <stat tipo="ATK">13.6</stat>
+              <stat tipo="DEF%">17.5</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="11">
+        <id_personaje>66</id_personaje>
+        <nombre>Rosaria</nombre>
+        <elemento>Cryo</elemento>
+        <rareza>4</rareza>
+        <nivel>90</nivel>
+        <talentos>
+          <normal>8</normal>
+          <elemental>10</elemental>
+          <definitiva>5</definitiva>
+        </talentos>
+        <constelaciones>2</constelaciones>
+        <arma_equipada id="15">
+          <nombre>Staff of the Scarlet Sands</nombre>
+          <nivel>90</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="85">
+            <nombre>Flor de Códice de Obsidiana</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT Rate%">10.9</stat>
+              <stat tipo="DEF%">12.4</stat>
+              <stat tipo="HP%">5.2</stat>
+              <stat tipo="DEF">20.8</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="17">
+            <nombre>Pluma de Recuerdos del Bosque</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF%">5.1</stat>
+              <stat tipo="CRIT Rate%">10.5</stat>
+              <stat tipo="EM">62.9</stat>
+              <stat tipo="DEF">18.5</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="60">
+            <nombre>Reloj de Murmullo del Bosque Reverberante</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">37.0</stat>
+              <stat tipo="CRIT Rate%">3.1</stat>
+              <stat tipo="CRIT DMG%">14.8</stat>
+              <stat tipo="ER%">10.3</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="58">
+            <nombre>Caliz de Fragmento de la Armonía Fantasiosa</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">15.6</stat>
+              <stat tipo="EM">39.6</stat>
+              <stat tipo="HP%">9.3</stat>
+              <stat tipo="DEF">37.0</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="30">
+            <nombre>Corona de Códice de Obsidiana</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="CRIT DMG%">CRIT DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">5.8</stat>
+              <stat tipo="ER%">6.5</stat>
+              <stat tipo="EM">46.6</stat>
+              <stat tipo="DEF">39.3</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="12">
+        <id_personaje>65</id_personaje>
+        <nombre>Razor</nombre>
+        <elemento>Electro</elemento>
+        <rareza>4</rareza>
+        <nivel>62</nivel>
+        <talentos>
+          <normal>3</normal>
+          <elemental>4</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>0</constelaciones>
+        <artefactos_equipados>
+          <flor id="98">
+            <nombre>Flor de Domador de Truenos</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">9.3</stat>
+              <stat tipo="EM">16.3</stat>
+              <stat tipo="CRIT DMG%">25.6</stat>
+              <stat tipo="DEF">23.1</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="57">
+            <nombre>Pluma de Domador de Truenos</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK%">9.3</stat>
+              <stat tipo="EM">23.3</stat>
+              <stat tipo="HP%">9.9</stat>
+              <stat tipo="DEF%">10.9</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="54">
+            <nombre>Reloj de Pergamino del Héroe de la Ciudad de las Cenizas</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ER%">16.2</stat>
+              <stat tipo="CRIT Rate%">2.7</stat>
+              <stat tipo="EM">21.0</stat>
+              <stat tipo="CRIT DMG%">6.2</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="89">
+            <nombre>Caliz de Domador de Truenos</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK%">4.7</stat>
+              <stat tipo="EM">39.6</stat>
+              <stat tipo="HP%">4.7</stat>
+              <stat tipo="ATK">17.5</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="76">
+            <nombre>Corona de Pergamino del Héroe de la Ciudad de las Cenizas</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="CRIT DMG%">CRIT DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">42.8</stat>
+              <stat tipo="HP">298.8</stat>
+              <stat tipo="ATK%">5.2</stat>
+              <stat tipo="EM">18.6</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="13">
+        <id_personaje>90</id_personaje>
+        <nombre>Yaoyao</nombre>
+        <elemento>Dendro</elemento>
+        <rareza>4</rareza>
+        <nivel>69</nivel>
+        <talentos>
+          <normal>2</normal>
+          <elemental>2</elemental>
+          <definitiva>2</definitiva>
+        </talentos>
+        <constelaciones>5</constelaciones>
+        <artefactos_equipados>
+          <flor id="73">
+            <nombre>Flor de Nómada del Invierno</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">15.2</stat>
+              <stat tipo="DEF%">10.2</stat>
+              <stat tipo="ATK">35.0</stat>
+              <stat tipo="CRIT DMG%">7.0</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="16">
+            <nombre>Pluma de Sueño de la Ninfa</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK%">5.8</stat>
+              <stat tipo="HP%">4.1</stat>
+              <stat tipo="CRIT DMG%">15.6</stat>
+              <stat tipo="CRIT Rate%">7.8</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="83">
+            <nombre>Reloj de Flor Olvidada del Paraíso</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="EM">EM</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT Rate%">2.7</stat>
+              <stat tipo="HP">836.5</stat>
+              <stat tipo="HP%">4.7</stat>
+              <stat tipo="ATK%">4.7</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="35">
+            <nombre>Caliz de Petra Arcaica</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">16.8</stat>
+              <stat tipo="ATK">37.0</stat>
+              <stat tipo="ER%">5.8</stat>
+              <stat tipo="CRIT DMG%">13.2</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="80">
+            <nombre>Corona de Son de Antaño</nombre>
+            <nivel>0</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK%">5.8</stat>
+              <stat tipo="CRIT DMG%">7.8</stat>
+              <stat tipo="DEF%">5.8</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="14">
+        <id_personaje>10</id_personaje>
+        <nombre>Candace</nombre>
+        <elemento>Hydro</elemento>
+        <rareza>4</rareza>
+        <nivel>69</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>2</elemental>
+          <definitiva>3</definitiva>
+        </talentos>
+        <constelaciones>6</constelaciones>
+        <artefactos_equipados>
+          <flor id="65">
+            <nombre>Flor de Retroceso del Meteorito</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">18.6</stat>
+              <stat tipo="DEF">34.7</stat>
+              <stat tipo="HP%">4.7</stat>
+              <stat tipo="ER%">6.5</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="14">
+            <nombre>Pluma de Eco del Sacrificio</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF%">13.1</stat>
+              <stat tipo="ATK%">11.0</stat>
+              <stat tipo="CRIT DMG%">10.8</stat>
+              <stat tipo="HP%">10.5</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="37">
+            <nombre>Reloj de Caballería Sanguinaria</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">43.9</stat>
+              <stat tipo="CRIT DMG%">5.4</stat>
+              <stat tipo="ER%">6.5</stat>
+              <stat tipo="HP%">4.1</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="20">
+            <nombre>Caliz de Retroceso del Meteorito</nombre>
+            <nivel>0</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP">209.1</stat>
+              <stat tipo="DEF">20.8</stat>
+              <stat tipo="DEF%">6.6</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="24">
+            <nombre>Corona de Réquiem del Corredor</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="EM">EM</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">33.0</stat>
+              <stat tipo="ER%">10.4</stat>
+              <stat tipo="DEF">41.6</stat>
+              <stat tipo="DEF%">13.2</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="15">
+        <id_personaje>69</id_personaje>
+        <nombre>Sayu</nombre>
+        <elemento>Anemo</elemento>
+        <rareza>4</rareza>
+        <nivel>85</nivel>
+        <talentos>
+          <normal>3</normal>
+          <elemental>5</elemental>
+          <definitiva>7</definitiva>
+        </talentos>
+        <constelaciones>0</constelaciones>
+        <artefactos_equipados>
+          <flor id="28">
+            <nombre>Flor de Perla Oceánica</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">19.4</stat>
+              <stat tipo="EM">44.3</stat>
+              <stat tipo="DEF%">7.3</stat>
+              <stat tipo="HP%">4.7</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="62">
+            <nombre>Pluma de Ritual Antiguo de la Nobleza</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK%">8.2</stat>
+              <stat tipo="DEF%">12.4</stat>
+              <stat tipo="CRIT DMG%">12.4</stat>
+              <stat tipo="HP">209.1</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="81">
+            <nombre>Reloj de Corazón de las Profundidades</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="ER%">ER%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF%">5.1</stat>
+              <stat tipo="EM">21.0</stat>
+              <stat tipo="HP">537.8</stat>
+              <stat tipo="CRIT Rate%">3.9</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="56">
+            <nombre>Caliz de Caballería Sanguinaria</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="Electro DMG%">Electro DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF%">5.8</stat>
+              <stat tipo="DEF">44.0</stat>
+              <stat tipo="EM">37.3</stat>
+              <stat tipo="ER%">10.3</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="47">
+            <nombre>Corona de Corazón de las Profundidades</nombre>
+            <nivel>16</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT Rate%">8.1</stat>
+              <stat tipo="ATK%">5.8</stat>
+              <stat tipo="DEF">39.3</stat>
+              <stat tipo="ER%">9.0</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="16">
+        <id_personaje>38</id_personaje>
+        <nombre>Kaeya</nombre>
+        <elemento>Cryo</elemento>
+        <rareza>4</rareza>
+        <nivel>29</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>1</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>0</constelaciones>
+        <arma_equipada id="14">
+          <nombre>Summit Shaper</nombre>
+          <nivel>57</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="70">
+            <nombre>Flor de Bruja Carmesí en Llamas</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">37.0</stat>
+              <stat tipo="DEF%">5.8</stat>
+              <stat tipo="HP%">4.7</stat>
+              <stat tipo="ATK">17.5</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="61">
+            <nombre>Pluma de Furia del Trueno</nombre>
+            <nivel>20</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK%">10.4</stat>
+              <stat tipo="EM">23.3</stat>
+              <stat tipo="CRIT DMG%">20.2</stat>
+              <stat tipo="HP">478.0</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="15">
+            <nombre>Reloj de Deceso del Cinabrio</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">42.0</stat>
+              <stat tipo="CRIT DMG%">14.8</stat>
+              <stat tipo="ATK">13.6</stat>
+              <stat tipo="DEF%">6.6</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="49">
+            <nombre>Caliz de Fragmento de la Armonía Fantasiosa</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF%">7.3</stat>
+              <stat tipo="DEF">16.2</stat>
+              <stat tipo="ATK%">9.4</stat>
+              <stat tipo="CRIT Rate%">7.0</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="12">
+            <nombre>Corona de Flor Olvidada del Paraíso</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="DEF%">DEF%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">32.6</stat>
+              <stat tipo="HP%">5.2</stat>
+              <stat tipo="CRIT DMG%">13.2</stat>
+              <stat tipo="ATK">19.4</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="17">
+        <id_personaje>13</id_personaje>
+        <nombre>Chevreuse</nombre>
+        <elemento>Pyro</elemento>
+        <rareza>4</rareza>
+        <nivel>84</nivel>
+        <talentos>
+          <normal>5</normal>
+          <elemental>8</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>1</constelaciones>
+        <artefactos_equipados>
+          <flor id="63">
+            <nombre>Flor de Tenacidad de la Geormada</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK">17.5</stat>
+              <stat tipo="DEF">16.2</stat>
+              <stat tipo="DEF%">6.6</stat>
+              <stat tipo="EM">16.3</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="3">
+            <nombre>Pluma de Sueño de la Ninfa</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT DMG%">6.2</stat>
+              <stat tipo="DEF%">6.6</stat>
+              <stat tipo="HP%">5.2</stat>
+              <stat tipo="EM">21.0</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="77">
+            <nombre>Reloj de Reminiscencia de la Purificación</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP%">4.1</stat>
+              <stat tipo="ER%">11.6</stat>
+              <stat tipo="DEF">18.5</stat>
+              <stat tipo="EM">44.3</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="100">
+            <nombre>Caliz de Fragmento de la Armonía Fantasiosa</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">41.6</stat>
+              <stat tipo="ATK">13.6</stat>
+              <stat tipo="HP%">4.1</stat>
+              <stat tipo="DEF%">12.4</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="27">
+            <nombre>Corona de Códice de Obsidiana</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="Bono Curación%">Bono Curación%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT DMG%">7.8</stat>
+              <stat tipo="HP">298.8</stat>
+              <stat tipo="ATK%">4.1</stat>
+              <stat tipo="CRIT Rate%">5.8</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="18">
+        <id_personaje>86</id_personaje>
+        <nombre>Xinqiu</nombre>
+        <elemento>Hydro</elemento>
+        <rareza>4</rareza>
+        <nivel>49</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>1</elemental>
+          <definitiva>1</definitiva>
+        </talentos>
+        <constelaciones>0</constelaciones>
+        <arma_equipada id="19">
+          <nombre>Aquila Favonia</nombre>
+          <nivel>64</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="41">
+            <nombre>Flor de Doncella Amada</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">20.8</stat>
+              <stat tipo="CRIT DMG%">6.2</stat>
+              <stat tipo="EM">23.3</stat>
+              <stat tipo="ATK%">5.2</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="5">
+            <nombre>Pluma de Son de Antaño</nombre>
+            <nivel>0</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="EM">16.3</stat>
+              <stat tipo="DEF%">5.1</stat>
+              <stat tipo="CRIT Rate%">3.1</stat>
+              <stat tipo="ER%">4.5</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="48">
+            <nombre>Reloj de Cazador Fantasmal</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="ATK%">ATK%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">16.2</stat>
+              <stat tipo="EM">16.3</stat>
+              <stat tipo="HP">298.8</stat>
+              <stat tipo="ER%">5.8</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="40">
+            <nombre>Caliz de Llamas Albinas</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="HP">268.9</stat>
+              <stat tipo="EM">18.6</stat>
+              <stat tipo="CRIT Rate%">9.3</stat>
+              <stat tipo="CRIT DMG%">7.8</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="87">
+            <nombre>Corona de Virtuoso Corredor de Lava</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="CRIT Rate%">CRIT Rate%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="ATK%">9.9</stat>
+              <stat tipo="ATK">19.4</stat>
+              <stat tipo="EM">16.3</stat>
+              <stat tipo="DEF%">7.3</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+      <personaje id="19">
+        <id_personaje>49</id_personaje>
+        <nombre>Lan Yan</nombre>
+        <elemento>Anemo</elemento>
+        <rareza>4</rareza>
+        <nivel>58</nivel>
+        <talentos>
+          <normal>1</normal>
+          <elemental>2</elemental>
+          <definitiva>2</definitiva>
+        </talentos>
+        <constelaciones>0</constelaciones>
+        <arma_equipada id="1">
+          <nombre>Cashflow Supervision</nombre>
+          <nivel>58</nivel>
+        </arma_equipada>
+        <artefactos_equipados>
+          <flor id="93">
+            <nombre>Flor de Cáscara de Sueños Opulentos</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="HP">HP</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF">20.8</stat>
+              <stat tipo="ER%">5.2</stat>
+              <stat tipo="CRIT DMG%">7.0</stat>
+              <stat tipo="ATK%">5.8</stat>
+            </stats_secundarios>
+          </flor>
+          <pluma id="32">
+            <nombre>Pluma de Fulgor de Vurukasha</nombre>
+            <nivel>12</nivel>
+            <stat_principal tipo="ATK">ATK</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT Rate%">3.1</stat>
+              <stat tipo="CRIT DMG%">12.4</stat>
+              <stat tipo="ER%">10.3</stat>
+              <stat tipo="HP">298.8</stat>
+            </stats_secundarios>
+          </pluma>
+          <reloj id="90">
+            <nombre>Reloj de Emblema de Destino</nombre>
+            <nivel>4</nivel>
+            <stat_principal tipo="HP%">HP%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="DEF%">5.1</stat>
+              <stat tipo="EM">23.3</stat>
+              <stat tipo="ATK%">4.1</stat>
+              <stat tipo="ATK">17.5</stat>
+            </stats_secundarios>
+          </reloj>
+          <caliz id="91">
+            <nombre>Caliz de Nómada del Invierno</nombre>
+            <nivel>8</nivel>
+            <stat_principal tipo="Geo DMG%">Geo DMG%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT DMG%">7.8</stat>
+              <stat tipo="ATK%">4.7</stat>
+              <stat tipo="ER%">5.2</stat>
+              <stat tipo="DEF%">13.2</stat>
+            </stats_secundarios>
+          </caliz>
+          <corona id="66">
+            <nombre>Corona de Pergamino del Héroe de la Ciudad de las Cenizas</nombre>
+            <nivel>0</nivel>
+            <stat_principal tipo="Bono Curación%">Bono Curación%</stat_principal>
+            <stats_secundarios>
+              <stat tipo="CRIT DMG%">7.0</stat>
+              <stat tipo="ATK">13.6</stat>
+              <stat tipo="ATK%">5.2</stat>
+            </stats_secundarios>
+          </corona>
+        </artefactos_equipados>
+      </personaje>
+    </personajes>
+  </jugador>
+</inventario_personajes>

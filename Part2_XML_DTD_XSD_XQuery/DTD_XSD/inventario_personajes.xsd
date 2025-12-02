@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <!-- Elementos simples -->
+  <xs:element name="id_personaje" type="xs:string"/>
+  <xs:element name="nombre" type="xs:string"/>
+  <xs:element name="elemento" type="elementoType"/>
+  <xs:element name="rareza" type="xs:positiveInteger"/>
+  <xs:element name="nivel" type="xs:nonNegativeInteger"/>
+  <xs:element name="normal" type="xs:positiveInteger"/>
+  <xs:element name="elemental" type="xs:positiveInteger"/>
+  <xs:element name="definitiva" type="xs:positiveInteger"/>
+  <xs:element name="constelaciones" type="constelacionesType"/>
+
+  <!-- Tipos personalizados -->
+  <xs:simpleType name="elementoType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Anemo"/>
+      <xs:enumeration value="Geo"/>
+      <xs:enumeration value="Electro"/>
+      <xs:enumeration value="Dendro"/>
+      <xs:enumeration value="Hydro"/>
+      <xs:enumeration value="Pyro"/>
+      <xs:enumeration value="Cryo"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="constelacionesType">
+    <xs:restriction base="xs:integer">
+      <xs:minInclusive value="0"/>
+      <xs:maxInclusive value="6"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Elementos complejos -->
+  <xs:element name="talentos">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="normal"/>
+        <xs:element ref="elemental"/>
+        <xs:element ref="definitiva"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="arma_equipada">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="nombre"/>
+        <xs:element ref="nivel"/>
+      </xs:sequence>
+      <xs:attribute name="id" type="xs:string" use="required"/>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="stat">
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:decimal">
+          <xs:attribute name="tipo" type="xs:string" use="required"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="stat_principal">
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:string">
+          <xs:attribute name="tipo" type="xs:string" use="required"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="stats_secundarios">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="stat" minOccurs="0" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="flor">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="nombre"/>
+        <xs:element ref="nivel"/>
+        <xs:element ref="stat_principal"/>
+        <xs:element ref="stats_secundarios"/>
+      </xs:sequence>
+      <xs:attribute name="id" type="xs:string" use="required"/>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="pluma">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="nombre"/>
+        <xs:element ref="nivel"/>
+        <xs:element ref="stat_principal"/>
+        <xs:element ref="stats_secundarios"/>
+      </xs:sequence>
+      <xs:attribute name="id" type="xs:string" use="required"/>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="reloj">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="nombre"/>
+        <xs:element ref="nivel"/>
+        <xs:element ref="stat_principal"/>
+        <xs:element ref="stats_secundarios"/>
+      </xs:sequence>
+      <xs:attribute name="id" type="xs:string" use="required"/>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="caliz">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="nombre"/>
+        <xs:element ref="nivel"/>
+        <xs:element ref="stat_principal"/>
+        <xs:element ref="stats_secundarios"/>
+      </xs:sequence>
+      <xs:attribute name="id" type="xs:string" use="required"/>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="corona">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="nombre"/>
+        <xs:element ref="nivel"/>
+        <xs:element ref="stat_principal"/>
+        <xs:element ref="stats_secundarios"/>
+      </xs:sequence>
+      <xs:attribute name="id" type="xs:string" use="required"/>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="artefactos_equipados">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="flor" minOccurs="0" maxOccurs="1"/>
+        <xs:element ref="pluma" minOccurs="0" maxOccurs="1"/>
+        <xs:element ref="reloj" minOccurs="0" maxOccurs="1"/>
+        <xs:element ref="caliz" minOccurs="0" maxOccurs="1"/>
+        <xs:element ref="corona" minOccurs="0" maxOccurs="1"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="personaje">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="id_personaje"/>
+        <xs:element ref="nombre"/>
+        <xs:element ref="elemento"/>
+        <xs:element ref="rareza"/>
+        <xs:element ref="nivel"/>
+        <xs:element ref="talentos"/>
+        <xs:element ref="constelaciones"/>
+        <xs:element ref="arma_equipada" minOccurs="0" maxOccurs="1"/>
+        <xs:element ref="artefactos_equipados" minOccurs="0" maxOccurs="1"/>
+      </xs:sequence>
+      <xs:attribute name="id" type="xs:string" use="required"/>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="personajes">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="personaje" minOccurs="0" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="jugador">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="personajes"/>
+      </xs:sequence>
+      <xs:attribute name="id" type="xs:string" use="required"/>
+      <xs:attribute name="nombre" type="xs:string" use="required"/>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="inventario_personajes">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="jugador" minOccurs="1" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,53 @@
+[
+  {
+    "_id": "id_76359_1747848942",
+    "uid": "862741844",
+    "username": "TravelerMain",
+    "level": 55,
+    "world_level": 8,
+    "resources": {
+      "mora": 3820346,
+      "primogems": 5936,
+      "resin": 14
+    },
+    "registration_date": "2021-05-18",
+    "last_login": "2025-03-31T23:54:39",
+    "characters_count": 14,
+    "weapons_count": 10,
+    "artifacts_count": 68
+  },
+  {
+    "_id": "id_75798_1747848942",
+    "uid": "873627683",
+    "username": "PaimonLover",
+    "level": 45,
+    "world_level": 6,
+    "resources": {
+      "mora": 2665678,
+      "primogems": 3780,
+      "resin": 151
+    },
+    "registration_date": "2022-03-23",
+    "last_login": "2025-03-31T01:54:39",
+    "characters_count": 9,
+    "weapons_count": 17,
+    "artifacts_count": 47
+  },
+  {
+    "_id": "id_68770_1747848942",
+    "uid": "882949997",
+    "username": "RexLapis",
+    "level": 60,
+    "world_level": 8,
+    "resources": {
+      "mora": 2045231,
+      "primogems": 3286,
+      "resin": 122
+    },
+    "registration_date": "2022-11-10",
+    "last_login": "2025-03-25T10:54:39",
+    "characters_count": 19,
+    "weapons_count": 20,
+    "artifacts_count": 100
+  }
+]

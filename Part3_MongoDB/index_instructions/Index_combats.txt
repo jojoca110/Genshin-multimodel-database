@@ -1,0 +1,152 @@
+// Conectarse a la base de datos
+use genshin_impact
+
+// PASO 1: Comprobar que no existe el índice para la prueba inicial
+db.combats.getIndexes()
+// Si existe, eliminarlo: db.combats.dropIndex("domain_1_result_1")
+
+// PASO 2: Medir el rendimiento SIN índice
+// Primera medición
+let tiempo1 = Date.now();
+db.combats.aggregate([
+  { $match: { "result": "Victoria" } },
+  { $group: {
+      _id: "$domain",
+      combats: { $sum: 1 },
+      avg_duration: { $avg: "$duration" },
+      total_artifacts: { 
+        $sum: { $size: { $ifNull: ["$rewards.artifacts", []] } } 
+      },
+      total_mora: { $sum: "$rewards.mora" }
+    }
+  },
+  { $sort: { "combats": -1 } }
+]).toArray();
+let fin1 = Date.now();
+let duracion1 = fin1 - tiempo1;
+
+// Segunda medición
+let tiempo2 = Date.now();
+db.combats.aggregate([
+  { $match: { "result": "Victoria" } },
+  { $group: {
+      _id: "$domain",
+      combats: { $sum: 1 },
+      avg_duration: { $avg: "$duration" },
+      total_artifacts: { 
+        $sum: { $size: { $ifNull: ["$rewards.artifacts", []] } } 
+      },
+      total_mora: { $sum: "$rewards.mora" }
+    }
+  },
+  { $sort: { "combats": -1 } }
+]).toArray();
+let fin2 = Date.now();
+let duracion2 = fin2 - tiempo2;
+
+// Tercera medición
+let tiempo3 = Date.now();
+db.combats.aggregate([
+  { $match: { "result": "Victoria" } },
+  { $group: {
+      _id: "$domain",
+      combats: { $sum: 1 },
+      avg_duration: { $avg: "$duration" },
+      total_artifacts: { 
+        $sum: { $size: { $ifNull: ["$rewards.artifacts", []] } } 
+      },
+      total_mora: { $sum: "$rewards.mora" }
+    }
+  },
+  { $sort: { "combats": -1 } }
+]).toArray();
+let fin3 = Date.now();
+let duracion3 = fin3 - tiempo3;
+
+// Calcular promedio de tiempo sin índice
+let tiempoPromedioSinIndice = (duracion1 + duracion2 + duracion3) / 3;
+console.log(`Tiempo promedio SIN índice: ${tiempoPromedioSinIndice} ms`);
+
+// Obtener estadísticas (para aggregation es menos detallado)
+db.combats.aggregate([
+  { $match: { "result": "Victoria" } }
+], { explain: true });
+console.log("Nota: Para consultas de agregación, las estadísticas detalladas son más limitadas");
+
+// PASO 3: Crear el índice
+console.log("Creando índice...");
+db.combats.createIndex({ "domain": 1, "result": 1 });
+
+// PASO 4: Medir el rendimiento CON índice
+// Primera medición
+let tiempoIndex1 = Date.now();
+db.combats.aggregate([
+  { $match: { "result": "Victoria" } },
+  { $group: {
+      _id: "$domain",
+      combats: { $sum: 1 },
+      avg_duration: { $avg: "$duration" },
+      total_artifacts: { 
+        $sum: { $size: { $ifNull: ["$rewards.artifacts", []] } } 
+      },
+      total_mora: { $sum: "$rewards.mora" }
+    }
+  },
+  { $sort: { "combats": -1 } }
+]).toArray();
+let finIndex1 = Date.now();
+let duracionIndex1 = finIndex1 - tiempoIndex1;
+
+// Segunda medición
+let tiempoIndex2 = Date.now();
+db.combats.aggregate([
+  { $match: { "result": "Victoria" } },
+  { $group: {
+      _id: "$domain",
+      combats: { $sum: 1 },
+      avg_duration: { $avg: "$duration" },
+      total_artifacts: { 
+        $sum: { $size: { $ifNull: ["$rewards.artifacts", []] } } 
+      },
+      total_mora: { $sum: "$rewards.mora" }
+    }
+  },
+  { $sort: { "combats": -1 } }
+]).toArray();
+let finIndex2 = Date.now();
+let duracionIndex2 = finIndex2 - tiempoIndex2;
+
+// Tercera medición
+let tiempoIndex3 = Date.now();
+db.combats.aggregate([
+  { $match: { "result": "Victoria" } },
+  { $group: {
+      _id: "$domain",
+      combats: { $sum: 1 },
+      avg_duration: { $avg: "$duration" },
+      total_artifacts: { 
+        $sum: { $size: { $ifNull: ["$rewards.artifacts", []] } } 
+      },
+      total_mora: { $sum: "$rewards.mora" }
+    }
+  },
+  { $sort: { "combats": -1 } }
+]).toArray();
+let finIndex3 = Date.now();
+let duracionIndex3 = finIndex3 - tiempoIndex3;
+
+// Calcular promedio de tiempo con índice
+let tiempoPromedioConIndice = (duracionIndex1 + duracionIndex2 + duracionIndex3) / 3;
+console.log(`Tiempo promedio CON índice: ${tiempoPromedioConIndice} ms`);
+
+// Obtener estadísticas (para aggregation es menos detallado)
+db.combats.aggregate([
+  { $match: { "result": "Victoria" } }
+], { explain: true });
+
+// PASO 5: Calcular mejora porcentual
+let mejoraEjecucion = ((tiempoPromedioSinIndice - tiempoPromedioConIndice) / tiempoPromedioSinIndice) * 100;
+
+console.log(`\nMEJORA PORCENTUAL:`);
+console.log(`Reducción de tiempo: ${mejoraEjecucion.toFixed(2)}%`);
+console.log("Nota: Para consultas de agregación, la mejora en documentos examinados no siempre es directamente visible");

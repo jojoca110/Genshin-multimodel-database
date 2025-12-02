@@ -1,0 +1,6934 @@
+[
+  {
+    "_id": "id_40469_1747848942",
+    "player_id": "id_76359_1747848942",
+    "character_id": 19,
+    "name": "Cyno",
+    "element": "Electro",
+    "rarity": 5,
+    "level": 23,
+    "friendship": 9,
+    "constellations": 2,
+    "talents": {
+      "normal": 1,
+      "elemental": 1,
+      "burst": 1
+    },
+    "weapon": {
+      "id": "id_59971_1747848942",
+      "name": "Crimson Moon's Semblance",
+      "type": "Lanza",
+      "rarity": 5,
+      "level": 2,
+      "refinement": 4
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_18185_1747848942",
+        "set": "Domador de Truenos",
+        "name": "Flor de Domador de Truenos",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 29.624735677129706
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "ATK%",
+            "value": 9.3
+          },
+          {
+            "type": "EM",
+            "value": 55.9
+          },
+          {
+            "type": "ER%",
+            "value": 5.8
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_87664_1747848942",
+        "set": "Doncella Amada",
+        "name": "Pluma de Doncella Amada",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 31.40986701170783
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 6.6
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 13.2
+          },
+          {
+            "type": "HP%",
+            "value": 11.0
+          },
+          {
+            "type": "ATK%",
+            "value": 9.3
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_79069_1747848942",
+        "set": "Domador de Truenos",
+        "name": "Reloj de Domador de Truenos",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 32.84292924245865
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 53.2
+          },
+          {
+            "type": "ATK",
+            "value": 31.1
+          },
+          {
+            "type": "ER%",
+            "value": 4.5
+          },
+          {
+            "type": "HP",
+            "value": 478.0
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_68256_1747848942",
+        "set": "Domador de Truenos",
+        "name": "Caliz de Domador de Truenos",
+        "level": 0,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Electro DMG%",
+          "value": 49.91140176240458
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "DEF%",
+            "value": 6.6
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_16607_1747848942",
+        "set": "Petra Arcaica",
+        "name": "Corona de Petra Arcaica",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 30.811355369612375
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "HP",
+            "value": 478.0
+          },
+          {
+            "type": "ER%",
+            "value": 5.2
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 14.8
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 14315,
+      "ATK": 2570,
+      "DEF": 612,
+      "Elemental Mastery": 426,
+      "CRIT Rate": 5.743974055837368,
+      "CRIT DMG": 98.53939907333012,
+      "Energy Recharge": 136.41783206779195,
+      "Electro DMG Bonus": 27.355883191705026
+    },
+    "last_updated": "2025-05-21T19:35:42.576346"
+  },
+  {
+    "_id": "id_31396_1747848942",
+    "player_id": "id_76359_1747848942",
+    "character_id": 17,
+    "name": "Clorinde",
+    "element": "Electro",
+    "rarity": 5,
+    "level": 60,
+    "friendship": 10,
+    "constellations": 0,
+    "talents": {
+      "normal": 1,
+      "elemental": 2,
+      "burst": 4
+    },
+    "weapon": {
+      "id": "id_21140_1747848942",
+      "name": "Haran Geppaku Futsu",
+      "type": "Espada",
+      "rarity": 5,
+      "level": 58,
+      "refinement": 5
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_40641_1747848942",
+        "set": "Deceso del Cinabrio",
+        "name": "Flor de Deceso del Cinabrio",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 48.2970335039837
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 5.1
+          },
+          {
+            "type": "ATK%",
+            "value": 4.1
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.0
+          },
+          {
+            "type": "EM",
+            "value": 16.3
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_58062_1747848942",
+        "set": "Deceso del Cinabrio",
+        "name": "Pluma de Deceso del Cinabrio",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 39.1112860702775
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 12.4
+          },
+          {
+            "type": "ER%",
+            "value": 5.2
+          },
+          {
+            "type": "HP%",
+            "value": 11.1
+          },
+          {
+            "type": "EM",
+            "value": 16.3
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_33639_1747848942",
+        "set": "Retroceso del Meteorito",
+        "name": "Reloj de Retroceso del Meteorito",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 39.23845573092625
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 12.4
+          },
+          {
+            "type": "ATK",
+            "value": 15.6
+          },
+          {
+            "type": "ATK%",
+            "value": 15.8
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_86498_1747848942",
+        "set": "Deceso del Cinabrio",
+        "name": "Caliz de Deceso del Cinabrio",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Pyro DMG%",
+          "value": 36.11174978694713
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 50.9
+          },
+          {
+            "type": "DEF%",
+            "value": 5.1
+          },
+          {
+            "type": "EM",
+            "value": 16.3
+          },
+          {
+            "type": "ATK%",
+            "value": 11.1
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_40451_1747848942",
+        "set": "Virtuoso Corredor de Lava",
+        "name": "Corona de Virtuoso Corredor de Lava",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 21.54599226964678
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 8.2
+          },
+          {
+            "type": "DEF",
+            "value": 41.6
+          },
+          {
+            "type": "EM",
+            "value": 46.6
+          },
+          {
+            "type": "ER%",
+            "value": 4.5
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 27897,
+      "ATK": 2399,
+      "DEF": 965,
+      "Elemental Mastery": 24,
+      "CRIT Rate": 19.787476680115013,
+      "CRIT DMG": 195.37540562657165,
+      "Energy Recharge": 102.9854891243868,
+      "Electro DMG Bonus": 27.6011631929889
+    },
+    "last_updated": "2025-05-21T19:35:42.577344"
+  },
+  {
+    "_id": "id_58117_1747848942",
+    "player_id": "id_76359_1747848942",
+    "character_id": 93,
+    "name": "Yumemizuki Mizuki",
+    "element": "Anemo",
+    "rarity": 5,
+    "level": 70,
+    "friendship": 6,
+    "constellations": 0,
+    "talents": {
+      "normal": 1,
+      "elemental": 6,
+      "burst": 4
+    },
+    "weapon": {
+      "id": "id_82324_1747848942",
+      "name": "Memory of Dust",
+      "type": "Catalizador",
+      "rarity": 4,
+      "level": 90,
+      "refinement": 3
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_58026_1747848942",
+        "set": "Ensoñación Inacabada",
+        "name": "Flor de Ensoñación Inacabada",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 21.650483217979797
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 15.7
+          },
+          {
+            "type": "ATK",
+            "value": 52.4
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 5.4
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_30259_1747848942",
+        "set": "Juramento de la Noche",
+        "name": "Pluma de Juramento de la Noche",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 31.97998161002029
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 7.0
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          },
+          {
+            "type": "HP%",
+            "value": 9.9
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_80883_1747848942",
+        "set": "Ensoñación Inacabada",
+        "name": "Reloj de Ensoñación Inacabada",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ER%",
+          "value": 21.969229810730273
+        },
+        "sub_stats": [
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          },
+          {
+            "type": "ATK%",
+            "value": 5.2
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_56364_1747848942",
+        "set": "Murmullo del Bosque Reverberante",
+        "name": "Caliz de Murmullo del Bosque Reverberante",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 45.942627568381454
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 8.8
+          },
+          {
+            "type": "ATK%",
+            "value": 8.8
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          },
+          {
+            "type": "DEF",
+            "value": 37.0
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_61962_1747848942",
+        "set": "Ensoñación Inacabada",
+        "name": "Corona de Ensoñación Inacabada",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "CRIT Rate%",
+          "value": 27.444229481936993
+        },
+        "sub_stats": [
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "HP%",
+            "value": 10.5
+          },
+          {
+            "type": "DEF%",
+            "value": 5.8
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 23967,
+      "ATK": 1947,
+      "DEF": 827,
+      "Elemental Mastery": 358,
+      "CRIT Rate": 32.26972649433023,
+      "CRIT DMG": 228.6898499171351,
+      "Energy Recharge": 148.44325343302802,
+      "Anemo DMG Bonus": 60.78251827001789
+    },
+    "last_updated": "2025-05-21T19:35:42.577344"
+  },
+  {
+    "_id": "id_95551_1747848942",
+    "player_id": "id_76359_1747848942",
+    "character_id": 64,
+    "name": "Qiqi",
+    "element": "Cryo",
+    "rarity": 5,
+    "level": 29,
+    "friendship": 1,
+    "constellations": 1,
+    "talents": {
+      "normal": 1,
+      "elemental": 1,
+      "burst": 1
+    },
+    "weapon": {
+      "id": "id_91092_1747848942",
+      "name": "Primordial Jade Cutter",
+      "type": "Espada",
+      "rarity": 4,
+      "level": 58,
+      "refinement": 1
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_25293_1747848942",
+        "set": "Petra Arcaica",
+        "name": "Flor de Petra Arcaica",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 46.237278791881025
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 13.2
+          },
+          {
+            "type": "DEF%",
+            "value": 5.8
+          },
+          {
+            "type": "ATK",
+            "value": 33.0
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_51617_1747848942",
+        "set": "Furia del Trueno",
+        "name": "Pluma de Furia del Trueno",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 49.70126343928982
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 5.4
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_34848_1747848942",
+        "set": "Retroceso del Meteorito",
+        "name": "Reloj de Retroceso del Meteorito",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ER%",
+          "value": 26.18005340784483
+        },
+        "sub_stats": [
+          {
+            "type": "HP",
+            "value": 239.0
+          },
+          {
+            "type": "DEF%",
+            "value": 16.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 7.4
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_28693_1747848942",
+        "set": "Petra Arcaica",
+        "name": "Caliz de Petra Arcaica",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 44.059564775695165
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "ATK",
+            "value": 56.3
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_62209_1747848942",
+        "set": "Furia del Trueno",
+        "name": "Corona de Furia del Trueno",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 26.91482741305656
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "HP%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF",
+            "value": 37.0
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 10627,
+      "ATK": 2992,
+      "DEF": 714,
+      "Elemental Mastery": 437,
+      "CRIT Rate": 72.08725787180168,
+      "CRIT DMG": 84.41888703454241,
+      "Energy Recharge": 144.7890698749611,
+      "Cryo DMG Bonus": 45.53638029884
+    },
+    "last_updated": "2025-05-21T19:35:42.578341"
+  },
+  {
+    "_id": "id_40995_1747848942",
+    "player_id": "id_76359_1747848942",
+    "character_id": 41,
+    "name": "Kaveh",
+    "element": "Dendro",
+    "rarity": 4,
+    "level": 24,
+    "friendship": 2,
+    "constellations": 3,
+    "talents": {
+      "normal": 1,
+      "elemental": 1,
+      "burst": 1
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_60513_1747848942",
+        "set": "Virtuoso Corredor de Lava",
+        "name": "Flor de Virtuoso Corredor de Lava",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 27.795695716677834
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 9.3
+          },
+          {
+            "type": "EM",
+            "value": 83.9
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.5
+          },
+          {
+            "type": "ER%",
+            "value": 4.5
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_15867_1747848942",
+        "set": "Ritual Antiguo de la Nobleza",
+        "name": "Pluma de Ritual Antiguo de la Nobleza",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 42.95429500371913
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 5.8
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 5.8
+          },
+          {
+            "type": "EM",
+            "value": 41.9
+          },
+          {
+            "type": "HP%",
+            "value": 5.8
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_29477_1747848942",
+        "set": "Perla Oceánica",
+        "name": "Reloj de Perla Oceánica",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 20.021062886474272
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 39.6
+          },
+          {
+            "type": "ER%",
+            "value": 11.0
+          },
+          {
+            "type": "HP",
+            "value": 478.0
+          },
+          {
+            "type": "ATK",
+            "value": 33.0
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_11011_1747848942",
+        "set": "Sombra verde Esmeralda",
+        "name": "Caliz de Sombra verde Esmeralda",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 36.128526652308054
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 26.3
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.5
+          },
+          {
+            "type": "HP",
+            "value": 298.8
+          },
+          {
+            "type": "ATK",
+            "value": 15.6
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_43952_1747848942",
+        "set": "Ritual Antiguo de la Nobleza",
+        "name": "Corona de Ritual Antiguo de la Nobleza",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 26.066545309540636
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 5.8
+          },
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "ATK%",
+            "value": 5.2
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 20660,
+      "ATK": 1933,
+      "DEF": 960,
+      "Elemental Mastery": 160,
+      "CRIT Rate": 6.629095001362607,
+      "CRIT DMG": 50.32695304014516,
+      "Energy Recharge": 159.21588907670576,
+      "Dendro DMG Bonus": 72.09573092533262
+    },
+    "last_updated": "2025-05-21T19:35:42.578341"
+  },
+  {
+    "_id": "id_85394_1747848942",
+    "player_id": "id_76359_1747848942",
+    "character_id": 18,
+    "name": "Collei",
+    "element": "Dendro",
+    "rarity": 4,
+    "level": 80,
+    "friendship": 5,
+    "constellations": 5,
+    "talents": {
+      "normal": 2,
+      "elemental": 5,
+      "burst": 5
+    },
+    "weapon": {
+      "id": "id_67519_1747848942",
+      "name": "Aqua Simiulacra",
+      "type": "Arco",
+      "rarity": 5,
+      "level": 75,
+      "refinement": 1
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_93604_1747848942",
+        "set": "Pergamino del Héroe de la Ciudad de las Cenizas",
+        "name": "Flor de Pergamino del Héroe de la Ciudad de las Cenizas",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 42.96113861974693
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 54.5
+          },
+          {
+            "type": "ER%",
+            "value": 10.3
+          },
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "HP%",
+            "value": 9.9
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_78778_1747848942",
+        "set": "Son de Antaño",
+        "name": "Pluma de Son de Antaño",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 24.26731594785415
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          },
+          {
+            "type": "HP",
+            "value": 746.9
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_54342_1747848942",
+        "set": "Emblema de Destino",
+        "name": "Reloj de Emblema de Destino",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ER%",
+          "value": 22.18821056902836
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "ATK%",
+            "value": 8.8
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 7.4
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_53743_1747848942",
+        "set": "Son de Antaño",
+        "name": "Caliz de Son de Antaño",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Hydro DMG%",
+          "value": 43.80507743533231
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          },
+          {
+            "type": "DEF%",
+            "value": 20.5
+          },
+          {
+            "type": "ATK",
+            "value": 15.6
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_96011_1747848942",
+        "set": "Son de Antaño",
+        "name": "Corona de Son de Antaño",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 22.731222411330542
+        },
+        "sub_stats": [
+          {
+            "type": "HP",
+            "value": 298.8
+          },
+          {
+            "type": "ATK%",
+            "value": 5.8
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 6.2
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 25.6
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 26704,
+      "ATK": 3136,
+      "DEF": 703,
+      "Elemental Mastery": 449,
+      "CRIT Rate": 74.96459297528789,
+      "CRIT DMG": 123.06846568938454,
+      "Energy Recharge": 112.60152841485717,
+      "Dendro DMG Bonus": 64.96968349248115
+    },
+    "last_updated": "2025-05-21T19:35:42.579338"
+  },
+  {
+    "_id": "id_30695_1747848942",
+    "player_id": "id_76359_1747848942",
+    "character_id": 67,
+    "name": "Sacarosa",
+    "element": "Anemo",
+    "rarity": 4,
+    "level": 8,
+    "friendship": 7,
+    "constellations": 0,
+    "talents": {
+      "normal": 1,
+      "elemental": 1,
+      "burst": 1
+    },
+    "weapon": {
+      "id": "id_66843_1747848942",
+      "name": "Surf's Up",
+      "type": "Catalizador",
+      "rarity": 4,
+      "level": 43,
+      "refinement": 5
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_91647_1747848942",
+        "set": "Juramento de la Noche",
+        "name": "Flor de Juramento de la Noche",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 41.374928447215
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 5.1
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "HP%",
+            "value": 9.9
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 13.2
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_38879_1747848942",
+        "set": "Cazador Fantasmal",
+        "name": "Pluma de Cazador Fantasmal",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 46.14372199711315
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 17.8
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "ATK%",
+            "value": 4.7
+          },
+          {
+            "type": "HP",
+            "value": 567.7
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_76043_1747848942",
+        "set": "Flor Olvidada del Paraíso",
+        "name": "Reloj de Flor Olvidada del Paraíso",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 33.10425553586681
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          },
+          {
+            "type": "HP%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF",
+            "value": 39.3
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_21387_1747848942",
+        "set": "Perla Oceánica",
+        "name": "Caliz de Perla Oceánica",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Anemo DMG%",
+          "value": 39.856706606774004
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "ATK",
+            "value": 38.8
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 7.4
+          },
+          {
+            "type": "DEF",
+            "value": 34.7
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_13739_1747848942",
+        "set": "Juramento de la Noche",
+        "name": "Corona de Juramento de la Noche",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 32.83441851698406
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          },
+          {
+            "type": "ATK%",
+            "value": 5.2
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 29598,
+      "ATK": 3934,
+      "DEF": 696,
+      "Elemental Mastery": 125,
+      "CRIT Rate": 23.297025673445816,
+      "CRIT DMG": 140.17387321462428,
+      "Energy Recharge": 127.1430965435812,
+      "Anemo DMG Bonus": 71.56155278282881
+    },
+    "last_updated": "2025-05-21T19:35:42.579338"
+  },
+  {
+    "_id": "id_35114_1747848942",
+    "player_id": "id_76359_1747848942",
+    "character_id": 82,
+    "name": "Xiangling",
+    "element": "Pyro",
+    "rarity": 4,
+    "level": 64,
+    "friendship": 8,
+    "constellations": 3,
+    "talents": {
+      "normal": 2,
+      "elemental": 2,
+      "burst": 1
+    },
+    "weapon": {
+      "id": "id_26044_1747848942",
+      "name": "Engulfing Lightning",
+      "type": "Lanza",
+      "rarity": 4,
+      "level": 76,
+      "refinement": 1
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_84832_1747848942",
+        "set": "Virtuoso Corredor de Lava",
+        "name": "Flor de Virtuoso Corredor de Lava",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 49.839713705342874
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 5.4
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "ER%",
+            "value": 12.3
+          },
+          {
+            "type": "HP%",
+            "value": 9.9
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_17429_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "name": "Pluma de Fragmento de la Armonía Fantasiosa",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 49.18111061860584
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          },
+          {
+            "type": "EM",
+            "value": 74.5
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_80559_1747848942",
+        "set": "Tenacidad de la Geormada",
+        "name": "Reloj de Tenacidad de la Geormada",
+        "level": 0,
+        "rarity": 5,
+        "main_stat": {
+          "type": "EM",
+          "value": 34.20445102760652
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          },
+          {
+            "type": "ER%",
+            "value": 5.8
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_72639_1747848942",
+        "set": "Códice de Obsidiana",
+        "name": "Caliz de Códice de Obsidiana",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 46.05043319315689
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 9.9
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 6.6
+          },
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 15.6
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_11104_1747848942",
+        "set": "Virtuoso Corredor de Lava",
+        "name": "Corona de Virtuoso Corredor de Lava",
+        "level": 0,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 44.747842148002654
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 4.1
+          },
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 26114,
+      "ATK": 1952,
+      "DEF": 788,
+      "Elemental Mastery": 441,
+      "CRIT Rate": 68.52845379716109,
+      "CRIT DMG": 55.917124980074284,
+      "Energy Recharge": 184.9192198102164,
+      "Pyro DMG Bonus": 65.61259234937319
+    },
+    "last_updated": "2025-05-21T19:35:42.580336"
+  },
+  {
+    "_id": "id_59402_1747848942",
+    "player_id": "id_76359_1747848942",
+    "character_id": 38,
+    "name": "Kaeya",
+    "element": "Cryo",
+    "rarity": 4,
+    "level": 73,
+    "friendship": 5,
+    "constellations": 2,
+    "talents": {
+      "normal": 3,
+      "elemental": 1,
+      "burst": 6
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_85885_1747848942",
+        "set": "Fulgor de Vurukasha",
+        "name": "Flor de Fulgor de Vurukasha",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 48.1224293812523
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 21.0
+          },
+          {
+            "type": "DEF%",
+            "value": 5.1
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          },
+          {
+            "type": "ATK",
+            "value": 15.6
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_78737_1747848942",
+        "set": "Caballería Sanguinaria",
+        "name": "Pluma de Caballería Sanguinaria",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 31.129744460351862
+        },
+        "sub_stats": [
+          {
+            "type": "ER%",
+            "value": 12.3
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          },
+          {
+            "type": "EM",
+            "value": 46.6
+          },
+          {
+            "type": "HP%",
+            "value": 9.4
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_53010_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "name": "Reloj de Fragmento de la Armonía Fantasiosa",
+        "level": 0,
+        "rarity": 5,
+        "main_stat": {
+          "type": "EM",
+          "value": 45.025055088865784
+        },
+        "sub_stats": [
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "DEF%",
+            "value": 6.6
+          },
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_12116_1747848942",
+        "set": "Retroceso del Meteorito",
+        "name": "Caliz de Retroceso del Meteorito",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Físico DMG%",
+          "value": 48.24207511975777
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 11.7
+          },
+          {
+            "type": "ATK%",
+            "value": 5.8
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          },
+          {
+            "type": "ATK",
+            "value": 38.8
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_72565_1747848942",
+        "set": "Retroceso del Meteorito",
+        "name": "Corona de Retroceso del Meteorito",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "CRIT Rate%",
+          "value": 45.41938537971187
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 15.6
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 26003,
+      "ATK": 1616,
+      "DEF": 1390,
+      "Elemental Mastery": 418,
+      "CRIT Rate": 25.60860603165588,
+      "CRIT DMG": 241.49910715762212,
+      "Energy Recharge": 126.38310423016267,
+      "Cryo DMG Bonus": 59.916935866777756
+    },
+    "last_updated": "2025-05-21T19:35:42.580336"
+  },
+  {
+    "_id": "id_40402_1747848942",
+    "player_id": "id_76359_1747848942",
+    "character_id": 11,
+    "name": "Charlotte",
+    "element": "Cryo",
+    "rarity": 4,
+    "level": 10,
+    "friendship": 3,
+    "constellations": 3,
+    "talents": {
+      "normal": 1,
+      "elemental": 1,
+      "burst": 1
+    },
+    "weapon": {
+      "id": "id_79209_1747848942",
+      "name": "Everlasting Moonglow",
+      "type": "Catalizador",
+      "rarity": 5,
+      "level": 57,
+      "refinement": 1
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_12471_1747848942",
+        "set": "Eco del Sacrificio",
+        "name": "Flor de Eco del Sacrificio",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 45.619006826700996
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 5.8
+          },
+          {
+            "type": "ATK",
+            "value": 35.0
+          },
+          {
+            "type": "ER%",
+            "value": 11.0
+          },
+          {
+            "type": "ATK%",
+            "value": 16.2
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_80840_1747848942",
+        "set": "Emblema de Destino",
+        "name": "Pluma de Emblema de Destino",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 32.16961249353025
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "DEF%",
+            "value": 16.0
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 6.6
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_77456_1747848942",
+        "set": "Réquiem del Corredor",
+        "name": "Caliz de Réquiem del Corredor",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 46.95806275137104
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 35.0
+          },
+          {
+            "type": "DEF%",
+            "value": 5.8
+          },
+          {
+            "type": "EM",
+            "value": 46.6
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_66111_1747848942",
+        "set": "Cazador Fantasmal",
+        "name": "Corona de Cazador Fantasmal",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 33.93601116043042
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 26.4
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "ER%",
+            "value": 9.7
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 12494,
+      "ATK": 3168,
+      "DEF": 1212,
+      "Elemental Mastery": 1,
+      "CRIT Rate": 42.99313179009367,
+      "CRIT DMG": 249.62447767289103,
+      "Energy Recharge": 116.205481800134,
+      "Cryo DMG Bonus": 79.51559020063496
+    },
+    "last_updated": "2025-05-21T19:35:42.581333"
+  },
+  {
+    "_id": "id_43389_1747848942",
+    "player_id": "id_76359_1747848942",
+    "character_id": 86,
+    "name": "Xinqiu",
+    "element": "Hydro",
+    "rarity": 4,
+    "level": 57,
+    "friendship": 3,
+    "constellations": 1,
+    "talents": {
+      "normal": 2,
+      "elemental": 1,
+      "burst": 2
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_76004_1747848942",
+        "set": "Domador de Truenos",
+        "name": "Flor de Domador de Truenos",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 43.572608672266824
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "HP%",
+            "value": 11.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          },
+          {
+            "type": "ATK%",
+            "value": 5.8
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_37387_1747848942",
+        "set": "Emblema de Destino",
+        "name": "Pluma de Emblema de Destino",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 40.78316138852621
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 9.4
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          },
+          {
+            "type": "ATK%",
+            "value": 4.7
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_20229_1747848942",
+        "set": "Deceso del Cinabrio",
+        "name": "Caliz de Deceso del Cinabrio",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "EM",
+          "value": 31.877291136485702
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 13.2
+          },
+          {
+            "type": "HP%",
+            "value": 11.0
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_31541_1747848942",
+        "set": "Compañía Dorada",
+        "name": "Corona de Compañía Dorada",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 40.43580723600013
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 3.5
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 35.8
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 22529,
+      "ATK": 1894,
+      "DEF": 515,
+      "Elemental Mastery": 449,
+      "CRIT Rate": 67.83211622790557,
+      "CRIT DMG": 60.81740314328428,
+      "Energy Recharge": 105.07682501154011,
+      "Hydro DMG Bonus": 62.21078062509843
+    },
+    "last_updated": "2025-05-21T19:35:42.581333"
+  },
+  {
+    "_id": "id_17823_1747848942",
+    "player_id": "id_76359_1747848942",
+    "character_id": 94,
+    "name": "Yun Jin",
+    "element": "Geo",
+    "rarity": 4,
+    "level": 64,
+    "friendship": 6,
+    "constellations": 5,
+    "talents": {
+      "normal": 1,
+      "elemental": 1,
+      "burst": 3
+    },
+    "weapon": {
+      "id": "id_17277_1747848942",
+      "name": "Crimson Moon's Semblance",
+      "type": "Lanza",
+      "rarity": 4,
+      "level": 55,
+      "refinement": 3
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_82955_1747848942",
+        "set": "Petra Arcaica",
+        "name": "Flor de Petra Arcaica",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 27.30343366458844
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 14.0
+          },
+          {
+            "type": "ATK%",
+            "value": 4.7
+          },
+          {
+            "type": "EM",
+            "value": 34.9
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_38144_1747848942",
+        "set": "Ritual Antiguo de la Nobleza",
+        "name": "Pluma de Ritual Antiguo de la Nobleza",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 36.27268596247595
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "ATK%",
+            "value": 4.1
+          },
+          {
+            "type": "DEF%",
+            "value": 5.8
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_18021_1747848942",
+        "set": "Doncella Amada",
+        "name": "Caliz de Doncella Amada",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Geo DMG%",
+          "value": 39.65181534926208
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          },
+          {
+            "type": "ATK%",
+            "value": 4.7
+          },
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_25534_1747848942",
+        "set": "Reminiscencia de la Purificación",
+        "name": "Corona de Reminiscencia de la Purificación",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "CRIT DMG%",
+          "value": 36.65041614924205
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 10.5
+          },
+          {
+            "type": "HP",
+            "value": 507.9
+          },
+          {
+            "type": "DEF%",
+            "value": 11.6
+          },
+          {
+            "type": "ATK",
+            "value": 52.5
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 27430,
+      "ATK": 3918,
+      "DEF": 799,
+      "Elemental Mastery": 28,
+      "CRIT Rate": 31.59505301252786,
+      "CRIT DMG": 239.06607185182477,
+      "Energy Recharge": 152.80644915851292,
+      "Geo DMG Bonus": 19.257555036909164
+    },
+    "last_updated": "2025-05-21T19:35:42.582330"
+  },
+  {
+    "_id": "id_64454_1747848942",
+    "player_id": "id_76359_1747848942",
+    "character_id": 72,
+    "name": "Shikanoin Heizou",
+    "element": "Anemo",
+    "rarity": 4,
+    "level": 72,
+    "friendship": 6,
+    "constellations": 1,
+    "talents": {
+      "normal": 6,
+      "elemental": 5,
+      "burst": 3
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_20520_1747848942",
+        "set": "Caballería Sanguinaria",
+        "name": "Flor de Caballería Sanguinaria",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 20.9570946676741
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 11.6
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "DEF%",
+            "value": 10.2
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_65999_1747848942",
+        "set": "Corazón de las Profundidades",
+        "name": "Corona de Corazón de las Profundidades",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "CRIT DMG%",
+          "value": 28.6022860494582
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          },
+          {
+            "type": "DEF",
+            "value": 23.1
+          },
+          {
+            "type": "HP%",
+            "value": 15.8
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 28075,
+      "ATK": 1572,
+      "DEF": 829,
+      "Elemental Mastery": 23,
+      "CRIT Rate": 78.21810538816644,
+      "CRIT DMG": 159.17571177487952,
+      "Energy Recharge": 118.93211957076673,
+      "Anemo DMG Bonus": 50.68323313218616
+    },
+    "last_updated": "2025-05-21T19:35:42.582330"
+  },
+  {
+    "_id": "id_49494_1747848942",
+    "player_id": "id_76359_1747848942",
+    "character_id": 70,
+    "name": "Sethos",
+    "element": "Electro",
+    "rarity": 4,
+    "level": 40,
+    "friendship": 8,
+    "constellations": 1,
+    "talents": {
+      "normal": 1,
+      "elemental": 1,
+      "burst": 1
+    },
+    "weapon": {
+      "id": "id_37010_1747848942",
+      "name": "Aqua Simiulacra",
+      "type": "Arco",
+      "rarity": 4,
+      "level": 90,
+      "refinement": 2
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_76931_1747848942",
+        "set": "Fulgor de Vurukasha",
+        "name": "Flor de Fulgor de Vurukasha",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 23.290484697663004
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 15.6
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "HP%",
+            "value": 5.8
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_65969_1747848942",
+        "set": "Tenacidad de la Geormada",
+        "name": "Corona de Tenacidad de la Geormada",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 29.69965577468482
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          },
+          {
+            "type": "ER%",
+            "value": 12.3
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 19014,
+      "ATK": 2041,
+      "DEF": 722,
+      "Elemental Mastery": 482,
+      "CRIT Rate": 70.83840600745218,
+      "CRIT DMG": 186.80501869513188,
+      "Energy Recharge": 117.50844388910468,
+      "Electro DMG Bonus": 79.4653530087579
+    },
+    "last_updated": "2025-05-21T19:35:42.582330"
+  },
+  {
+    "_id": "id_42898_1747848942",
+    "player_id": "id_75798_1747848942",
+    "character_id": 52,
+    "name": "Lyney",
+    "element": "Pyro",
+    "rarity": 5,
+    "level": 55,
+    "friendship": 3,
+    "constellations": 0,
+    "talents": {
+      "normal": 2,
+      "elemental": 2,
+      "burst": 2
+    },
+    "weapon": {
+      "id": "id_94931_1747848942",
+      "name": "Skyward Harp",
+      "type": "Arco",
+      "rarity": 5,
+      "level": 83,
+      "refinement": 5
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_64810_1747848942",
+        "set": "Sueño de la Ninfa",
+        "name": "Flor de Sueño de la Ninfa",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 41.179934061481774
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 4.7
+          },
+          {
+            "type": "ER%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF",
+            "value": 44.0
+          },
+          {
+            "type": "EM",
+            "value": 35.0
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_11302_1747848942",
+        "set": "Deceso del Cinabrio",
+        "name": "Pluma de Deceso del Cinabrio",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 38.77408768320606
+        },
+        "sub_stats": [
+          {
+            "type": "ER%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "ATK%",
+            "value": 14.7
+          },
+          {
+            "type": "EM",
+            "value": 51.2
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_24341_1747848942",
+        "set": "Sueño de la Ninfa",
+        "name": "Reloj de Sueño de la Ninfa",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 42.689216193597865
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 6.6
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 10.5
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 14.0
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_57342_1747848942",
+        "set": "Sueño de la Ninfa",
+        "name": "Caliz de Sueño de la Ninfa",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 26.00102173811981
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF%",
+            "value": 14.6
+          },
+          {
+            "type": "HP",
+            "value": 448.1
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 14.8
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_14726_1747848942",
+        "set": "Deceso del Cinabrio",
+        "name": "Corona de Deceso del Cinabrio",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Bono Curación%",
+          "value": 42.82067216787557
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          },
+          {
+            "type": "ER%",
+            "value": 14.2
+          },
+          {
+            "type": "DEF%",
+            "value": 19.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.0
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 20052,
+      "ATK": 2394,
+      "DEF": 768,
+      "Elemental Mastery": 475,
+      "CRIT Rate": 29.135519591354473,
+      "CRIT DMG": 249.37394117239512,
+      "Energy Recharge": 115.58498081202382,
+      "Pyro DMG Bonus": 44.23778977814162
+    },
+    "last_updated": "2025-05-21T19:35:42.583328"
+  },
+  {
+    "_id": "id_80632_1747848942",
+    "player_id": "id_75798_1747848942",
+    "character_id": 85,
+    "name": "Xilonen",
+    "element": "Geo",
+    "rarity": 5,
+    "level": 20,
+    "friendship": 4,
+    "constellations": 0,
+    "talents": {
+      "normal": 1,
+      "elemental": 1,
+      "burst": 1
+    },
+    "weapon": {
+      "id": "id_78928_1747848942",
+      "name": "Peak Patrol Song",
+      "type": "Espada",
+      "rarity": 4,
+      "level": 45,
+      "refinement": 3
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_19577_1747848942",
+        "set": "Ensoñación Inacabada",
+        "name": "Flor de Ensoñación Inacabada",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 46.34663967857425
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 3.5
+          },
+          {
+            "type": "HP%",
+            "value": 11.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 20.2
+          },
+          {
+            "type": "ATK%",
+            "value": 9.9
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_14902_1747848942",
+        "set": "Tenacidad de la Geormada",
+        "name": "Pluma de Tenacidad de la Geormada",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 21.393606952056803
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 14.5
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "ATK%",
+            "value": 14.6
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_10505_1747848942",
+        "set": "Deceso del Cinabrio",
+        "name": "Reloj de Deceso del Cinabrio",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 49.51350106256895
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 62.9
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "ATK",
+            "value": 52.5
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_38823_1747848942",
+        "set": "Sombra verde Esmeralda",
+        "name": "Caliz de Sombra verde Esmeralda",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Cryo DMG%",
+          "value": 46.840170196070744
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 39.3
+          },
+          {
+            "type": "HP",
+            "value": 507.9
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 12.4
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_45104_1747848942",
+        "set": "Sombra verde Esmeralda",
+        "name": "Corona de Sombra verde Esmeralda",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 30.554447243814877
+        },
+        "sub_stats": [
+          {
+            "type": "HP",
+            "value": 567.7
+          },
+          {
+            "type": "DEF%",
+            "value": 10.9
+          },
+          {
+            "type": "EM",
+            "value": 55.9
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 15410,
+      "ATK": 1594,
+      "DEF": 1243,
+      "Elemental Mastery": 33,
+      "CRIT Rate": 23.864504892150926,
+      "CRIT DMG": 130.1780994589622,
+      "Energy Recharge": 125.81694133943967,
+      "Geo DMG Bonus": 42.95351270793889
+    },
+    "last_updated": "2025-05-21T19:35:42.584325"
+  },
+  {
+    "_id": "id_77338_1747848942",
+    "player_id": "id_75798_1747848942",
+    "character_id": 93,
+    "name": "Yumemizuki Mizuki",
+    "element": "Anemo",
+    "rarity": 5,
+    "level": 54,
+    "friendship": 8,
+    "constellations": 1,
+    "talents": {
+      "normal": 2,
+      "elemental": 1,
+      "burst": 2
+    },
+    "weapon": {
+      "id": "id_94068_1747848942",
+      "name": "Skyward Atlas",
+      "type": "Catalizador",
+      "rarity": 4,
+      "level": 20,
+      "refinement": 2
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_41400_1747848942",
+        "set": "Emblema de Destino",
+        "name": "Flor de Emblema de Destino",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 46.43894555696218
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "ATK",
+            "value": 33.0
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.0
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_84966_1747848942",
+        "set": "Llamas Albinas",
+        "name": "Pluma de Llamas Albinas",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 43.06025566753202
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "DEF%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_66581_1747848942",
+        "set": "Sueños Áureos",
+        "name": "Reloj de Sueños Áureos",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 30.328358023365883
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 23.3
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 14.0
+          },
+          {
+            "type": "HP",
+            "value": 448.1
+          },
+          {
+            "type": "DEF",
+            "value": 39.3
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_55239_1747848942",
+        "set": "Caballería Sanguinaria",
+        "name": "Caliz de Caballería Sanguinaria",
+        "level": 0,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 43.708110197164885
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "ATK",
+            "value": 17.5
+          },
+          {
+            "type": "EM",
+            "value": 18.6
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_19456_1747848942",
+        "set": "Caballería Sanguinaria",
+        "name": "Corona de Caballería Sanguinaria",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 39.47367929442373
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "ATK",
+            "value": 17.5
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 16829,
+      "ATK": 2316,
+      "DEF": 642,
+      "Elemental Mastery": 366,
+      "CRIT Rate": 7.655083914345363,
+      "CRIT DMG": 76.8573563288084,
+      "Energy Recharge": 186.93762451767387,
+      "Anemo DMG Bonus": 16.589173418175434
+    },
+    "last_updated": "2025-05-21T19:35:42.584325"
+  },
+  {
+    "_id": "id_84833_1747848942",
+    "player_id": "id_75798_1747848942",
+    "character_id": 9,
+    "name": "Barbara",
+    "element": "Hydro",
+    "rarity": 4,
+    "level": 57,
+    "friendship": 3,
+    "constellations": 0,
+    "talents": {
+      "normal": 2,
+      "elemental": 1,
+      "burst": 1
+    },
+    "weapon": {
+      "id": "id_81643_1747848942",
+      "name": "Kagura's Verity",
+      "type": "Catalizador",
+      "rarity": 5,
+      "level": 1,
+      "refinement": 3
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_77048_1747848942",
+        "set": "Recuerdos del Bosque",
+        "name": "Flor de Recuerdos del Bosque",
+        "level": 0,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 23.062692871230382
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "ER%",
+            "value": 4.5
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_26765_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "name": "Pluma de Fragmento de la Armonía Fantasiosa",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 49.38504099923774
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_30221_1747848942",
+        "set": "Furia del Trueno",
+        "name": "Reloj de Furia del Trueno",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 20.554098359145815
+        },
+        "sub_stats": [
+          {
+            "type": "ER%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF%",
+            "value": 12.4
+          },
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 7.0
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_90150_1747848942",
+        "set": "Recuerdos del Bosque",
+        "name": "Caliz de Recuerdos del Bosque",
+        "level": 0,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 24.806245567419246
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 7.3
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          },
+          {
+            "type": "ATK%",
+            "value": 4.1
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_44807_1747848942",
+        "set": "Corazón de las Profundidades",
+        "name": "Corona de Corazón de las Profundidades",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 22.703904045549017
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 23.1
+          },
+          {
+            "type": "HP",
+            "value": 478.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 13.2
+          },
+          {
+            "type": "EM",
+            "value": 65.3
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 14132,
+      "ATK": 2534,
+      "DEF": 1080,
+      "Elemental Mastery": 80,
+      "CRIT Rate": 59.40973375308185,
+      "CRIT DMG": 149.38649397593912,
+      "Energy Recharge": 157.42795405516404,
+      "Hydro DMG Bonus": 51.00757641156764
+    },
+    "last_updated": "2025-05-21T19:35:42.585322"
+  },
+  {
+    "_id": "id_55829_1747848942",
+    "player_id": "id_75798_1747848942",
+    "character_id": 27,
+    "name": "Fishl",
+    "element": "Electro",
+    "rarity": 4,
+    "level": 28,
+    "friendship": 8,
+    "constellations": 4,
+    "talents": {
+      "normal": 1,
+      "elemental": 1,
+      "burst": 1
+    },
+    "weapon": {
+      "id": "id_66118_1747848942",
+      "name": "The First Great Magic",
+      "type": "Arco",
+      "rarity": 5,
+      "level": 55,
+      "refinement": 4
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_77759_1747848942",
+        "set": "Son de Antaño",
+        "name": "Flor de Son de Antaño",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 34.24487559564656
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 33.1
+          },
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "ER%",
+            "value": 5.2
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_67756_1747848942",
+        "set": "Emblema de Destino",
+        "name": "Pluma de Emblema de Destino",
+        "level": 0,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 43.3196838246463
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "ATK%",
+            "value": 4.7
+          },
+          {
+            "type": "DEF%",
+            "value": 6.6
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_10514_1747848942",
+        "set": "Perla Oceánica",
+        "name": "Caliz de Perla Oceánica",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 29.174812232267303
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 12.4
+          },
+          {
+            "type": "ATK%",
+            "value": 5.8
+          },
+          {
+            "type": "HP",
+            "value": 985.9
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_82608_1747848942",
+        "set": "Son de Antaño",
+        "name": "Corona de Son de Antaño",
+        "level": 0,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 30.41111329761892
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          },
+          {
+            "type": "ATK%",
+            "value": 5.8
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 24812,
+      "ATK": 2603,
+      "DEF": 720,
+      "Elemental Mastery": 246,
+      "CRIT Rate": 28.28654628937471,
+      "CRIT DMG": 97.37503035904757,
+      "Energy Recharge": 105.92323954690734,
+      "Electro DMG Bonus": 44.81403421482719
+    },
+    "last_updated": "2025-05-21T19:35:42.585322"
+  },
+  {
+    "_id": "id_25798_1747848942",
+    "player_id": "id_75798_1747848942",
+    "character_id": 94,
+    "name": "Yun Jin",
+    "element": "Geo",
+    "rarity": 4,
+    "level": 41,
+    "friendship": 1,
+    "constellations": 1,
+    "talents": {
+      "normal": 1,
+      "elemental": 1,
+      "burst": 1
+    },
+    "weapon": {
+      "id": "id_76829_1747848942",
+      "name": "Staff of the Scarlet Sands",
+      "type": "Lanza",
+      "rarity": 4,
+      "level": 51,
+      "refinement": 2
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_36703_1747848942",
+        "set": "Retroceso del Meteorito",
+        "name": "Flor de Retroceso del Meteorito",
+        "level": 0,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 49.61177953674136
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_59336_1747848942",
+        "set": "Virtuoso Corredor de Lava",
+        "name": "Caliz de Virtuoso Corredor de Lava",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Cryo DMG%",
+          "value": 30.309645243237995
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 20.4
+          },
+          {
+            "type": "HP",
+            "value": 298.8
+          },
+          {
+            "type": "ATK",
+            "value": 36.9
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 13.2
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_12043_1747848942",
+        "set": "Pergamino del Héroe de la Ciudad de las Cenizas",
+        "name": "Corona de Pergamino del Héroe de la Ciudad de las Cenizas",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 45.76509711851267
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 13.2
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          },
+          {
+            "type": "EM",
+            "value": 16.3
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 27424,
+      "ATK": 3335,
+      "DEF": 550,
+      "Elemental Mastery": 128,
+      "CRIT Rate": 54.09668354370382,
+      "CRIT DMG": 214.69763266632043,
+      "Energy Recharge": 104.60110322213369,
+      "Geo DMG Bonus": 46.944042146248634
+    },
+    "last_updated": "2025-05-21T19:35:42.585322"
+  },
+  {
+    "_id": "id_73471_1747848942",
+    "player_id": "id_75798_1747848942",
+    "character_id": 63,
+    "name": "Ororon",
+    "element": "Electro",
+    "rarity": 4,
+    "level": 10,
+    "friendship": 6,
+    "constellations": 3,
+    "talents": {
+      "normal": 1,
+      "elemental": 1,
+      "burst": 1
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_12317_1747848942",
+        "set": "Domador de Truenos",
+        "name": "Flor de Domador de Truenos",
+        "level": 0,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 29.70479486321628
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 4.7
+          },
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 5.4
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_63845_1747848942",
+        "set": "Réquiem del Corredor",
+        "name": "Caliz de Réquiem del Corredor",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Dendro DMG%",
+          "value": 20.204932855636343
+        },
+        "sub_stats": [
+          {
+            "type": "ER%",
+            "value": 4.5
+          },
+          {
+            "type": "DEF",
+            "value": 34.7
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "ATK%",
+            "value": 4.1
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_42392_1747848942",
+        "set": "Nómada del Invierno",
+        "name": "Corona de Nómada del Invierno",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 42.55291164416761
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 31.2
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 15.6
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "ATK%",
+            "value": 9.9
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 25911,
+      "ATK": 3423,
+      "DEF": 856,
+      "Elemental Mastery": 209,
+      "CRIT Rate": 53.37453825493982,
+      "CRIT DMG": 77.02825591538114,
+      "Energy Recharge": 174.63640971255631,
+      "Electro DMG Bonus": 20.346647288708894
+    },
+    "last_updated": "2025-05-21T19:35:42.586319"
+  },
+  {
+    "_id": "id_13409_1747848942",
+    "player_id": "id_75798_1747848942",
+    "character_id": 34,
+    "name": "Iansan",
+    "element": "Electro",
+    "rarity": 4,
+    "level": 60,
+    "friendship": 4,
+    "constellations": 0,
+    "talents": {
+      "normal": 1,
+      "elemental": 3,
+      "burst": 3
+    },
+    "weapon": {
+      "id": "id_87468_1747848942",
+      "name": "Lumidouce Elegy",
+      "type": "Lanza",
+      "rarity": 5,
+      "level": 79,
+      "refinement": 3
+    },
+    "artifacts": {
+      "caliz": {
+        "id": "id_30672_1747848942",
+        "set": "Sueño de la Ninfa",
+        "name": "Caliz de Sueño de la Ninfa",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 45.37688046071612
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 16.3
+          },
+          {
+            "type": "HP%",
+            "value": 10.5
+          },
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.5
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_22463_1747848942",
+        "set": "Doncella Amada",
+        "name": "Corona de Doncella Amada",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 44.05104492468881
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "HP",
+            "value": 478.0
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 12.0
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 17260,
+      "ATK": 3105,
+      "DEF": 615,
+      "Elemental Mastery": 110,
+      "CRIT Rate": 10.382837713413691,
+      "CRIT DMG": 172.60812174796385,
+      "Energy Recharge": 188.93113062339296,
+      "Electro DMG Bonus": 19.524527981787255
+    },
+    "last_updated": "2025-05-21T19:35:42.586319"
+  },
+  {
+    "_id": "id_74059_1747848942",
+    "player_id": "id_75798_1747848942",
+    "character_id": 72,
+    "name": "Shikanoin Heizou",
+    "element": "Anemo",
+    "rarity": 4,
+    "level": 21,
+    "friendship": 1,
+    "constellations": 1,
+    "talents": {
+      "normal": 1,
+      "elemental": 1,
+      "burst": 1
+    },
+    "weapon": {
+      "id": "id_96764_1747848942",
+      "name": "A Thousand Floating Dreams",
+      "type": "Catalizador",
+      "rarity": 4,
+      "level": 57,
+      "refinement": 2
+    },
+    "artifacts": {
+      "caliz": {
+        "id": "id_70679_1747848942",
+        "set": "Corazón de las Profundidades",
+        "name": "Caliz de Corazón de las Profundidades",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Anemo DMG%",
+          "value": 35.39572085022628
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 36.9
+          },
+          {
+            "type": "HP",
+            "value": 298.8
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.5
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_27249_1747848942",
+        "set": "Sombra verde Esmeralda",
+        "name": "Corona de Sombra verde Esmeralda",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 39.79906192266278
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 39.6
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          },
+          {
+            "type": "HP%",
+            "value": 10.5
+          },
+          {
+            "type": "DEF",
+            "value": 69.3
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 28880,
+      "ATK": 2667,
+      "DEF": 1000,
+      "Elemental Mastery": 194,
+      "CRIT Rate": 39.16491504597377,
+      "CRIT DMG": 74.09313441863796,
+      "Energy Recharge": 166.55114817498736,
+      "Anemo DMG Bonus": 78.21499972100156
+    },
+    "last_updated": "2025-05-21T19:35:42.586319"
+  },
+  {
+    "_id": "id_38322_1747848942",
+    "player_id": "id_68770_1747848942",
+    "character_id": 29,
+    "name": "Furina",
+    "element": "Hydro",
+    "rarity": 5,
+    "level": 83,
+    "friendship": 6,
+    "constellations": 0,
+    "talents": {
+      "normal": 1,
+      "elemental": 2,
+      "burst": 1
+    },
+    "weapon": {
+      "id": "id_29556_1747848942",
+      "name": "Peak Patrol Song",
+      "type": "Espada",
+      "rarity": 5,
+      "level": 15,
+      "refinement": 1
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_54402_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "name": "Flor de Fragmento de la Armonía Fantasiosa",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 28.853339644438375
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 16.3
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 9.7
+          },
+          {
+            "type": "ER%",
+            "value": 12.3
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 12.4
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_10227_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "name": "Pluma de Fragmento de la Armonía Fantasiosa",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 46.621718356352346
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 39.6
+          },
+          {
+            "type": "HP%",
+            "value": 9.3
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 15.6
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_78727_1747848942",
+        "set": "Ritual Antiguo de la Nobleza",
+        "name": "Reloj de Ritual Antiguo de la Nobleza",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 43.63689333288081
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 35.0
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          },
+          {
+            "type": "ATK%",
+            "value": 8.8
+          },
+          {
+            "type": "ER%",
+            "value": 11.7
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_97866_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "name": "Caliz de Fragmento de la Armonía Fantasiosa",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Físico DMG%",
+          "value": 41.643455112774134
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 6.2
+          },
+          {
+            "type": "ER%",
+            "value": 4.5
+          },
+          {
+            "type": "HP",
+            "value": 956.0
+          },
+          {
+            "type": "HP%",
+            "value": 10.5
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_94340_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "name": "Corona de Fragmento de la Armonía Fantasiosa",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 28.937552256593158
+        },
+        "sub_stats": [
+          {
+            "type": "HP",
+            "value": 717.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 20.2
+          },
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "HP%",
+            "value": 5.8
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 16259,
+      "ATK": 2974,
+      "DEF": 848,
+      "Elemental Mastery": 246,
+      "CRIT Rate": 35.34635722412149,
+      "CRIT DMG": 157.81213168905694,
+      "Energy Recharge": 131.1973137478172,
+      "Hydro DMG Bonus": 55.572451505222396
+    },
+    "last_updated": "2025-05-21T19:35:42.587317"
+  },
+  {
+    "_id": "id_28101_1747848942",
+    "player_id": "id_68770_1747848942",
+    "character_id": 27,
+    "name": "Fishl",
+    "element": "Electro",
+    "rarity": 4,
+    "level": 28,
+    "friendship": 3,
+    "constellations": 0,
+    "talents": {
+      "normal": 1,
+      "elemental": 1,
+      "burst": 1
+    },
+    "weapon": {
+      "id": "id_13053_1747848942",
+      "name": "Skyward Harp",
+      "type": "Arco",
+      "rarity": 5,
+      "level": 17,
+      "refinement": 5
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_38912_1747848942",
+        "set": "Son de Antaño",
+        "name": "Flor de Son de Antaño",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 39.19376849619623
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "EM",
+            "value": 16.3
+          },
+          {
+            "type": "DEF%",
+            "value": 12.4
+          },
+          {
+            "type": "DEF",
+            "value": 41.6
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_42020_1747848942",
+        "set": "Deceso del Cinabrio",
+        "name": "Pluma de Deceso del Cinabrio",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 33.42237266236509
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 10.9
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 14.0
+          },
+          {
+            "type": "DEF",
+            "value": 41.6
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_81532_1747848942",
+        "set": "Deceso del Cinabrio",
+        "name": "Reloj de Deceso del Cinabrio",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 37.03394968539976
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 23.1
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          },
+          {
+            "type": "DEF%",
+            "value": 6.6
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 10.9
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_74817_1747848942",
+        "set": "Deceso del Cinabrio",
+        "name": "Caliz de Deceso del Cinabrio",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 26.935241093758584
+        },
+        "sub_stats": [
+          {
+            "type": "ER%",
+            "value": 11.6
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          },
+          {
+            "type": "HP",
+            "value": 537.8
+          },
+          {
+            "type": "EM",
+            "value": 18.6
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_57494_1747848942",
+        "set": "Deceso del Cinabrio",
+        "name": "Corona de Deceso del Cinabrio",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 44.79888882537927
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 12.4
+          },
+          {
+            "type": "ATK",
+            "value": 31.2
+          },
+          {
+            "type": "DEF%",
+            "value": 13.1
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 22067,
+      "ATK": 3593,
+      "DEF": 1103,
+      "Elemental Mastery": 19,
+      "CRIT Rate": 61.627814210189506,
+      "CRIT DMG": 235.57028819464588,
+      "Energy Recharge": 120.03158980288397,
+      "Electro DMG Bonus": 45.080990623998844
+    },
+    "last_updated": "2025-05-21T19:35:42.588314"
+  },
+  {
+    "_id": "id_19281_1747848942",
+    "player_id": "id_68770_1747848942",
+    "character_id": 87,
+    "name": "Xinyian",
+    "element": "Pyro",
+    "rarity": 4,
+    "level": 58,
+    "friendship": 7,
+    "constellations": 0,
+    "talents": {
+      "normal": 1,
+      "elemental": 1,
+      "burst": 2
+    },
+    "weapon": {
+      "id": "id_51708_1747848942",
+      "name": "A Thousand Blazing Suns",
+      "type": "Mandoble",
+      "rarity": 4,
+      "level": 73,
+      "refinement": 2
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_31109_1747848942",
+        "set": "Cáscara de Sueños Opulentos",
+        "name": "Flor de Cáscara de Sueños Opulentos",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 32.23335307092892
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "DEF%",
+            "value": 18.2
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          },
+          {
+            "type": "ATK%",
+            "value": 14.0
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_59893_1747848942",
+        "set": "Cáscara de Sueños Opulentos",
+        "name": "Pluma de Cáscara de Sueños Opulentos",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 38.00337615692203
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 4.7
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 5.4
+          },
+          {
+            "type": "HP%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF%",
+            "value": 5.8
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_17572_1747848942",
+        "set": "Cáscara de Sueños Opulentos",
+        "name": "Reloj de Cáscara de Sueños Opulentos",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 37.57881006779251
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 39.3
+          },
+          {
+            "type": "HP%",
+            "value": 11.0
+          },
+          {
+            "type": "ATK%",
+            "value": 11.1
+          },
+          {
+            "type": "ATK",
+            "value": 33.0
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_45776_1747848942",
+        "set": "Cáscara de Sueños Opulentos",
+        "name": "Caliz de Cáscara de Sueños Opulentos",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Anemo DMG%",
+          "value": 23.776728294720655
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          },
+          {
+            "type": "ER%",
+            "value": 4.5
+          },
+          {
+            "type": "DEF%",
+            "value": 13.1
+          },
+          {
+            "type": "HP%",
+            "value": 4.1
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_69812_1747848942",
+        "set": "Petra Arcaica",
+        "name": "Corona de Petra Arcaica",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "CRIT DMG%",
+          "value": 45.82143328475901
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 17.5
+          },
+          {
+            "type": "HP",
+            "value": 507.9
+          },
+          {
+            "type": "DEF%",
+            "value": 13.1
+          },
+          {
+            "type": "HP%",
+            "value": 15.7
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 29317,
+      "ATK": 3882,
+      "DEF": 1032,
+      "Elemental Mastery": 248,
+      "CRIT Rate": 18.99034023259155,
+      "CRIT DMG": 241.2430578432187,
+      "Energy Recharge": 104.11858851978747,
+      "Pyro DMG Bonus": 69.78415427137276
+    },
+    "last_updated": "2025-05-21T19:35:42.588314"
+  },
+  {
+    "_id": "id_91822_1747848942",
+    "player_id": "id_68770_1747848942",
+    "character_id": 44,
+    "name": "Kirara",
+    "element": "Dendro",
+    "rarity": 4,
+    "level": 54,
+    "friendship": 3,
+    "constellations": 5,
+    "talents": {
+      "normal": 2,
+      "elemental": 1,
+      "burst": 2
+    },
+    "weapon": {
+      "id": "id_68327_1747848942",
+      "name": "Light of Foliar Incision",
+      "type": "Espada",
+      "rarity": 5,
+      "level": 55,
+      "refinement": 3
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_83547_1747848942",
+        "set": "Sueños Áureos",
+        "name": "Flor de Sueños Áureos",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 38.39048306223478
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 16.3
+          },
+          {
+            "type": "DEF%",
+            "value": 18.2
+          },
+          {
+            "type": "HP%",
+            "value": 14.1
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_69042_1747848942",
+        "set": "Sueños Áureos",
+        "name": "Pluma de Sueños Áureos",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 21.00011999269573
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 6.6
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          },
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "ATK%",
+            "value": 5.2
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_93912_1747848942",
+        "set": "Sueños Áureos",
+        "name": "Reloj de Sueños Áureos",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 39.52585826809555
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 39.3
+          },
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.0
+          },
+          {
+            "type": "ATK",
+            "value": 15.6
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_20801_1747848942",
+        "set": "Sueños Áureos",
+        "name": "Caliz de Sueños Áureos",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Físico DMG%",
+          "value": 29.615079348949028
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          },
+          {
+            "type": "ER%",
+            "value": 12.3
+          },
+          {
+            "type": "ATK",
+            "value": 48.7
+          },
+          {
+            "type": "HP",
+            "value": 298.8
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_25162_1747848942",
+        "set": "Corazón de las Profundidades",
+        "name": "Corona de Corazón de las Profundidades",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 38.37344749323264
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 18.1
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 14.0
+          },
+          {
+            "type": "DEF%",
+            "value": 10.9
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 28740,
+      "ATK": 3965,
+      "DEF": 583,
+      "Elemental Mastery": 482,
+      "CRIT Rate": 19.661066413071865,
+      "CRIT DMG": 215.0213430736597,
+      "Energy Recharge": 181.6422327085504,
+      "Dendro DMG Bonus": 51.96355486125989
+    },
+    "last_updated": "2025-05-21T19:35:42.589311"
+  },
+  {
+    "_id": "id_14395_1747848942",
+    "player_id": "id_68770_1747848942",
+    "character_id": 23,
+    "name": "Dori",
+    "element": "Electro",
+    "rarity": 4,
+    "level": 70,
+    "friendship": 4,
+    "constellations": 2,
+    "talents": {
+      "normal": 5,
+      "elemental": 3,
+      "burst": 6
+    },
+    "weapon": {
+      "id": "id_77068_1747848942",
+      "name": "Wolf's Gravestone",
+      "type": "Mandoble",
+      "rarity": 5,
+      "level": 90,
+      "refinement": 5
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_14938_1747848942",
+        "set": "Ritual Antiguo de la Nobleza",
+        "name": "Flor de Ritual Antiguo de la Nobleza",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 38.39245865579336
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "EM",
+            "value": 39.6
+          },
+          {
+            "type": "ATK%",
+            "value": 10.4
+          },
+          {
+            "type": "ATK",
+            "value": 48.6
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_78200_1747848942",
+        "set": "Ritual Antiguo de la Nobleza",
+        "name": "Pluma de Ritual Antiguo de la Nobleza",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 35.493842691382774
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 3.5
+          },
+          {
+            "type": "HP",
+            "value": 448.1
+          },
+          {
+            "type": "DEF%",
+            "value": 13.2
+          },
+          {
+            "type": "HP%",
+            "value": 8.8
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_68852_1747848942",
+        "set": "Pergamino del Héroe de la Ciudad de las Cenizas",
+        "name": "Reloj de Pergamino del Héroe de la Ciudad de las Cenizas",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 20.43058364057427
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 8.2
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 19.4
+          },
+          {
+            "type": "DEF%",
+            "value": 18.2
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_49451_1747848942",
+        "set": "Ritual Antiguo de la Nobleza",
+        "name": "Caliz de Ritual Antiguo de la Nobleza",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Pyro DMG%",
+          "value": 37.42139925377581
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 44.3
+          },
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "HP",
+            "value": 537.8
+          },
+          {
+            "type": "ER%",
+            "value": 9.0
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_64972_1747848942",
+        "set": "Pergamino del Héroe de la Ciudad de las Cenizas",
+        "name": "Corona de Pergamino del Héroe de la Ciudad de las Cenizas",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 49.57052576731527
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 5.2
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 10.1
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 21884,
+      "ATK": 3086,
+      "DEF": 753,
+      "Elemental Mastery": 448,
+      "CRIT Rate": 59.80439740760502,
+      "CRIT DMG": 74.5343768319088,
+      "Energy Recharge": 123.45191512473475,
+      "Electro DMG Bonus": 21.354703079834362
+    },
+    "last_updated": "2025-05-21T19:35:42.589311"
+  },
+  {
+    "_id": "id_57032_1747848942",
+    "player_id": "id_68770_1747848942",
+    "character_id": 22,
+    "name": "Diona",
+    "element": "Cryo",
+    "rarity": 4,
+    "level": 51,
+    "friendship": 8,
+    "constellations": 0,
+    "talents": {
+      "normal": 2,
+      "elemental": 1,
+      "burst": 2
+    },
+    "weapon": {
+      "id": "id_80872_1747848942",
+      "name": "Thrundering Pulse",
+      "type": "Arco",
+      "rarity": 5,
+      "level": 24,
+      "refinement": 3
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_25396_1747848942",
+        "set": "Flor Olvidada del Paraíso",
+        "name": "Flor de Flor Olvidada del Paraíso",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 37.77640061067448
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 29.2
+          },
+          {
+            "type": "ER%",
+            "value": 12.3
+          },
+          {
+            "type": "DEF",
+            "value": 67.2
+          },
+          {
+            "type": "HP%",
+            "value": 11.0
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_31641_1747848942",
+        "set": "Sueño de la Ninfa",
+        "name": "Pluma de Sueño de la Ninfa",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 44.46161116283841
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 80.9
+          },
+          {
+            "type": "ER%",
+            "value": 11.7
+          },
+          {
+            "type": "ATK%",
+            "value": 4.1
+          },
+          {
+            "type": "HP%",
+            "value": 4.1
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_82533_1747848942",
+        "set": "Son de Antaño",
+        "name": "Reloj de Son de Antaño",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 21.73193508163535
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 13.4
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 7.4
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_60610_1747848942",
+        "set": "Sueño de la Ninfa",
+        "name": "Caliz de Sueño de la Ninfa",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 38.35927984118621
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "ATK%",
+            "value": 10.5
+          },
+          {
+            "type": "HP",
+            "value": 717.0
+          },
+          {
+            "type": "EM",
+            "value": 39.6
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_42545_1747848942",
+        "set": "Son de Antaño",
+        "name": "Corona de Son de Antaño",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 32.1933538919245
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 5.2
+          },
+          {
+            "type": "HP",
+            "value": 298.8
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 6.6
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 29096,
+      "ATK": 3794,
+      "DEF": 751,
+      "Elemental Mastery": 330,
+      "CRIT Rate": 12.972925760208511,
+      "CRIT DMG": 79.83818475462306,
+      "Energy Recharge": 153.16341495179987,
+      "Cryo DMG Bonus": 72.06020729399381
+    },
+    "last_updated": "2025-05-21T19:35:42.590309"
+  },
+  {
+    "_id": "id_32182_1747848942",
+    "player_id": "id_68770_1747848942",
+    "character_id": 89,
+    "name": "Yanfei",
+    "element": "Pyro",
+    "rarity": 4,
+    "level": 1,
+    "friendship": 6,
+    "constellations": 0,
+    "talents": {
+      "normal": 1,
+      "elemental": 1,
+      "burst": 1
+    },
+    "weapon": {
+      "id": "id_42689_1747848942",
+      "name": "Crane's Echoing Call",
+      "type": "Catalizador",
+      "rarity": 4,
+      "level": 6,
+      "refinement": 5
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_15127_1747848942",
+        "set": "Recuerdos del Bosque",
+        "name": "Flor de Recuerdos del Bosque",
+        "level": 0,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 31.930602418627586
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "ATK%",
+            "value": 4.1
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_50726_1747848942",
+        "set": "Épica del Pabellón del Desierto",
+        "name": "Pluma de Épica del Pabellón del Desierto",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 20.35746720711989
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 16.0
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 7.4
+          },
+          {
+            "type": "EM",
+            "value": 39.6
+          },
+          {
+            "type": "HP%",
+            "value": 4.1
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_49115_1747848942",
+        "set": "Épica del Pabellón del Desierto",
+        "name": "Reloj de Épica del Pabellón del Desierto",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 20.636442568760927
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 6.6
+          },
+          {
+            "type": "EM",
+            "value": 39.6
+          },
+          {
+            "type": "HP",
+            "value": 567.6
+          },
+          {
+            "type": "ER%",
+            "value": 16.1
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_96836_1747848942",
+        "set": "Épica del Pabellón del Desierto",
+        "name": "Caliz de Épica del Pabellón del Desierto",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Geo DMG%",
+          "value": 44.40743164176791
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 17.5
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "ATK%",
+            "value": 11.1
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 5.4
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_93365_1747848942",
+        "set": "Épica del Pabellón del Desierto",
+        "name": "Corona de Épica del Pabellón del Desierto",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 24.246694154689543
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 18.5
+          },
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "HP%",
+            "value": 12.9
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 15.6
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 24825,
+      "ATK": 3426,
+      "DEF": 1082,
+      "Elemental Mastery": 43,
+      "CRIT Rate": 7.926691218603331,
+      "CRIT DMG": 140.48386416815652,
+      "Energy Recharge": 174.40058205038076,
+      "Pyro DMG Bonus": 51.01123058503775
+    },
+    "last_updated": "2025-05-21T19:35:42.590309"
+  },
+  {
+    "_id": "id_52820_1747848942",
+    "player_id": "id_68770_1747848942",
+    "character_id": 30,
+    "name": "Gaming",
+    "element": "Pyro",
+    "rarity": 4,
+    "level": 3,
+    "friendship": 6,
+    "constellations": 4,
+    "talents": {
+      "normal": 1,
+      "elemental": 1,
+      "burst": 1
+    },
+    "weapon": {
+      "id": "id_10637_1747848942",
+      "name": "Redhorn Stonethresher",
+      "type": "Mandoble",
+      "rarity": 5,
+      "level": 80,
+      "refinement": 5
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_68575_1747848942",
+        "set": "Fulgor de Vurukasha",
+        "name": "Flor de Fulgor de Vurukasha",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 30.942018512519113
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_55283_1747848942",
+        "set": "Fulgor de Vurukasha",
+        "name": "Pluma de Fulgor de Vurukasha",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 23.76003339907527
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 14.0
+          },
+          {
+            "type": "HP%",
+            "value": 19.3
+          },
+          {
+            "type": "ATK%",
+            "value": 5.8
+          },
+          {
+            "type": "ER%",
+            "value": 4.5
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_33578_1747848942",
+        "set": "Domador de Truenos",
+        "name": "Reloj de Domador de Truenos",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 28.791353071472024
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 16.3
+          },
+          {
+            "type": "ATK%",
+            "value": 5.8
+          },
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "HP",
+            "value": 209.1
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_83359_1747848942",
+        "set": "Fulgor de Vurukasha",
+        "name": "Caliz de Fulgor de Vurukasha",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Pyro DMG%",
+          "value": 36.52034925834414
+        },
+        "sub_stats": [
+          {
+            "type": "ER%",
+            "value": 5.8
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 13.2
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_24651_1747848942",
+        "set": "Petra Arcaica",
+        "name": "Corona de Petra Arcaica",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 36.29218283869102
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          },
+          {
+            "type": "HP",
+            "value": 717.0
+          },
+          {
+            "type": "ATK%",
+            "value": 11.0
+          },
+          {
+            "type": "ER%",
+            "value": 14.2
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 11966,
+      "ATK": 2247,
+      "DEF": 1449,
+      "Elemental Mastery": 45,
+      "CRIT Rate": 7.118519500509381,
+      "CRIT DMG": 233.49485489660916,
+      "Energy Recharge": 108.86930781503409,
+      "Pyro DMG Bonus": 24.270865600435886
+    },
+    "last_updated": "2025-05-21T19:35:42.591306"
+  },
+  {
+    "_id": "id_87272_1747848942",
+    "player_id": "id_68770_1747848942",
+    "character_id": 54,
+    "name": "Mika",
+    "element": "Cryo",
+    "rarity": 4,
+    "level": 1,
+    "friendship": 4,
+    "constellations": 0,
+    "talents": {
+      "normal": 1,
+      "elemental": 1,
+      "burst": 1
+    },
+    "weapon": {
+      "id": "id_68007_1747848942",
+      "name": "Skyward Spine",
+      "type": "Lanza",
+      "rarity": 5,
+      "level": 2,
+      "refinement": 1
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_44260_1747848942",
+        "set": "Juramento de la Noche",
+        "name": "Flor de Juramento de la Noche",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 38.818056102645286
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          },
+          {
+            "type": "ATK",
+            "value": 31.1
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_58433_1747848942",
+        "set": "Juramento de la Noche",
+        "name": "Pluma de Juramento de la Noche",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 23.60743961980291
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 39.3
+          },
+          {
+            "type": "DEF%",
+            "value": 12.4
+          },
+          {
+            "type": "HP%",
+            "value": 10.5
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_99021_1747848942",
+        "set": "Recuerdos del Bosque",
+        "name": "Reloj de Recuerdos del Bosque",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "EM",
+          "value": 27.359467770961064
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 17.5
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          },
+          {
+            "type": "ER%",
+            "value": 11.0
+          },
+          {
+            "type": "HP",
+            "value": 448.1
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_28011_1747848942",
+        "set": "Recuerdos del Bosque",
+        "name": "Caliz de Recuerdos del Bosque",
+        "level": 0,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Electro DMG%",
+          "value": 36.83948630215477
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 5.1
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          },
+          {
+            "type": "HP",
+            "value": 268.9
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_76645_1747848942",
+        "set": "Juramento de la Noche",
+        "name": "Corona de Juramento de la Noche",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 25.707744643401014
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 9.7
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.0
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 17926,
+      "ATK": 1560,
+      "DEF": 666,
+      "Elemental Mastery": 319,
+      "CRIT Rate": 53.340486086603306,
+      "CRIT DMG": 50.374899783615405,
+      "Energy Recharge": 189.09207594063676,
+      "Cryo DMG Bonus": 74.52629849906758
+    },
+    "last_updated": "2025-05-21T19:35:42.591306"
+  },
+  {
+    "_id": "id_31773_1747848942",
+    "player_id": "id_68770_1747848942",
+    "character_id": 18,
+    "name": "Collei",
+    "element": "Dendro",
+    "rarity": 4,
+    "level": 51,
+    "friendship": 6,
+    "constellations": 0,
+    "talents": {
+      "normal": 2,
+      "elemental": 1,
+      "burst": 2
+    },
+    "weapon": {
+      "id": "id_24425_1747848942",
+      "name": "Silvershower Heartstrings",
+      "type": "Arco",
+      "rarity": 5,
+      "level": 54,
+      "refinement": 4
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_65816_1747848942",
+        "set": "Sombra verde Esmeralda",
+        "name": "Flor de Sombra verde Esmeralda",
+        "level": 0,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 47.774150613380186
+        },
+        "sub_stats": [
+          {
+            "type": "ER%",
+            "value": 5.2
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_91690_1747848942",
+        "set": "Retroceso del Meteorito",
+        "name": "Pluma de Retroceso del Meteorito",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 24.693945169384193
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          },
+          {
+            "type": "ATK%",
+            "value": 9.4
+          },
+          {
+            "type": "EM",
+            "value": 51.2
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 6.6
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_29208_1747848942",
+        "set": "Sombra verde Esmeralda",
+        "name": "Reloj de Sombra verde Esmeralda",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 27.697767469055382
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "ATK%",
+            "value": 11.1
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_61914_1747848942",
+        "set": "Sombra verde Esmeralda",
+        "name": "Caliz de Sombra verde Esmeralda",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Dendro DMG%",
+          "value": 27.78988653946736
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 10.5
+          },
+          {
+            "type": "DEF%",
+            "value": 11.7
+          },
+          {
+            "type": "DEF",
+            "value": 64.8
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_56881_1747848942",
+        "set": "Emblema de Destino",
+        "name": "Corona de Emblema de Destino",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 28.490801180973804
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 10.5
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 10.8
+          },
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "DEF%",
+            "value": 17.5
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 29461,
+      "ATK": 2244,
+      "DEF": 1293,
+      "Elemental Mastery": 347,
+      "CRIT Rate": 18.458279769566943,
+      "CRIT DMG": 73.08899733605294,
+      "Energy Recharge": 125.38444046986369,
+      "Dendro DMG Bonus": 70.40810235760594
+    },
+    "last_updated": "2025-05-21T19:35:42.592303"
+  },
+  {
+    "_id": "id_82786_1747848942",
+    "player_id": "id_68770_1747848942",
+    "character_id": 66,
+    "name": "Rosaria",
+    "element": "Cryo",
+    "rarity": 4,
+    "level": 90,
+    "friendship": 7,
+    "constellations": 2,
+    "talents": {
+      "normal": 8,
+      "elemental": 10,
+      "burst": 5
+    },
+    "weapon": {
+      "id": "id_51418_1747848942",
+      "name": "Staff of the Scarlet Sands",
+      "type": "Lanza",
+      "rarity": 4,
+      "level": 90,
+      "refinement": 5
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_31939_1747848942",
+        "set": "Códice de Obsidiana",
+        "name": "Flor de Códice de Obsidiana",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 47.83099521429581
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 10.9
+          },
+          {
+            "type": "DEF%",
+            "value": 12.4
+          },
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_43496_1747848942",
+        "set": "Recuerdos del Bosque",
+        "name": "Pluma de Recuerdos del Bosque",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 31.999179593546238
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 5.1
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 10.5
+          },
+          {
+            "type": "EM",
+            "value": 62.9
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_36062_1747848942",
+        "set": "Murmullo del Bosque Reverberante",
+        "name": "Reloj de Murmullo del Bosque Reverberante",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 20.41052471067121
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 37.0
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 14.8
+          },
+          {
+            "type": "ER%",
+            "value": 10.3
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_48127_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "name": "Caliz de Fragmento de la Armonía Fantasiosa",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 32.953215632475214
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 15.6
+          },
+          {
+            "type": "EM",
+            "value": 39.6
+          },
+          {
+            "type": "HP%",
+            "value": 9.3
+          },
+          {
+            "type": "DEF",
+            "value": 37.0
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_60322_1747848942",
+        "set": "Códice de Obsidiana",
+        "name": "Corona de Códice de Obsidiana",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "CRIT DMG%",
+          "value": 30.297387137940564
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 5.8
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          },
+          {
+            "type": "EM",
+            "value": 46.6
+          },
+          {
+            "type": "DEF",
+            "value": 39.3
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 12703,
+      "ATK": 3255,
+      "DEF": 1290,
+      "Elemental Mastery": 148,
+      "CRIT Rate": 21.942712708829525,
+      "CRIT DMG": 221.70759432815652,
+      "Energy Recharge": 103.55092715005713,
+      "Cryo DMG Bonus": 50.061323065123446
+    },
+    "last_updated": "2025-05-21T19:35:42.592303"
+  },
+  {
+    "_id": "id_88334_1747848942",
+    "player_id": "id_68770_1747848942",
+    "character_id": 65,
+    "name": "Razor",
+    "element": "Electro",
+    "rarity": 4,
+    "level": 62,
+    "friendship": 8,
+    "constellations": 0,
+    "talents": {
+      "normal": 3,
+      "elemental": 4,
+      "burst": 1
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_90745_1747848942",
+        "set": "Domador de Truenos",
+        "name": "Flor de Domador de Truenos",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 43.98887799351451
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 9.3
+          },
+          {
+            "type": "EM",
+            "value": 16.3
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 25.6
+          },
+          {
+            "type": "DEF",
+            "value": 23.1
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_11797_1747848942",
+        "set": "Domador de Truenos",
+        "name": "Pluma de Domador de Truenos",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 46.561734997296675
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 9.3
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          },
+          {
+            "type": "HP%",
+            "value": 9.9
+          },
+          {
+            "type": "DEF%",
+            "value": 10.9
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_41297_1747848942",
+        "set": "Pergamino del Héroe de la Ciudad de las Cenizas",
+        "name": "Reloj de Pergamino del Héroe de la Ciudad de las Cenizas",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 43.743992899778014
+        },
+        "sub_stats": [
+          {
+            "type": "ER%",
+            "value": 16.2
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_70474_1747848942",
+        "set": "Domador de Truenos",
+        "name": "Caliz de Domador de Truenos",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 28.996545878211
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 4.7
+          },
+          {
+            "type": "EM",
+            "value": 39.6
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "ATK",
+            "value": 17.5
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_90312_1747848942",
+        "set": "Pergamino del Héroe de la Ciudad de las Cenizas",
+        "name": "Corona de Pergamino del Héroe de la Ciudad de las Cenizas",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "CRIT DMG%",
+          "value": 31.878357578843705
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 42.8
+          },
+          {
+            "type": "HP",
+            "value": 298.8
+          },
+          {
+            "type": "ATK%",
+            "value": 5.2
+          },
+          {
+            "type": "EM",
+            "value": 18.6
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 26832,
+      "ATK": 2650,
+      "DEF": 708,
+      "Elemental Mastery": 137,
+      "CRIT Rate": 13.217815975537354,
+      "CRIT DMG": 86.45550239555106,
+      "Energy Recharge": 168.74356251364782,
+      "Electro DMG Bonus": 28.95975562986343
+    },
+    "last_updated": "2025-05-21T19:35:42.593301"
+  },
+  {
+    "_id": "id_76957_1747848942",
+    "player_id": "id_68770_1747848942",
+    "character_id": 90,
+    "name": "Yaoyao",
+    "element": "Dendro",
+    "rarity": 4,
+    "level": 69,
+    "friendship": 5,
+    "constellations": 5,
+    "talents": {
+      "normal": 2,
+      "elemental": 2,
+      "burst": 2
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_98684_1747848942",
+        "set": "Nómada del Invierno",
+        "name": "Flor de Nómada del Invierno",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 48.27362035906689
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 15.2
+          },
+          {
+            "type": "DEF%",
+            "value": 10.2
+          },
+          {
+            "type": "ATK",
+            "value": 35.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.0
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_28510_1747848942",
+        "set": "Sueño de la Ninfa",
+        "name": "Pluma de Sueño de la Ninfa",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 46.00885039259036
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 5.8
+          },
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 15.6
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 7.8
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_37282_1747848942",
+        "set": "Flor Olvidada del Paraíso",
+        "name": "Reloj de Flor Olvidada del Paraíso",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "EM",
+          "value": 23.18286606612461
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 2.7
+          },
+          {
+            "type": "HP",
+            "value": 836.5
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "ATK%",
+            "value": 4.7
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_27950_1747848942",
+        "set": "Petra Arcaica",
+        "name": "Caliz de Petra Arcaica",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 47.15907303926805
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 16.8
+          },
+          {
+            "type": "ATK",
+            "value": 37.0
+          },
+          {
+            "type": "ER%",
+            "value": 5.8
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 13.2
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_61301_1747848942",
+        "set": "Son de Antaño",
+        "name": "Corona de Son de Antaño",
+        "level": 0,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 40.35513573066453
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 5.8
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          },
+          {
+            "type": "DEF%",
+            "value": 5.8
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 29777,
+      "ATK": 3829,
+      "DEF": 814,
+      "Elemental Mastery": 427,
+      "CRIT Rate": 28.169899370255102,
+      "CRIT DMG": 194.91852507142698,
+      "Energy Recharge": 128.1570923087925,
+      "Dendro DMG Bonus": 28.403602061660838
+    },
+    "last_updated": "2025-05-21T19:35:42.593301"
+  },
+  {
+    "_id": "id_99525_1747848942",
+    "player_id": "id_68770_1747848942",
+    "character_id": 10,
+    "name": "Candace",
+    "element": "Hydro",
+    "rarity": 4,
+    "level": 69,
+    "friendship": 6,
+    "constellations": 6,
+    "talents": {
+      "normal": 1,
+      "elemental": 2,
+      "burst": 3
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_87091_1747848942",
+        "set": "Retroceso del Meteorito",
+        "name": "Flor de Retroceso del Meteorito",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 38.48575922605441
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "DEF",
+            "value": 34.7
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_53848_1747848942",
+        "set": "Eco del Sacrificio",
+        "name": "Pluma de Eco del Sacrificio",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 38.86053123949384
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 13.1
+          },
+          {
+            "type": "ATK%",
+            "value": 11.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 10.8
+          },
+          {
+            "type": "HP%",
+            "value": 10.5
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_38422_1747848942",
+        "set": "Caballería Sanguinaria",
+        "name": "Reloj de Caballería Sanguinaria",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 36.112510597595545
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 43.9
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 5.4
+          },
+          {
+            "type": "ER%",
+            "value": 6.5
+          },
+          {
+            "type": "HP%",
+            "value": 4.1
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_52724_1747848942",
+        "set": "Retroceso del Meteorito",
+        "name": "Caliz de Retroceso del Meteorito",
+        "level": 0,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 29.428207868059467
+        },
+        "sub_stats": [
+          {
+            "type": "HP",
+            "value": 209.1
+          },
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "DEF%",
+            "value": 6.6
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_73674_1747848942",
+        "set": "Réquiem del Corredor",
+        "name": "Corona de Réquiem del Corredor",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "EM",
+          "value": 46.929308311579845
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 33.0
+          },
+          {
+            "type": "ER%",
+            "value": 10.4
+          },
+          {
+            "type": "DEF",
+            "value": 41.6
+          },
+          {
+            "type": "DEF%",
+            "value": 13.2
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 17543,
+      "ATK": 2432,
+      "DEF": 1165,
+      "Elemental Mastery": 123,
+      "CRIT Rate": 48.682945770390276,
+      "CRIT DMG": 169.5728536594086,
+      "Energy Recharge": 131.2393669409103,
+      "Hydro DMG Bonus": 63.25935071734625
+    },
+    "last_updated": "2025-05-21T19:35:42.594298"
+  },
+  {
+    "_id": "id_21899_1747848942",
+    "player_id": "id_68770_1747848942",
+    "character_id": 69,
+    "name": "Sayu",
+    "element": "Anemo",
+    "rarity": 4,
+    "level": 85,
+    "friendship": 10,
+    "constellations": 0,
+    "talents": {
+      "normal": 3,
+      "elemental": 5,
+      "burst": 7
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_59674_1747848942",
+        "set": "Perla Oceánica",
+        "name": "Flor de Perla Oceánica",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 41.45474094546432
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "EM",
+            "value": 44.3
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_79347_1747848942",
+        "set": "Ritual Antiguo de la Nobleza",
+        "name": "Pluma de Ritual Antiguo de la Nobleza",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 45.83231199349902
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 8.2
+          },
+          {
+            "type": "DEF%",
+            "value": 12.4
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 12.4
+          },
+          {
+            "type": "HP",
+            "value": 209.1
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_39417_1747848942",
+        "set": "Corazón de las Profundidades",
+        "name": "Reloj de Corazón de las Profundidades",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ER%",
+          "value": 31.74633271423344
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 5.1
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          },
+          {
+            "type": "HP",
+            "value": 537.8
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.9
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_72264_1747848942",
+        "set": "Caballería Sanguinaria",
+        "name": "Caliz de Caballería Sanguinaria",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Electro DMG%",
+          "value": 30.933565221640286
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF",
+            "value": 44.0
+          },
+          {
+            "type": "EM",
+            "value": 37.3
+          },
+          {
+            "type": "ER%",
+            "value": 10.3
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_64662_1747848942",
+        "set": "Corazón de las Profundidades",
+        "name": "Corona de Corazón de las Profundidades",
+        "level": 16,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 36.65222482894721
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 8.1
+          },
+          {
+            "type": "ATK%",
+            "value": 5.8
+          },
+          {
+            "type": "DEF",
+            "value": 39.3
+          },
+          {
+            "type": "ER%",
+            "value": 9.0
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 16870,
+      "ATK": 2687,
+      "DEF": 1077,
+      "Elemental Mastery": 24,
+      "CRIT Rate": 56.947144086131175,
+      "CRIT DMG": 111.64086977381885,
+      "Energy Recharge": 152.92735282190534,
+      "Anemo DMG Bonus": 18.90577853491171
+    },
+    "last_updated": "2025-05-21T19:35:42.594298"
+  },
+  {
+    "_id": "id_89268_1747848942",
+    "player_id": "id_68770_1747848942",
+    "character_id": 38,
+    "name": "Kaeya",
+    "element": "Cryo",
+    "rarity": 4,
+    "level": 29,
+    "friendship": 10,
+    "constellations": 0,
+    "talents": {
+      "normal": 1,
+      "elemental": 1,
+      "burst": 1
+    },
+    "weapon": {
+      "id": "id_89336_1747848942",
+      "name": "Summit Shaper",
+      "type": "Espada",
+      "rarity": 5,
+      "level": 57,
+      "refinement": 2
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_78257_1747848942",
+        "set": "Bruja Carmesí en Llamas",
+        "name": "Flor de Bruja Carmesí en Llamas",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 47.04056076080272
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 37.0
+          },
+          {
+            "type": "DEF%",
+            "value": 5.8
+          },
+          {
+            "type": "HP%",
+            "value": 4.7
+          },
+          {
+            "type": "ATK",
+            "value": 17.5
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_27819_1747848942",
+        "set": "Furia del Trueno",
+        "name": "Pluma de Furia del Trueno",
+        "level": 20,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 37.6648145079849
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 10.4
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 20.2
+          },
+          {
+            "type": "HP",
+            "value": 478.0
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_52838_1747848942",
+        "set": "Deceso del Cinabrio",
+        "name": "Reloj de Deceso del Cinabrio",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 48.95422133698625
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 42.0
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 14.8
+          },
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "DEF%",
+            "value": 6.6
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_40614_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "name": "Caliz de Fragmento de la Armonía Fantasiosa",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 40.262990206662906
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 7.3
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "ATK%",
+            "value": 9.4
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 7.0
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_71242_1747848942",
+        "set": "Flor Olvidada del Paraíso",
+        "name": "Corona de Flor Olvidada del Paraíso",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "DEF%",
+          "value": 40.370725163120326
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 32.6
+          },
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 13.2
+          },
+          {
+            "type": "ATK",
+            "value": 19.4
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 23930,
+      "ATK": 2922,
+      "DEF": 972,
+      "Elemental Mastery": 343,
+      "CRIT Rate": 37.44357802877778,
+      "CRIT DMG": 235.49493067768802,
+      "Energy Recharge": 191.58643375896463,
+      "Cryo DMG Bonus": 38.25304024515595
+    },
+    "last_updated": "2025-05-21T19:35:42.595295"
+  },
+  {
+    "_id": "id_15068_1747848942",
+    "player_id": "id_68770_1747848942",
+    "character_id": 13,
+    "name": "Chevreuse",
+    "element": "Pyro",
+    "rarity": 4,
+    "level": 84,
+    "friendship": 2,
+    "constellations": 1,
+    "talents": {
+      "normal": 5,
+      "elemental": 8,
+      "burst": 1
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_97258_1747848942",
+        "set": "Tenacidad de la Geormada",
+        "name": "Flor de Tenacidad de la Geormada",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 35.09942578182059
+        },
+        "sub_stats": [
+          {
+            "type": "ATK",
+            "value": 17.5
+          },
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "DEF%",
+            "value": 6.6
+          },
+          {
+            "type": "EM",
+            "value": 16.3
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_62392_1747848942",
+        "set": "Sueño de la Ninfa",
+        "name": "Pluma de Sueño de la Ninfa",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 33.61091580734909
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          },
+          {
+            "type": "DEF%",
+            "value": 6.6
+          },
+          {
+            "type": "HP%",
+            "value": 5.2
+          },
+          {
+            "type": "EM",
+            "value": 21.0
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_79267_1747848942",
+        "set": "Reminiscencia de la Purificación",
+        "name": "Reloj de Reminiscencia de la Purificación",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 29.910168516933346
+        },
+        "sub_stats": [
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "ER%",
+            "value": 11.6
+          },
+          {
+            "type": "DEF",
+            "value": 18.5
+          },
+          {
+            "type": "EM",
+            "value": 44.3
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_15533_1747848942",
+        "set": "Fragmento de la Armonía Fantasiosa",
+        "name": "Caliz de Fragmento de la Armonía Fantasiosa",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 39.11830618331181
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 41.6
+          },
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "HP%",
+            "value": 4.1
+          },
+          {
+            "type": "DEF%",
+            "value": 12.4
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_78076_1747848942",
+        "set": "Códice de Obsidiana",
+        "name": "Corona de Códice de Obsidiana",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Bono Curación%",
+          "value": 29.068191684834712
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          },
+          {
+            "type": "HP",
+            "value": 298.8
+          },
+          {
+            "type": "ATK%",
+            "value": 4.1
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 5.8
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 15764,
+      "ATK": 3391,
+      "DEF": 569,
+      "Elemental Mastery": 238,
+      "CRIT Rate": 26.482351085754306,
+      "CRIT DMG": 225.30293731393115,
+      "Energy Recharge": 163.95414011877762,
+      "Pyro DMG Bonus": 51.05820290076195
+    },
+    "last_updated": "2025-05-21T19:35:42.595295"
+  },
+  {
+    "_id": "id_17947_1747848942",
+    "player_id": "id_68770_1747848942",
+    "character_id": 86,
+    "name": "Xinqiu",
+    "element": "Hydro",
+    "rarity": 4,
+    "level": 49,
+    "friendship": 1,
+    "constellations": 0,
+    "talents": {
+      "normal": 1,
+      "elemental": 1,
+      "burst": 1
+    },
+    "weapon": {
+      "id": "id_65489_1747848942",
+      "name": "Aquila Favonia",
+      "type": "Espada",
+      "rarity": 4,
+      "level": 64,
+      "refinement": 2
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_89266_1747848942",
+        "set": "Doncella Amada",
+        "name": "Flor de Doncella Amada",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 41.11859643578168
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 6.2
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          },
+          {
+            "type": "ATK%",
+            "value": 5.2
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_23284_1747848942",
+        "set": "Son de Antaño",
+        "name": "Pluma de Son de Antaño",
+        "level": 0,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 38.91349567349059
+        },
+        "sub_stats": [
+          {
+            "type": "EM",
+            "value": 16.3
+          },
+          {
+            "type": "DEF%",
+            "value": 5.1
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          },
+          {
+            "type": "ER%",
+            "value": 4.5
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_64808_1747848942",
+        "set": "Cazador Fantasmal",
+        "name": "Reloj de Cazador Fantasmal",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK%",
+          "value": 48.40832285098335
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 16.2
+          },
+          {
+            "type": "EM",
+            "value": 16.3
+          },
+          {
+            "type": "HP",
+            "value": 298.8
+          },
+          {
+            "type": "ER%",
+            "value": 5.8
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_88806_1747848942",
+        "set": "Llamas Albinas",
+        "name": "Caliz de Llamas Albinas",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 40.073762239969206
+        },
+        "sub_stats": [
+          {
+            "type": "HP",
+            "value": 268.9
+          },
+          {
+            "type": "EM",
+            "value": 18.6
+          },
+          {
+            "type": "CRIT Rate%",
+            "value": 9.3
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_81240_1747848942",
+        "set": "Virtuoso Corredor de Lava",
+        "name": "Corona de Virtuoso Corredor de Lava",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "CRIT Rate%",
+          "value": 26.82600096114574
+        },
+        "sub_stats": [
+          {
+            "type": "ATK%",
+            "value": 9.9
+          },
+          {
+            "type": "ATK",
+            "value": 19.4
+          },
+          {
+            "type": "EM",
+            "value": 16.3
+          },
+          {
+            "type": "DEF%",
+            "value": 7.3
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 17271,
+      "ATK": 2981,
+      "DEF": 1038,
+      "Elemental Mastery": 444,
+      "CRIT Rate": 46.14436681101547,
+      "CRIT DMG": 121.87490861376253,
+      "Energy Recharge": 122.813191139623,
+      "Hydro DMG Bonus": 55.40873518808681
+    },
+    "last_updated": "2025-05-21T19:35:42.596293"
+  },
+  {
+    "_id": "id_50263_1747848942",
+    "player_id": "id_68770_1747848942",
+    "character_id": 49,
+    "name": "Lan Yan",
+    "element": "Anemo",
+    "rarity": 4,
+    "level": 58,
+    "friendship": 9,
+    "constellations": 0,
+    "talents": {
+      "normal": 1,
+      "elemental": 2,
+      "burst": 2
+    },
+    "weapon": {
+      "id": "id_59795_1747848942",
+      "name": "Cashflow Supervision",
+      "type": "Catalizador",
+      "rarity": 5,
+      "level": 58,
+      "refinement": 4
+    },
+    "artifacts": {
+      "flor": {
+        "id": "id_51734_1747848942",
+        "set": "Cáscara de Sueños Opulentos",
+        "name": "Flor de Cáscara de Sueños Opulentos",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP",
+          "value": 36.85839535950146
+        },
+        "sub_stats": [
+          {
+            "type": "DEF",
+            "value": 20.8
+          },
+          {
+            "type": "ER%",
+            "value": 5.2
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 7.0
+          },
+          {
+            "type": "ATK%",
+            "value": 5.8
+          }
+        ]
+      },
+      "pluma": {
+        "id": "id_91644_1747848942",
+        "set": "Fulgor de Vurukasha",
+        "name": "Pluma de Fulgor de Vurukasha",
+        "level": 12,
+        "rarity": 5,
+        "main_stat": {
+          "type": "ATK",
+          "value": 37.03045240578192
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT Rate%",
+            "value": 3.1
+          },
+          {
+            "type": "CRIT DMG%",
+            "value": 12.4
+          },
+          {
+            "type": "ER%",
+            "value": 10.3
+          },
+          {
+            "type": "HP",
+            "value": 298.8
+          }
+        ]
+      },
+      "reloj": {
+        "id": "id_93774_1747848942",
+        "set": "Emblema de Destino",
+        "name": "Reloj de Emblema de Destino",
+        "level": 4,
+        "rarity": 5,
+        "main_stat": {
+          "type": "HP%",
+          "value": 43.1024151136222
+        },
+        "sub_stats": [
+          {
+            "type": "DEF%",
+            "value": 5.1
+          },
+          {
+            "type": "EM",
+            "value": 23.3
+          },
+          {
+            "type": "ATK%",
+            "value": 4.1
+          },
+          {
+            "type": "ATK",
+            "value": 17.5
+          }
+        ]
+      },
+      "caliz": {
+        "id": "id_63062_1747848942",
+        "set": "Nómada del Invierno",
+        "name": "Caliz de Nómada del Invierno",
+        "level": 8,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Geo DMG%",
+          "value": 36.70322414406428
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 7.8
+          },
+          {
+            "type": "ATK%",
+            "value": 4.7
+          },
+          {
+            "type": "ER%",
+            "value": 5.2
+          },
+          {
+            "type": "DEF%",
+            "value": 13.2
+          }
+        ]
+      },
+      "corona": {
+        "id": "id_45270_1747848942",
+        "set": "Pergamino del Héroe de la Ciudad de las Cenizas",
+        "name": "Corona de Pergamino del Héroe de la Ciudad de las Cenizas",
+        "level": 0,
+        "rarity": 5,
+        "main_stat": {
+          "type": "Bono Curación%",
+          "value": 31.369595714966167
+        },
+        "sub_stats": [
+          {
+            "type": "CRIT DMG%",
+            "value": 7.0
+          },
+          {
+            "type": "ATK",
+            "value": 13.6
+          },
+          {
+            "type": "ATK%",
+            "value": 5.2
+          }
+        ]
+      }
+    },
+    "stats": {
+      "HP": 27365,
+      "ATK": 2350,
+      "DEF": 554,
+      "Elemental Mastery": 344,
+      "CRIT Rate": 36.84175492322474,
+      "CRIT DMG": 239.98152681882632,
+      "Energy Recharge": 155.1361493619304,
+      "Anemo DMG Bonus": 54.65775607381375
+    },
+    "last_updated": "2025-05-21T19:35:42.596293"
+  }
+]

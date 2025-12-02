@@ -1,0 +1,436 @@
+<?xml version="1.0" ?>
+<sets_artefactos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                xsi:noNamespaceSchemaLocation="sets_artefactos.xsd">
+  <set id="1">
+    <nombre>Ritual Antiguo de la Nobleza</nombre>
+    <bonus_2piezas>Daño de Habilidad Definitiva +20%</bonus_2piezas>
+    <bonus_4piezas>Después de lanzar una Habilidad Definitiva, aumenta el ATQ de todos los miembros del equipo en un 20% durante 12s. Este efecto no puede acumularse.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Flor Real</pieza>
+      <pieza tipo="Pluma de la Muerte">Pluma Real</pieza>
+      <pieza tipo="Reloj del Eon">Reloj de Bolsillo Real</pieza>
+      <pieza tipo="Caliz de Eonothem">urna Plateada Real</pieza>
+      <pieza tipo="Tiara de Logos">Mascara Real</pieza>
+    </piezas>
+  </set>
+  <set id="2">
+    <nombre>Caballería Sanguinaria</nombre>
+    <bonus_2piezas>Daño Fisico +25%</bonus_2piezas>
+    <bonus_4piezas>Derrotar a un enemigo hace que no consumas Aguante al lanzar un Ataque Cargado, y que el daño de Ataque Cargado aumente en un 50% durante 10 s.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Corazon de Hierro Sanguinario</pieza>
+      <pieza tipo="Pluma de la Muerte">Pluma Oscura Sanguinaria</pieza>
+      <pieza tipo="Reloj del Eon">Reloj del Caballero</pieza>
+      <pieza tipo="Caliz de Eonothem">Cáliz del Caballero Sanguinario</pieza>
+      <pieza tipo="Tiara de Logos">Mascara de Hierro Sanguinaria</pieza>
+    </piezas>
+  </set>
+  <set id="3">
+    <nombre>Doncella Amada</nombre>
+    <bonus_2piezas>Aumenta en un 15% la curación realizada</bonus_2piezas>
+    <bonus_4piezas>El uso de una Habilidad Elemental o Definitiva aumenta en un 20% la curación recibida de todos los miembros del equipo durante 10 s.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Corazón Distante de la Doncella</pieza>
+      <pieza tipo="Pluma de la Muerte">Recuerdos de la Doncella</pieza>
+      <pieza tipo="Reloj del Eon">Juventud Pasaje de la Docella</pieza>
+      <pieza tipo="Caliz de Eonothem">Pasatiempo de la Docella</pieza>
+      <pieza tipo="Tiara de Logos">Belleza Desvanecida de la Doncella</pieza>
+    </piezas>
+  </set>
+  <set id="4">
+    <nombre>Sombra verde Esmeralda</nombre>
+    <bonus_2piezas>Bono de Daño Anemo +15%</bonus_2piezas>
+    <bonus_4piezas>Aumenta el daño de Torbellino en un 60%. Dependiendo del tipo elemental que tenga, disminuye la RES Elemental correspondiente del enemigo en un 40% durante 10 s.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Recuerdo de Flores Verde Esmeralda</pieza>
+      <pieza tipo="Pluma de la Muerte">Pluma de la Cazadora Verde Esmeralda</pieza>
+      <pieza tipo="Reloj del Eon">Serenidad de la Cazadora Verde Esmeralda</pieza>
+      <pieza tipo="Caliz de Eonothem">Cantimplura de la Cazadora Verde Esmeralda</pieza>
+      <pieza tipo="Tiara de Logos">Sombrero de la Cazadora Verde Esmeralda</pieza>
+    </piezas>
+  </set>
+  <set id="5">
+    <nombre>Petra Arcaica</nombre>
+    <bonus_2piezas>Bono de Daño Geo +15%</bonus_2piezas>
+    <bonus_4piezas>Al obtener un cristal creado a través de la reacción de Cristalización, todos los miembros del equipo obtienen durante 10 s un 35% de Bono de Daño Elemental del elemento que causó dicha reacción. Solo se puede obtener un tipo de Bono de Daño Elemental a la vez.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Flor del Acantilado Agrietado</pieza>
+      <pieza tipo="Pluma de la Muerte">Pluma de la Cordillera Escarpada</pieza>
+      <pieza tipo="Reloj del Eon">Relog de Sol de jade Sempiterno</pieza>
+      <pieza tipo="Caliz de Eonothem">Cáliz del Escutor de Montañas</pieza>
+      <pieza tipo="Tiara de Logos">Máscara de Basalto Inerte</pieza>
+    </piezas>
+  </set>
+  <set id="6">
+    <nombre>Retroceso del Meteorito</nombre>
+    <bonus_2piezas>Protección de Escudo +35%</bonus_2piezas>
+    <bonus_4piezas>Los Ataque Normales y Cargados obtienen un 40% de daño adicional mientras estés bajo la protección de un escudo.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Flor de la Noche de Verano</pieza>
+      <pieza tipo="Pluma de la Muerte">Gran Final de la Noche de Verano</pieza>
+      <pieza tipo="Reloj del Eon">Reloj de la Noche de Verano</pieza>
+      <pieza tipo="Caliz de Eonothem">Globo de Agua de la Noche de Verano</pieza>
+      <pieza tipo="Tiara de Logos">Máscara de la Noche de Verano</pieza>
+    </piezas>
+  </set>
+  <set id="7">
+    <nombre>Domador de Truenos</nombre>
+    <bonus_2piezas>Aumenta la RES Electro un 40%</bonus_2piezas>
+    <bonus_4piezas>Aumenta el daño contra enemigos afectados por Electro un 35%</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Corazón del Domador de Truenos</pieza>
+      <pieza tipo="Pluma de la Muerte">Pluma del Domador de Truenos</pieza>
+      <pieza tipo="Reloj del Eon">Tiempo del Domador de Truenos</pieza>
+      <pieza tipo="Caliz de Eonothem">Cáliz del Domador de Truenos</pieza>
+      <pieza tipo="Tiara de Logos">Corona del Domador de Truenos</pieza>
+    </piezas>
+  </set>
+  <set id="8">
+    <nombre>Furia del Trueno</nombre>
+    <bonus_2piezas>Bono de Daño Electro +15%</bonus_2piezas>
+    <bonus_4piezas>Aumenta en un 40% el daño infligido por Sobrecarga, Electrocargado, Superconductor y Sobreflorecimiento, y aumenta en un 20% el bono de daño generado por Intensificación. Al causar una de estas reacciones o una reacción de Aceleración, el TdE de la Habilidad Elemental se reduce en 1 s. Solo puede ocurrir una vez cada 0.8 s.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Misericordia del Pájaro del Trueno</pieza>
+      <pieza tipo="Pluma de la Muerte">Superviviente de la Catátrofe</pieza>
+      <pieza tipo="Reloj del Eon">Reloj de Arena del Trueno</pieza>
+      <pieza tipo="Caliz de Eonothem">Presagio de la Tormenta</pieza>
+      <pieza tipo="Tiara de Logos">Corona del Invocador de Truenos</pieza>
+    </piezas>
+  </set>
+  <set id="9">
+    <nombre>Virtuoso Corredor de Lava</nombre>
+    <bonus_2piezas>Res Pyro +40%</bonus_2piezas>
+    <bonus_4piezas>Aumenta en un 35% el daño contra los enemigos afectados por Pyro.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Determinación del Corredor de Lava</pieza>
+      <pieza tipo="Pluma de la Muerte">Liberación del Corredor de Lava</pieza>
+      <pieza tipo="Reloj del Eon">Tormento del Corredor de Lava</pieza>
+      <pieza tipo="Caliz de Eonothem">Despertar del Corredor de Lava</pieza>
+      <pieza tipo="Tiara de Logos">Sabiduría del Corredor de Lava</pieza>
+    </piezas>
+  </set>
+  <set id="10">
+    <nombre>Bruja Carmesí en Llamas</nombre>
+    <bonus_2piezas>Bono de Daño Pyro +15%</bonus_2piezas>
+    <bonus_4piezas>Aumenta el daño causado por Sobrecarga, Quemadura y Crepitar en un 40%, y el de Vaporización y Derretido en un 15%. El uso de una Habilidad Elemental aumenta los efectos del conjunto de 2 piezas en un 50% durante 10 s. Puede acumularse hasta un máximo de 3 veces.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Flor en Llamas de la Bruja</pieza>
+      <pieza tipo="Pluma de la Muerte">Pluma Ardiente de la Bruja</pieza>
+      <pieza tipo="Reloj del Eon">Fin de los Tiempos de la Bruja</pieza>
+      <pieza tipo="Caliz de Eonothem">Llama del Corazón de la Bruja</pieza>
+      <pieza tipo="Tiara de Logos">Sombrero Abrasador de la Bruja</pieza>
+    </piezas>
+  </set>
+  <set id="11">
+    <nombre>Nómada del Invierno</nombre>
+    <bonus_2piezas>Bono de Daño Cryo +15%</bonus_2piezas>
+    <bonus_4piezas>Aumenta en un 20% la Prob. CRIT contra los enemigos afectados por Cryo. Si el enemigo está Congelado, la Prob. CRIT aumentará en un 20% adicional.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Anhelo de la Ventisca</pieza>
+      <pieza tipo="Pluma de la Muerte">Obstinación Perforahielos</pieza>
+      <pieza tipo="Reloj del Eon">Retorno a las Tierras del Hielo</pieza>
+      <pieza tipo="Caliz de Eonothem">Orgullo del Invierno</pieza>
+      <pieza tipo="Tiara de Logos">Eco de la Escarcha</pieza>
+    </piezas>
+  </set>
+  <set id="12">
+    <nombre>Corazón de las Profundidades</nombre>
+    <bonus_2piezas>Bono de Daño Hydro +15%</bonus_2piezas>
+    <bonus_4piezas>Tras usar la Habilidad Elemental, aumenta el daño de Ataque Normal y Ataque Cargado en un 30% durante 15 s.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Broche Dorado</pieza>
+      <pieza tipo="Pluma de la Muerte">Vrisa de los Recuerdos</pieza>
+      <pieza tipo="Reloj del Eon">Brújula de Colbre Resistente</pieza>
+      <pieza tipo="Caliz de Eonothem">Cáliz de las Profundidades</pieza>
+      <pieza tipo="Tiara de Logos">Gorro del Capitán Manchado de Vino</pieza>
+    </piezas>
+  </set>
+  <set id="13">
+    <nombre>Tenacidad de la Geormada</nombre>
+    <bonus_2piezas>Vida +20%</bonus_2piezas>
+    <bonus_4piezas>Cuando una Habilidad Elemental golpea a un enemigo, el ATQ de todos los personajes del equipo cercanos aumenta en un 20% y su Protección de Escudo aumenta en un 30% durante 3 . Este efecto puede tener lugar cada 0.5 s y se activa incluso cuando el personaje que lleva equipado este conjunto de artefactos está en tu equipo pero no en combate.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Flor del Honor</pieza>
+      <pieza tipo="Pluma de la Muerte">Pluma de Guerra Ceremonial</pieza>
+      <pieza tipo="Reloj del Eon">Reloj de Sol de Oricalco</pieza>
+      <pieza tipo="Caliz de Eonothem">Copa del Juramento</pieza>
+      <pieza tipo="Tiara de Logos">Yelmo Vetusto del General</pieza>
+    </piezas>
+  </set>
+  <set id="14">
+    <nombre>Llamas Albinas</nombre>
+    <bonus_2piezas>Daño Físico +25%</bonus_2piezas>
+    <bonus_4piezas>Al atacar a un enemigo con una Habilidad Elemental, el ATQ aumenta en un 9% durante 7 s. Este efecto puede acumularse hasta 2 veces y activarse cada 0.3 s. Al alcanzar 2 acumulaciones, el efecto de dos piezas del conjunto aumenta en un 100% veces.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Flor Inmaculada</pieza>
+      <pieza tipo="Pluma de la Muerte">Pluma del Doctor Sabio</pieza>
+      <pieza tipo="Reloj del Eon">Momento de Cese</pieza>
+      <pieza tipo="Caliz de Eonothem">Cáliz de la Transcendencia</pieza>
+      <pieza tipo="Tiara de Logos">Máscara de la Burla</pieza>
+    </piezas>
+  </set>
+  <set id="15">
+    <nombre>Reminiscencia de la Purificación</nombre>
+    <bonus_2piezas>ATQ +18%</bonus_2piezas>
+    <bonus_4piezas>Si el personaje tiene 15 pts. de Energía Elemental o más, perderá 15 pts. al realizar una Habilidad Elemental y el daño infligido con los Ataques Normales, Cargados y Descendentes aumentará en un 50% durante 10 s. Este efecto no puede activarse más de una vez simultáneamente.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Flor del Entrelazamiento</pieza>
+      <pieza tipo="Pluma de la Muerte">Flecha de la Nostalgia</pieza>
+      <pieza tipo="Reloj del Eon">Reloj de la Transitoriedad</pieza>
+      <pieza tipo="Caliz de Eonothem">Corazón de la Esperanza</pieza>
+      <pieza tipo="Tiara de Logos">Máscara de la Mutabilidad</pieza>
+    </piezas>
+  </set>
+  <set id="16">
+    <nombre>Emblema de Destino</nombre>
+    <bonus_2piezas>Recarga de Energía +20%</bonus_2piezas>
+    <bonus_4piezas>Aumenta el daño infligido con la Habilidad Definitiva en una cantidad equivalente al 25% de la Recarga de Energía. Se puede obtener un aumento del 75% como máximo.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Guardamano del Honor</pieza>
+      <pieza tipo="Pluma de la Muerte">Pluma de la Laceración</pieza>
+      <pieza tipo="Reloj del Eon">Inrou de la Tempestad</pieza>
+      <pieza tipo="Caliz de Eonothem">Cáliz Escarlata</pieza>
+      <pieza tipo="Tiara de Logos">Casco Ornamentado</pieza>
+    </piezas>
+  </set>
+  <set id="17">
+    <nombre>Cáscara de Sueños Opulentos</nombre>
+    <bonus_2piezas>DEF +30%</bonus_2piezas>
+    <bonus_4piezas>El personaje que equipe este conjunto de artefactos obtendrá el efecto de 'curiosidad' en las siguientes circunstancias: al golpear a un enemigo con un ataque Geo, obtiene una carga, lo cual solo puede ocurrir una vez cada 0.3 s; mientras está en tu equipo pero no en combate, obtiene una carga cada 3 s. Este efecto puede acumularse hasta 4 veces, y cada carga aumenta en un 6% la DEF y otorga un 6% de Bono de Daño Geo. Si en 6 s no obtiene una carga de curiosidad, el personaje perderá una acumulación.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">era del Esplendor</pieza>
+      <pieza tipo="Pluma de la Muerte">Pluma de la Opulencia</pieza>
+      <pieza tipo="Reloj del Eon">Canto de la Vida</pieza>
+      <pieza tipo="Caliz de Eonothem">Calabaza del Despertar</pieza>
+      <pieza tipo="Tiara de Logos">Sombrero del Trotamundos</pieza>
+    </piezas>
+  </set>
+  <set id="18">
+    <nombre>Perla Oceánica</nombre>
+    <bonus_2piezas>Bono de Curación +15%</bonus_2piezas>
+    <bonus_4piezas>Cuando el personaje que equipa este conjunto de artefactos cura a otro, crea el efecto de 'burbuja marina' durante 3 s, el cual registra la cantidad de Vida regenerada (incluida la regenerada por encima del 100%). Tras ello, la burbuja marina estalla e inflige contra los enemigos cercanos un daño basado en el 90% de la cantidad regenerada. Este daño se calcula de manera similar al de las reacciones de Electrocargado, Superconductor, etc., pero no varía en función de la Maestría Elemental, el nivel del personaje o el bono de daño de las reacciones. Solo se puede crear una burbuja marina cada 3.5 s, la cual solo puede registrar un máximo de 30 000 pts. de Vida regenerada, incluyendo la regenerada por encima del 100%. Además, solo puede existir una burbuja marina en tu equipo al mismo tiempo. Cuando el personaje que equipa este conjunto de artefactos está en el equipo pero no en combate, también podrá activar este efecto.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Flor marina</pieza>
+      <pieza tipo="Pluma de la Muerte">Pluma del Palacio de las Profundidades</pieza>
+      <pieza tipo="Reloj del Eon">Cauri de ña Despedida</pieza>
+      <pieza tipo="Caliz de Eonothem">Jaula de Perlas</pieza>
+      <pieza tipo="Tiara de Logos">Corona de Watatsumi</pieza>
+    </piezas>
+  </set>
+  <set id="19">
+    <nombre>Deceso del Cinabrio</nombre>
+    <bonus_2piezas>ATQ +18%</bonus_2piezas>
+    <bonus_4piezas>Al usar la Habilidad Definitiva, obtienes el efecto de 'destello emergente' durante 16 segundos, el cual aumenta el ATQ en un 8% y, además, hace que cada vez que el personaje pierda Vida, su ATQ aumente en un 10% adicional. Este efecto solo puede aumentar el ATQ un máximo de 4 veces de esta manera y activarse una vez cada 0.8 s. Los efectos de destello emergente se disiparán si el personaje es retirado de combate. Si el personaje vuelve a usar la Habilidad Definitiva mientras dicho efecto está activo, el destello emergente original también se disipará.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Flor de la Vitalidad</pieza>
+      <pieza tipo="Pluma de la Muerte">Pluma del Resplandor</pieza>
+      <pieza tipo="Reloj del Eon">Reliquia Solar</pieza>
+      <pieza tipo="Caliz de Eonothem">Grabación del Contrato</pieza>
+      <pieza tipo="Tiara de Logos">Máscara Atronadora</pieza>
+    </piezas>
+  </set>
+  <set id="20">
+    <nombre>Eco del Sacrificio</nombre>
+    <bonus_2piezas>ATQ +18%</bonus_2piezas>
+    <bonus_4piezas>Al golpear a un enemigo con un Ataque Normal, hay una probabilidad del 36% de activar el efecto de 'ritual del valle', el cual aumenta el Daño de Ataque Normal en una cantidad equivalente al 70% del ATQ. Este efecto se anula 0.05 segundos después de infligir daño con un Ataque Normal. Si dicho ataque no activa ritual del valle, la probabilidad de activarlo con el siguiente golpe de Ataque Normal aumenta en un 20%. Esta activación solo puede ocurrir una vez cada 0.2 segundos.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Flor Aromaespíritu</pieza>
+      <pieza tipo="Pluma de la Muerte">Hoja de Jade</pieza>
+      <pieza tipo="Reloj del Eon">Símbolo Ceremonial</pieza>
+      <pieza tipo="Caliz de Eonothem">Taza de la Fuente</pieza>
+      <pieza tipo="Tiara de Logos">Aretes Torrenciales</pieza>
+    </piezas>
+  </set>
+  <set id="21">
+    <nombre>Recuerdos del Bosque</nombre>
+    <bonus_2piezas>Bono de Daño Dendro +15%</bonus_2piezas>
+    <bonus_4piezas>Tras golpear a un enemigo con una Habilidad Elemental o Definitiva, la RES Dendro de dicho enemigo se reduce en un 30% durante 8 segundos. Este efecto se puede activar incluso cuando el personaje que lleva este conjunto equipado está en tu equipo pero no en combate.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Visitante del Laberinto</pieza>
+      <pieza tipo="Pluma de la Muerte">Sabio de la Espesura</pieza>
+      <pieza tipo="Reloj del Eon">Fenecimiento de la Sabiduría</pieza>
+      <pieza tipo="Caliz de Eonothem">Lámpara del Exilio</pieza>
+      <pieza tipo="Tiara de Logos">Corona Láurea</pieza>
+    </piezas>
+  </set>
+  <set id="22">
+    <nombre>Sueños Áureos</nombre>
+    <bonus_2piezas>Maestría Elemental +80 pts</bonus_2piezas>
+    <bonus_4piezas>Tras causar una Reacción Elemental, el personaje que lleve equipado este conjunto obtiene durante 8 segundos los siguientes fortalecimientos en función de los tipos elementales de los miembros del equipo: por cada personaje del mismo tipo elemental que el portador de este conjunto, el ATQ aumenta en un 14%; por cada personaje de tipo elemental distinto al portador de este conjunto, la Maestría Elemental aumenta en 50 pts. Cada uno de estos efectos se calcula para un máximo de 3 personajes. Este efecto solo se puede activar una vez cada 8 segundos, y se activará incluso cuando el personaje que lleva este conjunto equipado esté en tu equipo pero no en combate.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Flor de Metal Onírica</pieza>
+      <pieza tipo="Pluma de la Muerte">Pluma del Jusgamiento</pieza>
+      <pieza tipo="Reloj del Eon">Tiempos Dorados</pieza>
+      <pieza tipo="Caliz de Eonothem">Festín Final</pieza>
+      <pieza tipo="Tiara de Logos">Reminiscencia del Rey del Desierto</pieza>
+    </piezas>
+  </set>
+  <set id="23">
+    <nombre>Épica del Pabellón del Desierto</nombre>
+    <bonus_2piezas>Bono de Daño Anemo +15%</bonus_2piezas>
+    <bonus_4piezas>Tras golpear a un enemigo con un Ataque Cargado, la Vel. de Ataque Normal del personaje aumenta en un 10%, y el daño de Ataque Normal, Cargado y Descendente aumenta en un 40% durante 15 s.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Inicios de la Capital de los Reyes</pieza>
+      <pieza tipo="Pluma de la Muerte">Fin de los Reinos Dorados</pieza>
+      <pieza tipo="Reloj del Eon">Reloj del Extravío</pieza>
+      <pieza tipo="Caliz de Eonothem">Salvaguardia del Sueño Embriagador</pieza>
+      <pieza tipo="Tiara de Logos">Legado del Heredero del Desierto</pieza>
+    </piezas>
+  </set>
+  <set id="24">
+    <nombre>Flor Olvidada del Paraíso</nombre>
+    <bonus_2piezas>Maestría Elemental +80 pts</bonus_2piezas>
+    <bonus_4piezas>Aumenta en un 40% el daño que inflige el portador de este conjunto con las reacciones de Florecimiento, Sobreflorecimiento y Crepitar. Además, cuando el portador de este conjunto causa alguna de estas reacciones, el bono anterior aumenta en un 25%. Este efecto dura 10 s, puede acumularse hasta 4 veces y ocurrir una vez por segundo. Puede activarse incluso cuando el portador del conjunto está en tu equipo pero no en combate.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Esplendor de la Dama Luna</pieza>
+      <pieza tipo="Pluma de la Muerte">Festín del Marchitamiento</pieza>
+      <pieza tipo="Reloj del Eon">Tiempo Estancado</pieza>
+      <pieza tipo="Caliz de Eonothem">Frasco Mágico del la Confidencia</pieza>
+      <pieza tipo="Tiara de Logos">Corona de Amastista</pieza>
+    </piezas>
+  </set>
+  <set id="25">
+    <nombre>Sueño de la Ninfa</nombre>
+    <bonus_2piezas>Bono de daño Hydro +15%</bonus_2piezas>
+    <bonus_4piezas>Tras golpear a un enemigo con un Ataque Normal, Cargado o Descendente o una Habilidad Elemental o Definitiva, se genera 1 carga de “reflejo de la ninfa” durante 8 s. Con 1/2/3 o más cargas, el ATQ aumenta en un 7/16/25% y el Bono de Daño Hydro aumenta en un 4/9/15%. Las cargas de reflejo de la ninfa creadas con un Ataque Normal, Cargado o Descendente o con la Habilidad Elemental o Definitiva son independientes entre sí.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Flor del Periplo</pieza>
+      <pieza tipo="Pluma de la Muerte">Pluma del Brujo Maléfico</pieza>
+      <pieza tipo="Reloj del Eon">Asiduidad de las Ninfas</pieza>
+      <pieza tipo="Caliz de Eonothem">Fiesta del Té de la Valentía</pieza>
+      <pieza tipo="Tiara de Logos">Monóculo del Dragón Protervo</pieza>
+    </piezas>
+  </set>
+  <set id="26">
+    <nombre>Fulgor de Vurukasha</nombre>
+    <bonus_2piezas>Vida +20%</bonus_2piezas>
+    <bonus_4piezas>El daño de la Habilidad Elemental y Definitiva aumenta en un 10%. Cuando el portador de este artefacto recibe daño, el incremento de daño anteriormente mencionado aumenta en un 80% durante 5 s. Este efecto puede acumularse hasta 5 veces, cada acumulación se calcula de manera independiente y se puede activar incluso cuando el portador está en tu equipo pero no en combate.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Estambre Primordial de la Jvarena</pieza>
+      <pieza tipo="Pluma de la Muerte">Pluma Cromática</pieza>
+      <pieza tipo="Reloj del Eon">Marchitamiento de Antaño</pieza>
+      <pieza tipo="Caliz de Eonothem">Festín del Júbilo Inconmensurable</pieza>
+      <pieza tipo="Tiara de Logos">Corazón Refulgente de la Jvarena</pieza>
+    </piezas>
+  </set>
+  <set id="27">
+    <nombre>Cazador Fantasmal</nombre>
+    <bonus_2piezas>Daño de Atque Normal y Cargado +15%</bonus_2piezas>
+    <bonus_4piezas>Cuando la Vida del personaje aumenta o disminuye, la Prob. CRIT aumenta en un 12%. Este efecto dura 5 s y puede acumularse hasta 3 veces.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Broche Floral del Cazador</pieza>
+      <pieza tipo="Pluma de la Muerte">Obertura Mestra</pieza>
+      <pieza tipo="Reloj del Eon">Reloj del Veredicto</pieza>
+      <pieza tipo="Caliz de Eonothem">Licorera del Olvido</pieza>
+      <pieza tipo="Tiara de Logos">Semblante del Veterano</pieza>
+    </piezas>
+  </set>
+  <set id="28">
+    <nombre>Compañía Dorada</nombre>
+    <bonus_2piezas>Daño de Habilidad Elemental +20%</bonus_2piezas>
+    <bonus_4piezas>Aumenta en un 20% el daño infligido con la Habilidad Elemental. Además, cuando el personaje está en tu equipo pero no en combate, el daño de dicha habilidad aumenta en un 20% adicional. Este efecto se anula 2 s después de entrar en el campo de batalla.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Variación del Ave Dorada</pieza>
+      <pieza tipo="Pluma de la Muerte">Pluma del Ave Dorada</pieza>
+      <pieza tipo="Reloj del Eon">Preludio de la Era Dorada</pieza>
+      <pieza tipo="Caliz de Eonothem">Clamor de la Noche Dorada</pieza>
+      <pieza tipo="Tiara de Logos">Condecoración de la Compañía Dorada</pieza>
+    </piezas>
+  </set>
+  <set id="29">
+    <nombre>Fragmento de la Armonía Fantasiosa</nombre>
+    <bonus_2piezas>ATQ +18%</bonus_2piezas>
+    <bonus_4piezas>Cuando el valor de un pacto vital aumenta o disminuye, el daño que inflige el personaje aumenta en un 18%. Este efecto dura 6s y puede acumularse hasta 3 veces.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Preludio de la Sinfonía Armónica</pieza>
+      <pieza tipo="Pluma de la Muerte">Nocturno del Mar de Antaño</pieza>
+      <pieza tipo="Reloj del Eon">Gran Burla del Giro del Destino</pieza>
+      <pieza tipo="Caliz de Eonothem">Rapsodia del Icor Derramado</pieza>
+      <pieza tipo="Tiara de Logos">Vals Fantasioso de la Ruina</pieza>
+    </piezas>
+  </set>
+  <set id="30">
+    <nombre>Ensoñación Inacabada</nombre>
+    <bonus_2piezas>ATQ +18%</bonus_2piezas>
+    <bonus_4piezas>3s después de salir de combate, el daño infligido aumenta en un 50%. Si estando en combate han pasado más de 6s sin que haya ningún enemigo cercano quemado, dicho aumento de daño irá disminuyendo en un 10% por segundo, hasta llegar al 0%. Si hay algún enemigo cercano quemado, el daño infligido aumenta en un 10% por segundo, hasta llegar al 50%. Estos efectos se pueden activar incluso cuando el personaje que lleva equipado este conjunto de artefactos está en tu equipo pero no en uso.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Flor Secreta Rutilante</pieza>
+      <pieza tipo="Pluma de la Muerte">Cola Esmeralda Descolorida</pieza>
+      <pieza tipo="Reloj del Eon">Momento de Aprehensión</pieza>
+      <pieza tipo="Caliz de Eonothem">Jarra del Gran Plan</pieza>
+      <pieza tipo="Tiara de Logos">Corona Descoronada</pieza>
+    </piezas>
+  </set>
+  <set id="31">
+    <nombre>Murmullo del Bosque Reverberante</nombre>
+    <bonus_2piezas>ATQ +18%</bonus_2piezas>
+    <bonus_4piezas>Tras usar la Habilidad Elemental, el personaje obtiene un 20% de Bono de Daño Geo durante 10 s. Si está protegido por un escudo creado mediante la reacción de Cristalización, el Bono de Daño Geo aumenta adicionalmente en un 150%. Este aumento adicional se eliminará 1 s después de perder el escudo creado mediante Cristalización.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Flor Ornamental de la Abnegación</pieza>
+      <pieza tipo="Pluma de la Muerte">Pluma de la Sinceridad</pieza>
+      <pieza tipo="Reloj del Eon">Reloj de Arena de la Fidelidad</pieza>
+      <pieza tipo="Caliz de Eonothem">Tintero de la Vehemencia</pieza>
+      <pieza tipo="Tiara de Logos">Sombrero del Afecto</pieza>
+    </piezas>
+  </set>
+  <set id="32">
+    <nombre>Son de Antaño</nombre>
+    <bonus_2piezas>Bono de Curación +15%</bonus_2piezas>
+    <bonus_4piezas>Cuando el portador de este conjunto realiza una curación, crea el efecto de “añoranza” durante 6 s, el cual registra la cantidad de Vida recuperada (incluyendo el exceso de curación).Al terminar la duración, el efecto de añoranza se convierte en el de 'marea de antaño', de manera que cuando tu personaje en uso golpea a un enemigo con un Ataque Normal, Cargado o Descendente o con su Habilidad Elemental o Definitiva, el daño que inflige dicho personaje aumenta en una cantidad equivalente al 8% de la cantidad de Vida recuperada y registrada por añoranza. El efecto de marea de antaño se elimina tras activarse 5 veces o después de 10 s. Por su parte, el efecto de añoranza solo puede registrar un máximo de 15 000 pts. de Vida recuperada y solo puede existir uno al mismo tiempo, pero puede registrar la Vida recuperada por varios portadores de este conjunto. Este efecto se puede activar incluso cuando el portador está en tu equipo pero no en uso.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Juramento Olvidado de Antaño</pieza>
+      <pieza tipo="Pluma de la Muerte">Remembranza Fugaz de Antaño</pieza>
+      <pieza tipo="Reloj del Eon">Tañido de Antaño</pieza>
+      <pieza tipo="Caliz de Eonothem">Sueño Prometido de Antaño</pieza>
+      <pieza tipo="Tiara de Logos">Poema Legado de Antaño</pieza>
+    </piezas>
+  </set>
+  <set id="33">
+    <nombre>Códice de Obsidiana</nombre>
+    <bonus_2piezas>Cuando el portador de este conjunto está en uso y en el estado de bendición noctámbula, el daño que inflige aumenta en un 15%.</bonus_2piezas>
+    <bonus_4piezas>Cuando el portador de este conjunto consume 1 pt. de noctambulismo mientras está en uso, su Prob. CRIT aumenta en un 40% durante 6 s. Este efecto solo se puede activar una vez cada 1 s.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Anhelo Xenogénico</pieza>
+      <pieza tipo="Pluma de la Muerte">Raíz de la Médula Espiritual</pieza>
+      <pieza tipo="Reloj del Eon">Mito del Reino de la Noche</pieza>
+      <pieza tipo="Caliz de Eonothem">Tentempié de la Disputa</pieza>
+      <pieza tipo="Tiara de Logos">Corona de los Santos</pieza>
+    </piezas>
+  </set>
+  <set id="34">
+    <nombre>Pergamino del Héroe de la Ciudad de las Cenizas</nombre>
+    <bonus_2piezas>Cuando un personaje cercano del equipo causa una explosión noctámbula, el portador de este conjunto recupera 6 pts. de Energía Elemental.</bonus_2piezas>
+    <bonus_4piezas>Cuando el portador de este conjunto causa una Reacción Elemental relacionada con su tipo elemental, los Bonos de Daño Elemental relacionados con esa Reacción Elemental de todos los personajes cercanos del equipo aumentan en un 12% durante 15 s. Si el portador de este conjunto está en el estado de bendición noctámbula cuando se activa este efecto, los Bonos de Daño Elemental relacionados con esa Reacción Elemental de dichos personajes aumentan en un 28% adicional durante 20 s. Estos efectos se pueden activar incluso cuando el portador está en tu equipo pero no en uso. Los bonos de daño otorgados por este conjunto de artefactos no se pueden acumular con los de otro conjunto del mismo tipo.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Talismán del Domador de Bestias</pieza>
+      <pieza tipo="Pluma de la Muerte">Distintivo de los Patrullamontañas</pieza>
+      <pieza tipo="Reloj del Eon">Reloj de Sol Dorado de la Mistagoga</pieza>
+      <pieza tipo="Caliz de Eonothem">Cáliz en Garra del Erudito Itinerante</pieza>
+      <pieza tipo="Tiara de Logos">Máscara Emplumada del Gerrero Maligno</pieza>
+    </piezas>
+  </set>
+  <set id="35">
+    <nombre>Réquiem del Corredor</nombre>
+    <bonus_2piezas>Bono de Daño Cryo +15%</bonus_2piezas>
+    <bonus_4piezas>Cuando el portador de este conjunto tiene 0 pts. de Energía Elemental, tanto el daño de su Ataque Normal como el de su Habilidad Definitiva aumentan en un 60%. Cuando dicho portador inflige daño con su Ataque Normal, el aumento de daño de la Habilidad Definitiva se anulará durante 6 s. Después de que el portador inflija daño con su Habilidad Definitiva, el aumento de daño del Ataque Normal anteriormente mencionado se anulará durante 6 s. Este efecto puede activarse incluso cuando el personaje que lleva este conjunto está en tu equipo pero no en uso.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Canción Reverberante del Corredor</pieza>
+      <pieza tipo="Pluma de la Muerte">Promesa Perdurable del Corredor</pieza>
+      <pieza tipo="Reloj del Eon">Momento Olvidado del Corredor</pieza>
+      <pieza tipo="Caliz de Eonothem">Gran Banquete del Corredor</pieza>
+      <pieza tipo="Tiara de Logos">Corona Perdida del Corredor</pieza>
+    </piezas>
+  </set>
+  <set id="36">
+    <nombre>Juramento de la Noche</nombre>
+    <bonus_2piezas>Aumenta en un 25% el daño del Ataque Descendente.</bonus_2piezas>
+    <bonus_4piezas>Cuando el portador de este conjunto golpea a un enemigo con un Ataque Descendente/Ataque Cargado/Habilidad Elemental, obtiene 1/2/2 cargas de 'resplandor eterno'. Los Ataques Descendentes, Ataques Cargados o Habilidades Elementales pueden activar este efecto una vez por segundo de forma independiente. Resplandor eterno: el daño de los Ataques Descendentes aumenta en un 15% durante 6 s. Este efecto puede acumularse hasta 5 veces y la duración de cada acumulación se calcula de manera independiente.</bonus_4piezas>
+    <piezas>
+      <pieza tipo="Flor de la Vida">Juramento del Lamparero</pieza>
+      <pieza tipo="Pluma de la Muerte">Pluma del Ruiseñor</pieza>
+      <pieza tipo="Reloj del Eon">Campana Fúnebre del Inmortal</pieza>
+      <pieza tipo="Caliz de Eonothem">Cuerno Insonoro</pieza>
+      <pieza tipo="Tiara de Logos">Morrión Contaminado</pieza>
+    </piezas>
+  </set>
+</sets_artefactos>

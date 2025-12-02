@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+  <!-- Definición de elementos simples -->
+  <xs:element name="nombre" type="xs:string"/>
+  <xs:element name="elemento" type="elementoType"/>
+  <xs:element name="rareza" type="rarezaType"/>
+  <xs:element name="tipo_arma" type="tipoArmaType"/>
+  <xs:element name="region" type="xs:string"/>
+  <xs:element name="normal" type="xs:string"/>
+  <xs:element name="elemental" type="xs:string"/>
+  <xs:element name="definitiva" type="xs:string"/>
+
+  <!-- Tipos personalizados -->
+  <xs:simpleType name="elementoType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Anemo"/>
+      <xs:enumeration value="Geo"/>
+      <xs:enumeration value="Electro"/>
+      <xs:enumeration value="Dendro"/>
+      <xs:enumeration value="Hydro"/>
+      <xs:enumeration value="Pyro"/>
+      <xs:enumeration value="Cryo"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="rarezaType">
+    <xs:restriction base="xs:integer">
+      <xs:minInclusive value="4"/>
+      <xs:maxInclusive value="5"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="tipoArmaType">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Espada"/>
+      <xs:enumeration value="Mandoble"/>
+      <xs:enumeration value="Lanza"/>
+      <xs:enumeration value="Arco"/>
+      <xs:enumeration value="Catalizador"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Definición de elementos complejos -->
+  <xs:element name="habilidades">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="normal" minOccurs="0" maxOccurs="1"/>
+        <xs:element ref="elemental" minOccurs="0" maxOccurs="1"/>
+        <xs:element ref="definitiva" minOccurs="0" maxOccurs="1"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="personaje">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="nombre"/>
+        <xs:element ref="elemento"/>
+        <xs:element ref="rareza"/>
+        <xs:element ref="tipo_arma"/>
+        <xs:element ref="region"/>
+        <xs:element ref="habilidades"/>
+      </xs:sequence>
+      <xs:attribute name="id" type="xs:positiveInteger" use="required"/>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:element name="personajes">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="personaje" minOccurs="1" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

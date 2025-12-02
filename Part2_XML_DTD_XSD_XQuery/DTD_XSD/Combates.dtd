@@ -1,0 +1,35 @@
+<!ELEMENT combates (combate+)>
+<!ELEMENT combate (jugador, fecha, dominio, tipo, equipo, tiempo, resultado, resina_gastada?, recompensas?)>
+<!ATTLIST combate id CDATA #REQUIRED>
+
+<!ELEMENT jugador (#PCDATA)>
+<!ELEMENT fecha (#PCDATA)>
+<!ELEMENT dominio (#PCDATA)>
+<!ELEMENT tipo (#PCDATA)>
+
+<!ELEMENT equipo (personaje+)>
+<!ELEMENT personaje (#PCDATA)>
+<!ATTLIST personaje elemento CDATA #REQUIRED>
+
+<!ELEMENT tiempo (#PCDATA)>
+<!ELEMENT resultado (#PCDATA)>
+<!ELEMENT resina_gastada (#PCDATA)>
+
+<!ELEMENT recompensas (artefacto*, mora)>
+<!ELEMENT artefacto (stat_principal, stats_secundarios)>
+<!ATTLIST artefacto
+    id CDATA #REQUIRED
+    rareza CDATA #REQUIRED
+    tipo CDATA #REQUIRED
+    set CDATA #REQUIRED
+    nombre CDATA #REQUIRED
+    nivel CDATA #REQUIRED>
+
+<!ELEMENT stat_principal (#PCDATA)>
+<!ATTLIST stat_principal tipo CDATA #REQUIRED>
+
+<!ELEMENT stats_secundarios (stat*)>
+<!ELEMENT stat (#PCDATA)>
+<!ATTLIST stat tipo CDATA #REQUIRED>
+
+<!ELEMENT mora (#PCDATA)>

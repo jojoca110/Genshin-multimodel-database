@@ -1,0 +1,143 @@
+// Conectarse a la base de datos
+use genshin_impact
+
+// PASO 1: Comprobar que no existe el índice para la prueba inicial
+db.player_inventories.getIndexes()
+// Si existe, eliminarlo: db.player_inventories.dropIndex("player_id_1_weapons.type_1")
+
+// PASO 2: Medir el rendimiento SIN índice
+// Primera medición
+let tiempo1 = Date.now();
+db.player_inventories.aggregate([
+  // Descomponer array de armas
+  { $unwind: "$weapons" },
+  // Agrupar por jugador y tipo de arma
+  { $group: {
+      _id: { 
+        player_id: "$player_id", 
+        weapon_type: "$weapons.type" 
+      },
+      count: { $sum: 1 }
+    }
+  },
+  // Ordenar por jugador y cantidad (descendente)
+  { $sort: { "_id.player_id": 1, "count": -1 } }
+]).toArray();
+let fin1 = Date.now();
+let duracion1 = fin1 - tiempo1;
+
+// Segunda medición
+let tiempo2 = Date.now();
+db.player_inventories.aggregate([
+  { $unwind: "$weapons" },
+  { $group: {
+      _id: { 
+        player_id: "$player_id", 
+        weapon_type: "$weapons.type" 
+      },
+      count: { $sum: 1 }
+    }
+  },
+  { $sort: { "_id.player_id": 1, "count": -1 } }
+]).toArray();
+let fin2 = Date.now();
+let duracion2 = fin2 - tiempo2;
+
+// Tercera medición
+let tiempo3 = Date.now();
+db.player_inventories.aggregate([
+  { $unwind: "$weapons" },
+  { $group: {
+      _id: { 
+        player_id: "$player_id", 
+        weapon_type: "$weapons.type" 
+      },
+      count: { $sum: 1 }
+    }
+  },
+  { $sort: { "_id.player_id": 1, "count": -1 } }
+]).toArray();
+let fin3 = Date.now();
+let duracion3 = fin3 - tiempo3;
+
+// Calcular promedio de tiempo sin índice
+let tiempoPromedioSinIndice = (duracion1 + duracion2 + duracion3) / 3;
+console.log(`Tiempo promedio SIN índice: ${tiempoPromedioSinIndice} ms`);
+
+// Obtener estadísticas (para aggregation es menos detallado)
+db.player_inventories.aggregate([
+  { $unwind: "$weapons" }
+], { explain: true });
+console.log("Nota: Para consultas de agregación, las estadísticas detalladas son más limitadas");
+
+// PASO 3: Crear el índice
+console.log("Creando índice...");
+db.player_inventories.createIndex({ "player_id": 1, "weapons.type": 1 });
+
+// PASO 4: Medir el rendimiento CON índice
+// Primera medición
+let tiempoIndex1 = Date.now();
+db.player_inventories.aggregate([
+  { $unwind: "$weapons" },
+  { $group: {
+      _id: { 
+        player_id: "$player_id", 
+        weapon_type: "$weapons.type" 
+      },
+      count: { $sum: 1 }
+    }
+  },
+  { $sort: { "_id.player_id": 1, "count": -1 } }
+]).toArray();
+let finIndex1 = Date.now();
+let duracionIndex1 = finIndex1 - tiempoIndex1;
+
+// Segunda medición
+let tiempoIndex2 = Date.now();
+db.player_inventories.aggregate([
+  { $unwind: "$weapons" },
+  { $group: {
+      _id: { 
+        player_id: "$player_id", 
+        weapon_type: "$weapons.type" 
+      },
+      count: { $sum: 1 }
+    }
+  },
+  { $sort: { "_id.player_id": 1, "count": -1 } }
+]).toArray();
+let finIndex2 = Date.now();
+let duracionIndex2 = finIndex2 - tiempoIndex2;
+
+// Tercera medición
+let tiempoIndex3 = Date.now();
+db.player_inventories.aggregate([
+  { $unwind: "$weapons" },
+  { $group: {
+      _id: { 
+        player_id: "$player_id", 
+        weapon_type: "$weapons.type" 
+      },
+      count: { $sum: 1 }
+    }
+  },
+  { $sort: { "_id.player_id": 1, "count": -1 } }
+]).toArray();
+let finIndex3 = Date.now();
+let duracionIndex3 = finIndex3 - tiempoIndex3;
+
+// Calcular promedio de tiempo con índice
+let tiempoPromedioConIndice = (duracionIndex1 + duracionIndex2 + duracionIndex3) / 3;
+console.log(`Tiempo promedio CON índice: ${tiempoPromedioConIndice} ms`);
+
+// Obtener estadísticas (para aggregation es menos detallado)
+db.player_inventories.aggregate([
+  { $unwind: "$weapons" }
+], { explain: true });
+
+// PASO 5: Calcular mejora porcentual
+let mejoraEjecucion = ((tiempoPromedioSinIndice - tiempoPromedioConIndice) / tiempoPromedioSinIndice) * 100;
+
+console.log(`\nMEJORA PORCENTUAL:`);
+console.log(`Reducción de tiempo: ${mejoraEjecucion.toFixed(2)}%`);
+console.log("Nota: Para consultas de agregación, la mejora en documentos examinados no siempre es directamente visible");

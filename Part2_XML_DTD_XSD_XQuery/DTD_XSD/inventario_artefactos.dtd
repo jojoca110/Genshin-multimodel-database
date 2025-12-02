@@ -1,0 +1,21 @@
+<!ELEMENT inventario_artefactos (jugador+)>
+<!ELEMENT jugador (artefactos)>
+<!ATTLIST jugador id NMTOKEN #REQUIRED>
+<!ATTLIST jugador nombre CDATA #REQUIRED>
+
+<!ELEMENT artefactos (artefacto*)>
+<!ELEMENT artefacto (nombre, tipo, set, rareza, nivel, stat_principal, stats_secundarios)>
+<!ATTLIST artefacto id NMTOKEN #REQUIRED>
+
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT tipo (#PCDATA)>
+<!ELEMENT set (#PCDATA)>
+<!ELEMENT rareza (#PCDATA)>
+<!ELEMENT nivel (#PCDATA)>
+
+<!ELEMENT stat_principal (#PCDATA)>
+<!ATTLIST stat_principal tipo CDATA #REQUIRED>
+
+<!ELEMENT stats_secundarios (stat*)>
+<!ELEMENT stat (#PCDATA)>
+<!ATTLIST stat tipo CDATA #REQUIRED>

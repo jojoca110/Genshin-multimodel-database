@@ -1,0 +1,564 @@
+<?xml version="1.0" ?>
+<armas xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="armas.xsd">
+  <arma id="1">
+    <nombre>A Thousand Blazing Suns</nombre>
+    <tipo_arma>Mandoble</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>49</ataque_base_1>
+    <ataque_base_90>741</ataque_base_90>
+    <stat_secundario_tipo>CRIT Rate%</stat_secundario_tipo>
+    <stat_secundario_1>2.4</stat_secundario_1>
+    <stat_secundario_90>11.0</stat_secundario_90>
+  </arma>
+  <arma id="2">
+    <nombre>A Thousand Floating Dreams</nombre>
+    <tipo_arma>Catalizador</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>44</ataque_base_1>
+    <ataque_base_90>265</ataque_base_90>
+    <stat_secundario_tipo>EM</stat_secundario_tipo>
+    <stat_secundario_1>58</stat_secundario_1>
+    <stat_secundario_90>265</stat_secundario_90>
+  </arma>
+  <arma id="3">
+    <nombre>Absolution</nombre>
+    <tipo_arma>Espada</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>48</ataque_base_1>
+    <ataque_base_90>674</ataque_base_90>
+    <stat_secundario_tipo>CRIT DMG%</stat_secundario_tipo>
+    <stat_secundario_1>9.6</stat_secundario_1>
+    <stat_secundario_90>44.1</stat_secundario_90>
+  </arma>
+  <arma id="4">
+    <nombre>Amo's Bow</nombre>
+    <tipo_arma>Arco</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>ATK%</stat_secundario_tipo>
+    <stat_secundario_1>10.8</stat_secundario_1>
+    <stat_secundario_90>49.6</stat_secundario_90>
+  </arma>
+  <arma id="5">
+    <nombre>Aqua Simiulacra</nombre>
+    <tipo_arma>Arco</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>44</ataque_base_1>
+    <ataque_base_90>542</ataque_base_90>
+    <stat_secundario_tipo>CRIT DMG%</stat_secundario_tipo>
+    <stat_secundario_1>19.2</stat_secundario_1>
+    <stat_secundario_90>88.2</stat_secundario_90>
+  </arma>
+  <arma id="6">
+    <nombre>Aquila Favonia</nombre>
+    <tipo_arma>Espada</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>48</ataque_base_1>
+    <ataque_base_90>674</ataque_base_90>
+    <stat_secundario_tipo>Daño Físico%</stat_secundario_tipo>
+    <stat_secundario_1>9</stat_secundario_1>
+    <stat_secundario_90>41.3</stat_secundario_90>
+  </arma>
+  <arma id="7">
+    <nombre>Astral Vulture's Crimson Plumage</nombre>
+    <tipo_arma>Arco</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>CRIT DMG%</stat_secundario_tipo>
+    <stat_secundario_1>14.4</stat_secundario_1>
+    <stat_secundario_90>66.2</stat_secundario_90>
+  </arma>
+  <arma id="8">
+    <nombre>Beacon of the Reed Sea</nombre>
+    <tipo_arma>Mandoble</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>CRIT Rate%</stat_secundario_tipo>
+    <stat_secundario_1>7.2</stat_secundario_1>
+    <stat_secundario_90>33.1</stat_secundario_90>
+  </arma>
+  <arma id="9">
+    <nombre>Calamity Queller</nombre>
+    <tipo_arma>Lanza</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>49</ataque_base_1>
+    <ataque_base_90>741</ataque_base_90>
+    <stat_secundario_tipo>ATK%</stat_secundario_tipo>
+    <stat_secundario_1>3.6</stat_secundario_1>
+    <stat_secundario_90>16.5</stat_secundario_90>
+  </arma>
+  <arma id="10">
+    <nombre>Cashflow Supervision</nombre>
+    <tipo_arma>Catalizador</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>48</ataque_base_1>
+    <ataque_base_90>674</ataque_base_90>
+    <stat_secundario_tipo>CRIT Rate%</stat_secundario_tipo>
+    <stat_secundario_1>4.8</stat_secundario_1>
+    <stat_secundario_90>22.1</stat_secundario_90>
+  </arma>
+  <arma id="11">
+    <nombre>Crane's Echoing Call</nombre>
+    <tipo_arma>Catalizador</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>49</ataque_base_1>
+    <ataque_base_90>741</ataque_base_90>
+    <stat_secundario_tipo>ATK%</stat_secundario_tipo>
+    <stat_secundario_1>3.6</stat_secundario_1>
+    <stat_secundario_90>16.5</stat_secundario_90>
+  </arma>
+  <arma id="12">
+    <nombre>Crimson Moon's Semblance</nombre>
+    <tipo_arma>Lanza</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>48</ataque_base_1>
+    <ataque_base_90>674</ataque_base_90>
+    <stat_secundario_tipo>CRIT Rate%</stat_secundario_tipo>
+    <stat_secundario_1>4.8</stat_secundario_1>
+    <stat_secundario_90>22.1</stat_secundario_90>
+  </arma>
+  <arma id="13">
+    <nombre>Elegy for the End</nombre>
+    <tipo_arma>Arco</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>ER%</stat_secundario_tipo>
+    <stat_secundario_1>12</stat_secundario_1>
+    <stat_secundario_90>55.1</stat_secundario_90>
+  </arma>
+  <arma id="14">
+    <nombre>Engulfing Lightning</nombre>
+    <tipo_arma>Lanza</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>ER%</stat_secundario_tipo>
+    <stat_secundario_1>12</stat_secundario_1>
+    <stat_secundario_90>55.1</stat_secundario_90>
+  </arma>
+  <arma id="15">
+    <nombre>Everlasting Moonglow</nombre>
+    <tipo_arma>Catalizador</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>HP%</stat_secundario_tipo>
+    <stat_secundario_1>10.8</stat_secundario_1>
+    <stat_secundario_90>49.6</stat_secundario_90>
+  </arma>
+  <arma id="16">
+    <nombre>Fang of the Mountain King</nombre>
+    <tipo_arma>Mandoble</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>49</ataque_base_1>
+    <ataque_base_90>741</ataque_base_90>
+    <stat_secundario_tipo>CRIT Rate%</stat_secundario_tipo>
+    <stat_secundario_1>2.4</stat_secundario_1>
+    <stat_secundario_90>11.0</stat_secundario_90>
+  </arma>
+  <arma id="17">
+    <nombre>Freedom-Sworn</nombre>
+    <tipo_arma>Espada</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>EM</stat_secundario_tipo>
+    <stat_secundario_1>43</stat_secundario_1>
+    <stat_secundario_90>198</stat_secundario_90>
+  </arma>
+  <arma id="18">
+    <nombre>Haran Geppaku Futsu</nombre>
+    <tipo_arma>Espada</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>CRIT Rate%</stat_secundario_tipo>
+    <stat_secundario_1>7.2</stat_secundario_1>
+    <stat_secundario_90>33.1</stat_secundario_90>
+  </arma>
+  <arma id="19">
+    <nombre>Hunter's Path</nombre>
+    <tipo_arma>Arco</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>44</ataque_base_1>
+    <ataque_base_90>542</ataque_base_90>
+    <stat_secundario_tipo>CRIT Rate%</stat_secundario_tipo>
+    <stat_secundario_1>9.6</stat_secundario_1>
+    <stat_secundario_90>44.1</stat_secundario_90>
+  </arma>
+  <arma id="20">
+    <nombre>jadefall's Splendor</nombre>
+    <tipo_arma>Catalizador</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>HP%</stat_secundario_tipo>
+    <stat_secundario_1>10.8</stat_secundario_1>
+    <stat_secundario_90>49.6</stat_secundario_90>
+  </arma>
+  <arma id="21">
+    <nombre>Kagura's Verity</nombre>
+    <tipo_arma>Catalizador</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>CRIT DMG%</stat_secundario_tipo>
+    <stat_secundario_1>14.4</stat_secundario_1>
+    <stat_secundario_90>66.2</stat_secundario_90>
+  </arma>
+  <arma id="22">
+    <nombre>Key of Khaj-Nisut</nombre>
+    <tipo_arma>Espada</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>44</ataque_base_1>
+    <ataque_base_90>542</ataque_base_90>
+    <stat_secundario_tipo>HP%</stat_secundario_tipo>
+    <stat_secundario_1>14.4</stat_secundario_1>
+    <stat_secundario_90>66.2</stat_secundario_90>
+  </arma>
+  <arma id="23">
+    <nombre>Light of Foliar Incision</nombre>
+    <tipo_arma>Espada</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>44</ataque_base_1>
+    <ataque_base_90>542</ataque_base_90>
+    <stat_secundario_tipo>CRIT DMG%</stat_secundario_tipo>
+    <stat_secundario_1>19.2</stat_secundario_1>
+    <stat_secundario_90>88.2</stat_secundario_90>
+  </arma>
+  <arma id="24">
+    <nombre>Lost Prayer to the Sacred Winds</nombre>
+    <tipo_arma>Catalizador</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>CRIT Rate%</stat_secundario_tipo>
+    <stat_secundario_1>7.2</stat_secundario_1>
+    <stat_secundario_90>33.1</stat_secundario_90>
+  </arma>
+  <arma id="25">
+    <nombre>Lumidouce Elegy</nombre>
+    <tipo_arma>Lanza</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>CRIT Rate%</stat_secundario_tipo>
+    <stat_secundario_1>7.2</stat_secundario_1>
+    <stat_secundario_90>33.1</stat_secundario_90>
+  </arma>
+  <arma id="26">
+    <nombre>Memory of Dust</nombre>
+    <tipo_arma>Catalizador</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>ATK%</stat_secundario_tipo>
+    <stat_secundario_1>10.8</stat_secundario_1>
+    <stat_secundario_90>49.6</stat_secundario_90>
+  </arma>
+  <arma id="27">
+    <nombre>Mistsplitter Reforged</nombre>
+    <tipo_arma>Espada</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>48</ataque_base_1>
+    <ataque_base_90>674</ataque_base_90>
+    <stat_secundario_tipo>CRIT DMG%</stat_secundario_tipo>
+    <stat_secundario_1>9.6</stat_secundario_1>
+    <stat_secundario_90>44.1</stat_secundario_90>
+  </arma>
+  <arma id="28">
+    <nombre>Peak Patrol Song</nombre>
+    <tipo_arma>Espada</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>44</ataque_base_1>
+    <ataque_base_90>542</ataque_base_90>
+    <stat_secundario_tipo>DEF%</stat_secundario_tipo>
+    <stat_secundario_1>16</stat_secundario_1>
+    <stat_secundario_90>82.7</stat_secundario_90>
+  </arma>
+  <arma id="29">
+    <nombre>Polar Star</nombre>
+    <tipo_arma>Arco</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>CRIT Rate%</stat_secundario_tipo>
+    <stat_secundario_1>7.2</stat_secundario_1>
+    <stat_secundario_90>33.1</stat_secundario_90>
+  </arma>
+  <arma id="30">
+    <nombre>Primordial Jade Cutter</nombre>
+    <tipo_arma>Espada</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>44</ataque_base_1>
+    <ataque_base_90>542</ataque_base_90>
+    <stat_secundario_tipo>CRIT Rate%</stat_secundario_tipo>
+    <stat_secundario_1>9.6</stat_secundario_1>
+    <stat_secundario_90>44.1</stat_secundario_90>
+  </arma>
+  <arma id="31">
+    <nombre>Primordial Jade Winged-Spear</nombre>
+    <tipo_arma>Lanza</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>48</ataque_base_1>
+    <ataque_base_90>674</ataque_base_90>
+    <stat_secundario_tipo>CRIT Rate%</stat_secundario_tipo>
+    <stat_secundario_1>4.8</stat_secundario_1>
+    <stat_secundario_90>22.1</stat_secundario_90>
+  </arma>
+  <arma id="32">
+    <nombre>Redhorn Stonethresher</nombre>
+    <tipo_arma>Mandoble</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>44</ataque_base_1>
+    <ataque_base_90>542</ataque_base_90>
+    <stat_secundario_tipo>CRIT DMG%</stat_secundario_tipo>
+    <stat_secundario_1>19.2</stat_secundario_1>
+    <stat_secundario_90>88.2</stat_secundario_90>
+  </arma>
+  <arma id="33">
+    <nombre>Silvershower Heartstrings</nombre>
+    <tipo_arma>Arco</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>44</ataque_base_1>
+    <ataque_base_90>542</ataque_base_90>
+    <stat_secundario_tipo>HP%</stat_secundario_tipo>
+    <stat_secundario_1>14.4</stat_secundario_1>
+    <stat_secundario_90>66.2</stat_secundario_90>
+  </arma>
+  <arma id="34">
+    <nombre>Skyward Atlas</nombre>
+    <tipo_arma>Catalizador</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>48</ataque_base_1>
+    <ataque_base_90>674</ataque_base_90>
+    <stat_secundario_tipo>ATK%</stat_secundario_tipo>
+    <stat_secundario_1>7.2</stat_secundario_1>
+    <stat_secundario_90>33.1</stat_secundario_90>
+  </arma>
+  <arma id="35">
+    <nombre>Skyward Blade</nombre>
+    <tipo_arma>Espada</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>ER%</stat_secundario_tipo>
+    <stat_secundario_1>12</stat_secundario_1>
+    <stat_secundario_90>55.1</stat_secundario_90>
+  </arma>
+  <arma id="36">
+    <nombre>Skyward Harp</nombre>
+    <tipo_arma>Arco</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>48</ataque_base_1>
+    <ataque_base_90>674</ataque_base_90>
+    <stat_secundario_tipo>CRIT Rate%</stat_secundario_tipo>
+    <stat_secundario_1>4.8</stat_secundario_1>
+    <stat_secundario_90>22.1</stat_secundario_90>
+  </arma>
+  <arma id="37">
+    <nombre>Skyward Pride</nombre>
+    <tipo_arma>Mandoble</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>48</ataque_base_1>
+    <ataque_base_90>674</ataque_base_90>
+    <stat_secundario_tipo>ER%</stat_secundario_tipo>
+    <stat_secundario_1>8</stat_secundario_1>
+    <stat_secundario_90>36.8</stat_secundario_90>
+  </arma>
+  <arma id="38">
+    <nombre>Skyward Spine</nombre>
+    <tipo_arma>Lanza</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>48</ataque_base_1>
+    <ataque_base_90>674</ataque_base_90>
+    <stat_secundario_tipo>ER%</stat_secundario_tipo>
+    <stat_secundario_1>8</stat_secundario_1>
+    <stat_secundario_90>36.8</stat_secundario_90>
+  </arma>
+  <arma id="39">
+    <nombre>Song of Broken Pines</nombre>
+    <tipo_arma>Mandoble</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>49</ataque_base_1>
+    <ataque_base_90>741</ataque_base_90>
+    <stat_secundario_tipo>Daño Físico%</stat_secundario_tipo>
+    <stat_secundario_1>4.5</stat_secundario_1>
+    <stat_secundario_90>20.7</stat_secundario_90>
+  </arma>
+  <arma id="40">
+    <nombre>Splendor of Tranquil Waters</nombre>
+    <tipo_arma>Espada</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>44</ataque_base_1>
+    <ataque_base_90>542</ataque_base_90>
+    <stat_secundario_tipo>CRIT DMG%</stat_secundario_tipo>
+    <stat_secundario_1>19.2</stat_secundario_1>
+    <stat_secundario_90>88.2</stat_secundario_90>
+  </arma>
+  <arma id="41">
+    <nombre>Staff of Homa</nombre>
+    <tipo_arma>Lanza</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>CRIT DMG%</stat_secundario_tipo>
+    <stat_secundario_1>14.4</stat_secundario_1>
+    <stat_secundario_90>66.2</stat_secundario_90>
+  </arma>
+  <arma id="42">
+    <nombre>Staff of the Scarlet Sands</nombre>
+    <tipo_arma>Lanza</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>44</ataque_base_1>
+    <ataque_base_90>542</ataque_base_90>
+    <stat_secundario_tipo>CRIT Rate%</stat_secundario_tipo>
+    <stat_secundario_1>9.6</stat_secundario_1>
+    <stat_secundario_90>44.1</stat_secundario_90>
+  </arma>
+  <arma id="43">
+    <nombre>Starcaller's Watch</nombre>
+    <tipo_arma>Catalizador</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>44</ataque_base_1>
+    <ataque_base_90>542</ataque_base_90>
+    <stat_secundario_tipo>EM</stat_secundario_tipo>
+    <stat_secundario_1>58</stat_secundario_1>
+    <stat_secundario_90>265</stat_secundario_90>
+  </arma>
+  <arma id="44">
+    <nombre>Summit Shaper</nombre>
+    <tipo_arma>Espada</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>ATK%</stat_secundario_tipo>
+    <stat_secundario_1>10.8</stat_secundario_1>
+    <stat_secundario_90>49.6</stat_secundario_90>
+  </arma>
+  <arma id="45">
+    <nombre>Sunny Morning Sleep-In</nombre>
+    <tipo_arma>Catalizador</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>44</ataque_base_1>
+    <ataque_base_90>542</ataque_base_90>
+    <stat_secundario_tipo>EM</stat_secundario_tipo>
+    <stat_secundario_1>58</stat_secundario_1>
+    <stat_secundario_90>265</stat_secundario_90>
+  </arma>
+  <arma id="46">
+    <nombre>Surf's Up</nombre>
+    <tipo_arma>Catalizador</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>44</ataque_base_1>
+    <ataque_base_90>542</ataque_base_90>
+    <stat_secundario_tipo>CRIT DMG%</stat_secundario_tipo>
+    <stat_secundario_1>19.2</stat_secundario_1>
+    <stat_secundario_90>88.2</stat_secundario_90>
+  </arma>
+  <arma id="47">
+    <nombre>The First Great Magic</nombre>
+    <tipo_arma>Arco</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>CRIT DMG%</stat_secundario_tipo>
+    <stat_secundario_1>14.4</stat_secundario_1>
+    <stat_secundario_90>66.2</stat_secundario_90>
+  </arma>
+  <arma id="48">
+    <nombre>The Unforged</nombre>
+    <tipo_arma>Mandoble</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>ATK%</stat_secundario_tipo>
+    <stat_secundario_1>10.8</stat_secundario_1>
+    <stat_secundario_90>49.6</stat_secundario_90>
+  </arma>
+  <arma id="49">
+    <nombre>Thrundering Pulse</nombre>
+    <tipo_arma>Arco</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>CRIT DMG%</stat_secundario_tipo>
+    <stat_secundario_1>14.4</stat_secundario_1>
+    <stat_secundario_90>66.2</stat_secundario_90>
+  </arma>
+  <arma id="50">
+    <nombre>Tome of Eternal Flow</nombre>
+    <tipo_arma>Catalizador</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>44</ataque_base_1>
+    <ataque_base_90>542</ataque_base_90>
+    <stat_secundario_tipo>CRIT DMG%</stat_secundario_tipo>
+    <stat_secundario_1>19.2</stat_secundario_1>
+    <stat_secundario_90>88.2</stat_secundario_90>
+  </arma>
+  <arma id="51">
+    <nombre>Tulaytullah's Rememberance</nombre>
+    <tipo_arma>Catalizador</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>48</ataque_base_1>
+    <ataque_base_90>674</ataque_base_90>
+    <stat_secundario_tipo>CRIT DMG%</stat_secundario_tipo>
+    <stat_secundario_1>9.6</stat_secundario_1>
+    <stat_secundario_90>44.1</stat_secundario_90>
+  </arma>
+  <arma id="52">
+    <nombre>Uruku Misugiri</nombre>
+    <tipo_arma>Espada</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>44</ataque_base_1>
+    <ataque_base_90>542</ataque_base_90>
+    <stat_secundario_tipo>CRIT DMG%</stat_secundario_tipo>
+    <stat_secundario_1>19.2</stat_secundario_1>
+    <stat_secundario_90>88.2</stat_secundario_90>
+  </arma>
+  <arma id="53">
+    <nombre>Veredict</nombre>
+    <tipo_arma>Mandoble</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>48</ataque_base_1>
+    <ataque_base_90>674</ataque_base_90>
+    <stat_secundario_tipo>CRIT Rate%</stat_secundario_tipo>
+    <stat_secundario_1>4.8</stat_secundario_1>
+    <stat_secundario_90>22.1</stat_secundario_90>
+  </arma>
+  <arma id="54">
+    <nombre>Vivid Notions</nombre>
+    <tipo_arma>Catalizador</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>48</ataque_base_1>
+    <ataque_base_90>674</ataque_base_90>
+    <stat_secundario_tipo>CRIT DMG%</stat_secundario_tipo>
+    <stat_secundario_1>9.6</stat_secundario_1>
+    <stat_secundario_90>44.1</stat_secundario_90>
+  </arma>
+  <arma id="55">
+    <nombre>Vortex Vanquisher</nombre>
+    <tipo_arma>Lanza</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>ATK%</stat_secundario_tipo>
+    <stat_secundario_1>10.8</stat_secundario_1>
+    <stat_secundario_90>49.6</stat_secundario_90>
+  </arma>
+  <arma id="56">
+    <nombre>Wolf's Gravestone</nombre>
+    <tipo_arma>Mandoble</tipo_arma>
+    <rareza>5</rareza>
+    <ataque_base_1>46</ataque_base_1>
+    <ataque_base_90>608</ataque_base_90>
+    <stat_secundario_tipo>ATK%</stat_secundario_tipo>
+    <stat_secundario_1>10.8</stat_secundario_1>
+    <stat_secundario_90>49.6</stat_secundario_90>
+  </arma>
+</armas>

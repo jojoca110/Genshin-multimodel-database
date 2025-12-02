@@ -1,0 +1,18 @@
+<!ELEMENT inventario_armas (jugador+)>
+<!ELEMENT jugador (arma*)>
+<!ATTLIST jugador id NMTOKEN #REQUIRED>
+<!ATTLIST jugador nombre CDATA #REQUIRED>
+
+<!ELEMENT arma (id_arma, nombre, tipo, rareza, nivel, ataque_base, stat_secundario, refinamiento)>
+<!ATTLIST arma id NMTOKEN #REQUIRED>
+
+<!ELEMENT id_arma (#PCDATA)>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT tipo (#PCDATA)>
+<!ELEMENT rareza (#PCDATA)>
+<!ELEMENT nivel (#PCDATA)>
+<!ELEMENT ataque_base (#PCDATA)>
+<!ELEMENT refinamiento (#PCDATA)>
+
+<!ELEMENT stat_secundario (#PCDATA)>
+<!ATTLIST stat_secundario tipo CDATA #REQUIRED>

@@ -1,0 +1,153 @@
+1. Filtrado por una condición
+
+db.game_data.find({ "element": "Pyro", "type": "character" })
+
+2. Union de varias condiciones
+
+db.player_inventories.find({ 
+  "weapons": { 
+    $elemMatch: { 
+      "rarity": 5, 
+      "equipped_by": null 
+    } 
+  }
+})
+
+3. Consulta de ordenación
+
+db.players.find({}, { "username": 1, "level": 1, "world_level": 1, "_id": 0 })
+  .sort({ "level": -1, "world_level": -1 })
+
+4. Aggregation Framework
+4.1. Análisis de personajes más utilizados por elemento
+
+db.combats.aggregate([
+  // Descomponer el array de personajes en el equipo
+  { $unwind: "$team" },
+  // Agrupar por elemento y nombre de personaje
+  { $group: {
+      _id: { element: "$team.element", character: "$team.name" },
+      usage_count: { $sum: 1 },
+      avg_level: { $avg: "$team.level" }
+    }
+  },
+  // Ordenar por elemento y uso (descendente)
+  { $sort: { "_id.element": 1, "usage_count": -1 } },
+  // Reagrupar por elemento para obtener top personajes
+  { $group: {
+      _id: "$_id.element",
+      characters: { 
+        $push: { 
+          name: "$_id.character", 
+          usage_count: "$usage_count",
+          avg_level: { $round: ["$avg_level", 1] }
+        } 
+      }
+    }
+  },
+  // Formatear el resultado final
+  { $project: {
+      _id: 0,
+      element: "$_id",
+      most_used: { $slice: ["$characters", 3] },
+      total_characters: { $size: "$characters" }
+    }
+  }
+])
+
+4.2. Análisis de eficiencia de recompensas por dominio
+db.combats.aggregate([
+  // Filtrar solo combates victoriosos
+  { $match: { "result": "Victoria" } },
+  // Agrupar por dominio
+  { $group: {
+      _id: "$domain",
+      combats: { $sum: 1 },
+      avg_duration: { $avg: "$duration" },
+      resin_spent: { $sum: "$resin_spent" },
+      artifact_count: { $sum: { $size: { $ifNull: ["$rewards.artifacts", []] } } },
+      total_mora: { $sum: "$rewards.mora" }
+    }
+  },
+  // Calcular eficiencia
+  { $project: {
+      domain: "$_id",
+      _id: 0,
+      combats: 1,
+      avg_duration: { $round: ["$avg_duration", 2] },
+      artifacts_per_resin: { $round: [{ $divide: ["$artifact_count", "$resin_spent"] }, 4] },
+      mora_per_resin: { $round: [{ $divide: ["$total_mora", "$resin_spent"] }, 2] },
+      time_efficiency: { $round: [{ $divide: ["$artifact_count", "$avg_duration"] }, 4] }
+    }
+  },
+  // Ordenar por eficiencia de artefactos por resina
+  { $sort: { "artifacts_per_resin": -1 } }
+])
+
+5. Consulta por agrupaciones y combinaciones
+5.1. Distribución de rareza de personajes por jugador
+
+db.player_characters.aggregate([
+  { $group: {
+      _id: { 
+        player_id: "$player_id", 
+        rarity: "$rarity" 
+      },
+      count: { $sum: 1 }
+    }
+  },
+  { $sort: { "_id.rarity": -1 } },
+  { $lookup: {
+      from: "players",
+      localField: "_id.player_id",
+      foreignField: "_id",
+      as: "player_info"
+    }
+  },
+  { $unwind: "$player_info" },
+  { $project: {
+      _id: 0,
+      username: "$player_info.username",
+      rarity: "$_id.rarity",
+      character_count: "$count"
+    }
+  },
+  { $sort: { "username": 1, "rarity": -1 } }
+])
+
+
+5.2. Análisis de tipos de armas por jugador
+db.player_inventories.aggregate([
+  // Descomponer array de armas
+  { $unwind: "$weapons" },
+  // Agrupar por jugador y tipo de arma
+  { $group: {
+      _id: { 
+        player_id: "$player_id", 
+        weapon_type: "$weapons.type" 
+      },
+      count: { $sum: 1 },
+      weapons: { $push: "$weapons.name" }
+    }
+  },
+  // Conectar con colección de jugadores para obtener nombres
+  { $lookup: {
+      from: "players",
+      localField: "_id.player_id",
+      foreignField: "_id",
+      as: "player_info"
+    }
+  },
+  { $unwind: "$player_info" },
+  // Formatear resultado final
+  { $project: {
+      _id: 0,
+      username: "$player_info.username",
+      weapon_type: "$_id.weapon_type",
+      count: 1,
+      weapon_examples: { $slice: ["$weapons", 3] }
+    }
+  },
+  // Ordenar por jugador y cantidad (descendente)
+  { $sort: { "username": 1, "count": -1 } }
+])

@@ -1,0 +1,74 @@
+// Conectarse a la base de datos
+use genshin_impact
+
+// PASO 1: Comprobar que no existe el índice para la prueba inicial
+db.game_data.getIndexes()
+// Si existe, eliminarlo: db.game_data.dropIndex("element_1_type_1")
+
+// PASO 2: Medir el rendimiento SIN índice
+// Primera medición
+let tiempo1 = Date.now();
+db.game_data.find({ "element": "Pyro", "type": "character" }).toArray();
+let fin1 = Date.now();
+let duracion1 = fin1 - tiempo1;
+
+// Segunda medición
+let tiempo2 = Date.now();
+db.game_data.find({ "element": "Pyro", "type": "character" }).toArray();
+let fin2 = Date.now();
+let duracion2 = fin2 - tiempo2;
+
+// Tercera medición
+let tiempo3 = Date.now();
+db.game_data.find({ "element": "Pyro", "type": "character" }).toArray();
+let fin3 = Date.now();
+let duracion3 = fin3 - tiempo3;
+
+// Calcular promedio de tiempo sin índice
+let tiempoPromedioSinIndice = (duracion1 + duracion2 + duracion3) / 3;
+console.log(`Tiempo promedio SIN índice: ${tiempoPromedioSinIndice} ms`);
+
+// Obtener estadísticas de ejecución detalladas
+let statsSinIndice = db.game_data.find({ "element": "Pyro", "type": "character" }).explain("executionStats");
+console.log(`Documentos examinados SIN índice: ${statsSinIndice.executionStats.totalDocsExamined}`);
+console.log(`Etapa de ejecución SIN índice: ${statsSinIndice.queryPlanner.winningPlan.stage}`);
+
+// PASO 3: Crear el índice
+console.log("Creando índice...");
+db.game_data.createIndex({ "element": 1, "type": 1 });
+
+// PASO 4: Medir el rendimiento CON índice
+// Primera medición
+let tiempoIndex1 = Date.now();
+db.game_data.find({ "element": "Pyro", "type": "character" }).toArray();
+let finIndex1 = Date.now();
+let duracionIndex1 = finIndex1 - tiempoIndex1;
+
+// Segunda medición
+let tiempoIndex2 = Date.now();
+db.game_data.find({ "element": "Pyro", "type": "character" }).toArray();
+let finIndex2 = Date.now();
+let duracionIndex2 = finIndex2 - tiempoIndex2;
+
+// Tercera medición
+let tiempoIndex3 = Date.now();
+db.game_data.find({ "element": "Pyro", "type": "character" }).toArray();
+let finIndex3 = Date.now();
+let duracionIndex3 = finIndex3 - tiempoIndex3;
+
+// Calcular promedio de tiempo con índice
+let tiempoPromedioConIndice = (duracionIndex1 + duracionIndex2 + duracionIndex3) / 3;
+console.log(`Tiempo promedio CON índice: ${tiempoPromedioConIndice} ms`);
+
+// Obtener estadísticas de ejecución detalladas
+let statsConIndice = db.game_data.find({ "element": "Pyro", "type": "character" }).explain("executionStats");
+console.log(`Documentos examinados CON índice: ${statsConIndice.executionStats.totalDocsExamined}`);
+console.log(`Etapa de ejecución CON índice: ${statsConIndice.queryPlanner.winningPlan.stage}`);
+
+// PASO 5: Calcular mejora porcentual
+let mejoraEjecucion = ((tiempoPromedioSinIndice - tiempoPromedioConIndice) / tiempoPromedioSinIndice) * 100;
+let mejoraDocumentos = ((statsSinIndice.executionStats.totalDocsExamined - statsConIndice.executionStats.totalDocsExamined) / statsSinIndice.executionStats.totalDocsExamined) * 100;
+
+console.log(`\nMEJORA PORCENTUAL:`);
+console.log(`Reducción de tiempo: ${mejoraEjecucion.toFixed(2)}%`);
+console.log(`Reducción de documentos examinados: ${mejoraDocumentos.toFixed(2)}%`);
